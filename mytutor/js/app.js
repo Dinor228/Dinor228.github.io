@@ -1450,6 +1450,19 @@ window.MT = window.MT || {};
                 : '请用 2~3 句中文点评：第一句具体夸一个亮点（指出是哪句写得好），第二句给一条最该改的建议（说清楚怎么改），最后一句鼓励。如果学生写得太短（少于 2 句），先鼓励再提醒补充“做了什么”。'));
       }
       tutorChat(ask, true, { max_tokens: 3000, lang: quizLang, fresh: true }).then(function (r) {
+        /* MT-ENG08-RC-01（Chief 11-30 裁 A）：点评/开放题只认真 AI 回复。r.src!=='ai'＝LLM 失败或 24s
+         * abort 后 tutor.js 落到的聊天离线兜底（四枚同签红＝它把首页欢迎语当评分渲染上台）。
+         * 一律回落既有 unavailable 自核态：根节点 data-ai-state 保持 "unavailable"、DOM 零 [data-score]，
+         * 家长区三态标识与实走分支一致（家长 11-25 红线）；同族先例＝Essay 站点 `res.src !== 'ai'`。 */
+        if (!r || r.src !== 'ai') {
+          if (box) {
+            box.setAttribute('data-ai-state', 'unavailable');
+            box.textContent = quizLang === 'zh'
+              ? 'AI 评分暂不可用，先自评 + 纸上人工看'
+              : 'AI scoring is unavailable right now — do your self-check first, and a grown-up can look at the paper too.';
+          }
+          return;
+        }
         var txt = r.text || '';
         /* QA R10 建议（2026-11-05）：Sentences 项旁标应用自己数的句数——模型句数只作参考
          * （样例曾把 10 句说成 twelve），8 句达标以本地 [.!?]+ 计数为准，别让孩子按 AI 的数被扣。 */

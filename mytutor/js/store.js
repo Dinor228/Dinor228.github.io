@@ -141,12 +141,16 @@ window.MT = window.MT || {};
     },
 
     /* ---------- MT-READING-02 课外阅读（同族红线：只记完成度趋势，无逐题对错） ---------- */
+    readingProgHas: function (p, chIdx, chId) { /* MT-ENG08-RC-01 并入②：新数据 id 键 ∨ 旧 'C<i>' 键，进度不丢 */
+      return !!(p && p.done && ((chId && p.done[chId]) || p.done['C' + chIdx]));
+    },
     readingProgGet: function () { return loadState().readingProg || {}; }, /* { bookId: {ch:最远章, done:{'C<i>':{at}}} } */
-    readingProgSet: function (bookId, chIdx) {
+    readingProgSet: function (bookId, chIdx, chId) {
       var s = loadState();
       s.readingProg = s.readingProg || {};
       var p = s.readingProg[bookId] = s.readingProg[bookId] || { ch: 0, done: {} };
-      p.done['C' + chIdx] = { at: new Date().toLocaleString('en-US', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) };
+      /* MT-ENG08-RC-01 并入②：键＝章节数据 id（真书 'C0'… 与旧 idx 制同名是巧合，mock 'CH-1' 一直脱钩＝QA V-J8 观察项） */
+      p.done[chId || ('C' + chIdx)] = { at: new Date().toLocaleString('en-US', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) };
       if (chIdx + 1 > (p.ch || 0)) p.ch = chIdx + 1;
       saveState(s);
       return true;

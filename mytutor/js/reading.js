@@ -12,6 +12,7 @@
   function bookOf(id) { var bs = bank().books || []; for (var i = 0; i < bs.length; i++) if (bs[i].id === id) return bs[i]; return null; }
   function store() { return window.MT.store; }
   function prog(bookId) { var g = store() && store().readingProgGet; return (g && g()) || {}; }
+  function rpHas(p, i, chId) { var h = store() && store().readingProgHas; return h ? h(p, i, chId) : !!(p && p.done && p.done['C' + i]); }
   function nav(hash) { location.hash = hash; }
 
   /* ---------- ① 书架页（横屏 2 列封面网格；竖屏单列块流） ---------- */
@@ -54,7 +55,7 @@
     html += '<div class="rd-layout"><div class="rd-toc">';
     (b.chapters || []).forEach(function (c, i) {
       html += '<button class="btn btn-sm ' + (i === idx ? 'btn-primary' : 'btn-ghost') + ' rd-toc-b" data-rd-go="#/reading/' + esc(b.id) + '/' + i + '">' +
-        (p.done && p.done['C' + i] ? '✓ ' : (i + 1) + '. ') + esc(c.title) + '</button>';
+        (rpHas(p, i, c.id) ? '✓ ' : (i + 1) + '. ') + esc(c.title) + '</button>';
     });
     html += '</div><div class="rd-body">';
     html += '<h3>' + esc(ch.title) + '</h3>';
@@ -62,7 +63,7 @@
     html += '</div></div>';
     /* 完成本读＋进精读；下一章 */
     html += '<div class="row" style="margin-top:14px">' +
-      '<button class="btn btn-primary grow" data-rd-done="' + idx + '">' + (p.done && p.done['C' + idx] ? 'Chapter read ✓' : 'Mark chapter read') + '</button>' +
+      '<button class="btn btn-primary grow" data-rd-done="' + idx + '">' + (rpHas(p, idx, ((b.chapters || [])[idx] || {}).id) ? 'Chapter read ✓' : 'Mark chapter read') + '</button>' +
       '<button class="btn btn-ghost grow" data-rd-go="#/reading/' + esc(b.id) + '/lesson">🔍 Close reading</button>' +
       (idx < (b.chapters || []).length - 1
         ? '<button class="btn btn-ghost grow" data-rd-go="#/reading/' + esc(b.id) + '/' + (idx + 1) + '">Next chapter →</button>' : '') +
@@ -117,7 +118,8 @@
     document.querySelectorAll('[data-rd-done]').forEach(function (el) {
       el.onclick = function () {
         var h = (location.hash || '').split('/');
-        if (store() && store().readingProgSet) store().readingProgSet(h[2], parseInt(el.getAttribute('data-rd-done'), 10));
+        var _i = parseInt(el.getAttribute('data-rd-done'), 10), _b = bookOf(h[2]);
+        if (store() && store().readingProgSet) store().readingProgSet(h[2], _i, ((_b && _b.chapters || [])[_i] || {}).id);
         MT.app && MT.app.render && MT.app.render();
       };
     });

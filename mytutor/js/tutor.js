@@ -104,6 +104,14 @@ window.MT = window.MT || {};
     if (m) {
       try { return new RegExp(m[1], m[2]).test(lowered); } catch (e) { return false; }
     }
+    /* MT-ENG08-RC-01（Chief 11-30 裁 B）：纯拉丁短 pat（≤4 字符）按词边界匹配——子串口径下裸
+     * 'hi'/'hey' 会被 this/his/ship/they 命中（判例：孩子作文含 they → 首页欢迎语当点评）。
+     * 中文无词边界概念仍按子串；长 pat 仍按子串，免漏复数（times tables）。 */
+    if (/^[a-z0-9' ]+$/.test(pat) && pat.length <= 4) {
+      try {
+        return new RegExp("\\b" + pat.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(lowered);
+      } catch (e) { /* 构造失败则退回子串，不放行异常 */ }
+    }
     return lowered.indexOf(pat.toLowerCase()) >= 0;
   }
 
@@ -148,7 +156,10 @@ window.MT = window.MT || {};
 
   /* ---------- 主入口 ---------- */
   async function chat(userText, aiAvailable, opts) {
-    pushHistory('user', String(userText || ''));
+    /* MT-ENG08-RC-01（Chief 11-30 并入①）：fresh＝一次性点评（写作/开放题）不写聊天历史，
+     * 否则整篇作文进了 history，下一条首页对话把作文当"上一轮"带上（语种与语境双双被带偏）。 */
+    var keepHistory = !(opts && opts.fresh);
+    if (keepHistory) pushHistory('user', String(userText || ''));
     if (aiAvailable && typeof fetch === 'function') {
       try {
         /* persona 按科目语言双版：非语文科目（lang:'en'）用英文老师，语文保持中文老师 */
@@ -181,14 +192,14 @@ window.MT = window.MT || {};
           var data = await resp.json();
           if (data && data.ok && typeof data.content === 'string' && data.content.trim()) {
             var text = data.content.trim();
-            pushHistory('assistant', text);
+            if (keepHistory) pushHistory('assistant', text);
             return { text: text, src: 'ai' };
           }
         }
       } catch (e) { /* 网络/解析异常 → 离线兜底 */ }
     }
     var offline = offlineChat(userText, opts && opts.lang);
-    pushHistory('assistant', offline);
+    if (keepHistory) pushHistory('assistant', offline);
     return { text: offline, src: 'offline' };
   }
 
