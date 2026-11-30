@@ -140,6 +140,27 @@ window.MT = window.MT || {};
       return true;
     },
 
+    /* ---------- MT-READING-02 课外阅读（同族红线：只记完成度趋势，无逐题对错） ---------- */
+    readingProgGet: function () { return loadState().readingProg || {}; }, /* { bookId: {ch:最远章, done:{'C<i>':{at}}} } */
+    readingProgSet: function (bookId, chIdx) {
+      var s = loadState();
+      s.readingProg = s.readingProg || {};
+      var p = s.readingProg[bookId] = s.readingProg[bookId] || { ch: 0, done: {} };
+      p.done['C' + chIdx] = { at: new Date().toLocaleString('en-US', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) };
+      if (chIdx + 1 > (p.ch || 0)) p.ch = chIdx + 1;
+      saveState(s);
+      return true;
+    },
+    readingLessonDoneGet: function () { return loadState().readingLessonDone || {}; }, /* { qid: {at} } 做过的精读题（趋势口径） */
+    readingLessonDoneSet: function (qid) {
+      var s = loadState();
+      s.readingLessonDone = s.readingLessonDone || {};
+      if (s.readingLessonDone[qid]) return false;
+      s.readingLessonDone[qid] = { at: new Date().toLocaleString('en-US', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) };
+      saveState(s);
+      return true;
+    },
+
     reset: function () {
       try { localStorage.removeItem(KEY); } catch (e) { }
     },

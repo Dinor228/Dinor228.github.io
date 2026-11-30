@@ -585,6 +585,9 @@ window.MT = window.MT || {};
       (MT.MAP_BANK && (MT.MAP_BANK.skills || MT.MAP_BANK.words || MT.MAP_BANK.items)
         ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/map" style="background:#1f8a70">📖 MAP Reading <span class="muted" style="color:#d9f2ea">· Skills · Words · Practice</span></button></div>'
         : '') +
+      (MT.READING_BANK && MT.READING_BANK.books && MT.READING_BANK.books.length
+        ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/reading" style="background:#b0562e">📚 Reading Corner <span class="muted" style="color:#f3ddd0">· Chapter books · Close reading</span></button></div>'
+        : '') +
       ((MT.banks && MT.banks.RECITE && MT.banks.RECITE.length) || (typeof window !== 'undefined' && window.RT && window.RT.data)
         ? '<div style="margin-top:10px"><button class="btn btn-ghost btn-big" data-go="#/recite">' + esc(T('reciteEntry')) + '</button></div>'
         : '');
@@ -3016,7 +3019,9 @@ window.MT = window.MT || {};
       else if (r.a === 'words') vMapWords();
       else if (r.a === 'practice') vMapPractice();
       else vMapHome();
-    }
+    },
+    /* MT-READING-02 课外阅读（骨架版）：模块逻辑全在 reading.js，此处只开路由口 */
+    reading: function (r) { if (window.MT.reading) MT.reading.render(r); else go('#/home'); }
   };
 
   function bindGo() {

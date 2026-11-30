@@ -524,3 +524,26 @@ textarea.type-input { font-family: inherit; resize: vertical; }
   .view > .q-text { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
     padding: 16px 20px; margin: 10px 0; max-width: 860px; }
 }
+
+/* ===== MT-READING-02 课外阅读（DEV 11-30）=====
+ * 480 竖屏零回归口径：布局类规则 100% 在 min-width:1000 护栏内；
+ * 护栏外仅 .rd- 命名空间类型规则（.rd-* 只存在于本模块 DOM，现网零触达）。
+ * 复核：awk '/MT-READING-02/,0' style.css | grep -vE '^\s*(\/\*|\*|\}|@media|\{|\.rd-|\s*$)' 应无输出。 */
+.rd-badge { display: inline-block; background: #f0a30a; color: #fff; font-size: 11px; padding: 1px 7px; border-radius: 8px; vertical-align: middle; margin-left: 6px; }
+.rd-note { font-size: 13px; }
+.rd-body p { font-size: 18px; line-height: 1.75; margin: 0 0 12px; }   /* 验收：正文 ≥18px */
+.rd-toc-b { margin: 3px 4px 3px 0; }
+.rd-vcard { display: block; text-align: left; min-height: 64px; }
+.rd-skill { font-size: 12px; margin-left: 6px; }
+.rd-opt { margin: 2px 2px 2px 0; }
+@media (min-width: 1000px) {
+  .rd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
+  .rd-grid.rd-vocab { grid-template-columns: repeat(3, 1fr); }
+  .rd-cover { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px; border: 1px solid var(--line, #ddd); border-radius: 14px; background: var(--card, #fff); cursor: pointer; position: relative; text-align: left; }
+  .rd-cover-art { width: 54px; height: 66px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 30px; }
+  .rd-cover-t { font-weight: 700; font-size: 16px; }
+  .rd-cover-m { font-size: 12.5px; color: #666; }
+  .rd-cover-p { font-size: 12px; }
+  .rd-layout { display: grid; grid-template-columns: 230px 1fr; gap: 18px; margin-top: 8px; }
+  .rd-toc { display: flex; flex-direction: column; align-items: flex-start; }
+}
