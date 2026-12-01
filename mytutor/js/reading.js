@@ -9,7 +9,17 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function bank() { return window.MT.READING_BANK || { books: [] }; }
-  function bookOf(id) { var bs = bank().books || []; for (var i = 0; i < bs.length; i++) if (bs[i].id === id) return bs[i]; return null; }
+  /* MT-READING-07（DEV 12-01·A 案双件分家）：内网专属件 READING_BANK_INTERNAL 只由 server.py
+   * 对本机回环注入（Pages 公网版不引、sync-pages DIRECT 不含）；此处再做一道渲染面闸门：
+   * license=purchased 的条目必须"来自内网件"才可见——即便数据被误并进公网件也不会上架。 */
+  function bank0() { return window.MT.READING_BANK || { books: [] }; }
+  function internalBooks() { var ib = window.MT.READING_BANK_INTERNAL; return (ib && ib.internal && (ib.books || [])) || []; }
+  function bank() { return { books: (bank0().books || []).concat(internalBooks()) }; }
+  function visibleBooks() {
+    var ibIds = {}; internalBooks().forEach(function (b) { ibIds[b.id] = 1; });
+    return (bank().books || []).filter(function (b) { return b.license !== 'purchased' || ibIds[b.id]; });
+  }
+  function bookOf(id) { var bs = visibleBooks(); for (var i = 0; i < bs.length; i++) if (bs[i].id === id) return bs[i]; return null; }
   function store() { return window.MT.store; }
   function prog(bookId) { var g = store() && store().readingProgGet; return (g && g()) || {}; }
   function rpHas(p, i, chId) { var h = store() && store().readingProgHas; return h ? h(p, i, chId) : !!(p && p.done && p.done['C' + i]); }
@@ -17,7 +27,7 @@
 
   /* ---------- ① 书架页（横屏 2 列封面网格；竖屏单列块流） ---------- */
   function vHome() {
-    var bs = bank().books || [];
+    var bs = visibleBooks();   /* MT-READING-07：书架走购买面闸门 */
     var html = '<div class="card"><h2>📚 Reading Corner</h2>' +
       '<p class="muted">Pick a book. Read a chapter, then do the close-reading lesson.</p>';
     if (!bs.length) { html += '<p class="muted">No books yet — the librarian is filling the shelf.</p></div>'; return html; }
@@ -30,7 +40,7 @@
         '<span class="rd-cover-art" style="background:' + esc((b.cover && b.cover.bg) || '#888') + '">' + esc((b.cover && b.cover.emoji) || '📘') + '</span>' +
         '<span class="rd-cover-t">' + esc(b.title) + '</span>' +
         '<span class="rd-cover-m">' + esc(b.author) + ' · ' + (b.lexile ? b.lexile + 'L' + (b.lexile_approx ? ' · approx' : '') : '—') + ' · ' + nCh + ' ch.' +
-        (b.license ? ' · <b>' + esc(b.license) + '</b>' : '') + '</span>' +
+        (b.license ? ' · <b>' + esc(b.license) + '</b>' : '') + (b.provenance ? ' <span class="muted rd-prov">' + esc(b.provenance) + '</span>' : '') + '</span>' +
         (b.source === 'mock' ? '<span class="rd-badge">Sample</span>' : '') +
         '<span class="rd-cover-p muted">' + nDone + '/' + nCh + ' read</span>' +
         '</button>';
@@ -48,7 +58,7 @@
     var html = '<div class="card">' + '<a class="crumb" href="#/reading">← Reading Corner</a>' +
       '<h2>' + esc(b.title) + (b.source === 'mock' ? ' <span class="rd-badge">Sample</span>' : '') + '</h2>' +
       '<p class="muted">' + esc(b.author) + ' · ' + (b.lexile ? b.lexile + 'L' + (b.lexile_approx ? ' · approx' : '') : '—') +
-      (b.license ? ' · License: <b>' + esc(b.license) + '</b>' : '') +
+      (b.license ? ' · License: <b>' + esc(b.license) + '</b>' : '') + (b.provenance ? ' · <span class="muted rd-prov">' + esc(b.provenance) + '</span>' : '') +
       (b.source_url ? ' · <a href="' + esc(b.source_url) + '">' + esc(b.source_url) + '</a>' : '') + '</p>';
     if (b.grade_note) html += '<p class="muted rd-note">' + esc(b.grade_note) + '</p>';
     /* 章节导航（横屏左侧目录进 .rd-layout 网格；竖屏在顶部横排） */
