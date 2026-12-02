@@ -2,13 +2,15 @@
  * 三页全走 .rd- 命名空间类名（零新全局选择器）；布局类规则 100% 关进 style.css 的 min-width:1000 护栏，
  *   480 竖屏只落块流默认 → 现有页面零像素回归。
  * 判分红线沿用 practice 定版：自核对（"You be the judge"）＋evidence 回原文，进度只记完成度趋势不记逐题对错。
- * mock 披露红线沿用 MAP：book.source==='mock' 一律挂 Sample 标签（家长 11-22/11-27 对齐）。 */
+ * mock 披露红线沿用 MAP：book.source==='mock' 一律挂 Sample 标签（家长 11-22/11-27 对齐）。
+ * MT-READ-UI-1202（DEV 12-02·家长亲见 P1）：①hash 为阅读器视图权威（目录/Next 真跳章），已读可一键取消
+ *   （store.readingProgUnset 纯加、p.ch 不回退）；②长章内 Prev/Next 翻页（页码＝视图内瞬态，不进 store、
+ *   换章回章首、刷新不要求保留页位）；③按钮三态一致：到界禁用＋title 英文理由，死按钮清零。 */
 (function () {
   "use strict";
   window.MT = window.MT || {};
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function bank() { return window.MT.READING_BANK || { books: [] }; }
   /* MT-READING-07（DEV 12-01·A 案双件分家）：内网专属件 READING_BANK_INTERNAL 只由 server.py
    * 对本机回环注入（Pages 公网版不引、sync-pages DIRECT 不含）；此处再做一道渲染面闸门：
    * license=purchased 的条目必须"来自内网件"才可见——即便数据被误并进公网件也不会上架。 */
@@ -24,6 +26,20 @@
   function prog(bookId) { var g = store() && store().readingProgGet; return (g && g()) || {}; }
   function rpHas(p, i, chId) { var h = store() && store().readingProgHas; return h ? h(p, i, chId) : !!(p && p.done && p.done['C' + i]); }
   function nav(hash) { location.hash = hash; }
+
+  /* ---------- MT-READ-UI-1202② 章内翻页（视图内瞬态：module map，不进 store；换章由跳章处清零） ---------- */
+  var rdPages = {};
+  var PAGE_CHARS = 1600;
+  function pagePlan(paras) {
+    var pages = [], cur = [], n = 0;
+    (paras || []).forEach(function (t) {
+      cur.push(t); n += String(t).length + 1;
+      if (n >= PAGE_CHARS && cur.length >= 6) { pages.push(cur); cur = []; n = 0; }
+    });
+    if (cur.length) pages.push(cur);
+    if (!pages.length) pages = [[]];
+    return pages;
+  }
 
   /* ---------- ① 书架页（横屏 2 列封面网格；竖屏单列块流） ---------- */
   function vHome() {
@@ -48,13 +64,19 @@
     return html + '</div></div>';
   }
 
-  /* ---------- ② 阅读器（分章、正文 ≥18px、进度进 store） ---------- */
-  function vReader(bookId) {
+  /* ---------- ② 阅读器（hash 为视图权威：URL 章号＞p.ch 续读；钳位修回；正文 ≥18px；进度进 store） ---------- */
+  function vReader(bookId, segB) {
     var b = bookOf(bookId);
     if (!b) { nav('#/reading'); return ''; }
+    var chapters = b.chapters || [];
     var p = prog(bookId)[bookId] || { ch: 0, done: {} };
-    var idx = Math.min(Math.max(0, p.ch || 0), (b.chapters || []).length - 1);
-    var ch = (b.chapters || [])[idx] || { title: '', paras: [] };
+    /* MT-READ-UI-1202①：hash 带章号→章号权威；缺省→p.ch 续读语义（封面进书回最远章）；越界→钳位并把 hash 修回 */
+    var idx;
+    if (typeof segB === 'string' && /^\d+$/.test(segB)) idx = parseInt(segB, 10);
+    else idx = p.ch || 0;
+    idx = Math.min(Math.max(0, idx), Math.max(0, chapters.length - 1));
+    if (typeof segB === 'string' && /^\d+$/.test(segB) && String(idx) !== segB) nav('#/reading/' + bookId + '/' + idx);
+    var ch = chapters[idx] || { title: '', paras: [] };
     var html = '<div class="card">' + '<a class="crumb" href="#/reading">← Reading Corner</a>' +
       '<h2>' + esc(b.title) + (b.source === 'mock' ? ' <span class="rd-badge">Sample</span>' : '') + '</h2>' +
       '<p class="muted">' + esc(b.author) + ' · ' + (b.lexile ? b.lexile + 'L' + (b.lexile_approx ? ' · approx' : '') : '—') +
@@ -63,20 +85,33 @@
     if (b.grade_note) html += '<p class="muted rd-note">' + esc(b.grade_note) + '</p>';
     /* 章节导航（横屏左侧目录进 .rd-layout 网格；竖屏在顶部横排） */
     html += '<div class="rd-layout"><div class="rd-toc">';
-    (b.chapters || []).forEach(function (c, i) {
+    chapters.forEach(function (c, i) {
       html += '<button class="btn btn-sm ' + (i === idx ? 'btn-primary' : 'btn-ghost') + ' rd-toc-b" data-rd-go="#/reading/' + esc(b.id) + '/' + i + '">' +
         (rpHas(p, i, c.id) ? '✓ ' : (i + 1) + '. ') + esc(c.title) + '</button>';
     });
     html += '</div><div class="rd-body">';
     html += '<h3>' + esc(ch.title) + '</h3>';
-    (ch.paras || []).forEach(function (t) { html += '<p>' + esc(t) + '</p>'; });
+    /* MT-READ-UI-1202②：长章分页——到顶/到底 disabled（保持可见）＋title 英文理由 */
+    var pages = pagePlan(ch.paras);
+    var pgKey = bookId + '/' + idx;
+    var pg = Math.min(Math.max(0, rdPages[pgKey] || 0), pages.length - 1);
+    pages[pg].forEach(function (t) { html += '<p>' + esc(t) + '</p>'; });
+    if (pages.length > 1) {
+      html += '<div class="row" style="margin-top:10px;align-items:center">' +
+        '<button class="btn btn-ghost" data-rd-page="prev"' + (pg === 0 ? ' disabled title="You are at the first page of this chapter"' : '') + '>← Previous</button>' +
+        '<span class="muted" style="margin:0 12px">Page ' + (pg + 1) + ' of ' + pages.length + '</span>' +
+        '<button class="btn btn-ghost" data-rd-page="next"' + (pg === pages.length - 1 ? ' disabled title="You have reached the last page of this chapter"' : '') + '>Next →</button>' +
+        '</div>';
+    }
     html += '</div></div>';
-    /* 完成本读＋进精读；下一章 */
+    /* 完成本读（可一键取消＝toggle）＋进精读＋下一章（末章禁用而非消失） */
+    var doneNow = rpHas(p, idx, chapters[idx] ? chapters[idx].id : null);
     html += '<div class="row" style="margin-top:14px">' +
-      '<button class="btn btn-primary grow" data-rd-done="' + idx + '">' + (rpHas(p, idx, ((b.chapters || [])[idx] || {}).id) ? 'Chapter read ✓' : 'Mark chapter read') + '</button>' +
+      '<button class="btn btn-primary grow" data-rd-done="' + idx + '">' + (doneNow ? 'Chapter read ✓ (tap to undo)' : 'Mark chapter read') + '</button>' +
       '<button class="btn btn-ghost grow" data-rd-go="#/reading/' + esc(b.id) + '/lesson">🔍 Close reading</button>' +
-      (idx < (b.chapters || []).length - 1
-        ? '<button class="btn btn-ghost grow" data-rd-go="#/reading/' + esc(b.id) + '/' + (idx + 1) + '">Next chapter →</button>' : '') +
+      (idx < chapters.length - 1
+        ? '<button class="btn btn-ghost grow" data-rd-go="#/reading/' + esc(b.id) + '/' + (idx + 1) + '">Next chapter →</button>'
+        : '<button class="btn btn-ghost grow" disabled title="You are on the last chapter">Next chapter →</button>') +
       '</div></div>';
     return html;
   }
@@ -123,13 +158,36 @@
   /* ---------- 事件绑定 ---------- */
   function bind() {
     document.querySelectorAll('[data-rd-go]').forEach(function (el) {
-      el.onclick = function () { nav(el.getAttribute('data-rd-go')); };
+      el.onclick = function () {
+        var h = el.getAttribute('data-rd-go') || '';
+        /* MT-READ-UI-1202②：跳章处把目标章页码清零（换章回章首） */
+        var m = /^#\/reading\/([^/]+)\/(\d+)$/.exec(h);
+        if (m) rdPages[m[1] + '/' + parseInt(m[2], 10)] = 0;
+        nav(h);
+      };
     });
     document.querySelectorAll('[data-rd-done]').forEach(function (el) {
       el.onclick = function () {
         var h = (location.hash || '').split('/');
         var _i = parseInt(el.getAttribute('data-rd-done'), 10), _b = bookOf(h[2]);
-        if (store() && store().readingProgSet) store().readingProgSet(h[2], _i, ((_b && _b.chapters || [])[_i] || {}).id);
+        var _chId = ((_b && _b.chapters || [])[_i] || {}).id;
+        var st = store();
+        if (!st) return;
+        /* MT-READ-UI-1202①：先把 hash 钉在当前章（防封面续读入口标读后跳章），再 toggle 已读勾 */
+        var want = '#/reading/' + h[2] + '/' + _i;
+        if ((location.hash || '') !== want) nav(want);
+        var pB = ((st.readingProgGet && st.readingProgGet()) || {})[h[2]] || { ch: 0, done: {} };
+        if (rpHas(pB, _i, _chId)) { if (st.readingProgUnset) st.readingProgUnset(h[2], _i, _chId); }
+        else if (st.readingProgSet) st.readingProgSet(h[2], _i, _chId);
+        MT.app && MT.app.render && MT.app.render();
+      };
+    });
+    document.querySelectorAll('[data-rd-page]').forEach(function (el) {
+      el.onclick = function () {
+        if (el.disabled) return;
+        var h = (location.hash || '').split('/');
+        var key = h[2] + '/' + (parseInt(h[3], 10) || 0);
+        rdPages[key] = Math.max(0, (rdPages[key] || 0) + (el.getAttribute('data-rd-page') === 'next' ? 1 : -1));
         MT.app && MT.app.render && MT.app.render();
       };
     });
@@ -164,7 +222,7 @@
     var html;
     if (!r.a) html = vHome();
     else if (r.b === 'lesson') html = vLesson(r.a);
-    else html = vReader(r.a);
+    else html = vReader(r.a, r.b);   /* MT-READ-UI-1202①：章号进视图 */
     app.innerHTML = '<div class="view">' + html + '</div>';
     bind();
   }

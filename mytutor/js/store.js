@@ -155,6 +155,18 @@ window.MT = window.MT || {};
       saveState(s);
       return true;
     },
+    /* MT-READ-UI-1202（Chief 12-02 准·纯加）：取消某章已读勾——只删 done 键，不碰 p.ch（"最远已读"语义），
+     * 不碰任何既有 API；新 chId 键与旧 'C<idx>' 键两种形态一并删。 */
+    readingProgUnset: function (bookId, chIdx, chId) {
+      var s = loadState();
+      var p = (s.readingProg || {})[bookId];
+      if (!p || !p.done) return false;
+      var hit = false;
+      if (chId && p.done[chId]) { delete p.done[chId]; hit = true; }
+      if (p.done['C' + chIdx]) { delete p.done['C' + chIdx]; hit = true; }
+      if (hit) saveState(s);
+      return hit;
+    },
     readingLessonDoneGet: function () { return loadState().readingLessonDone || {}; }, /* { qid: {at} } 做过的精读题（趋势口径） */
     readingLessonDoneSet: function (qid) {
       var s = loadState();
