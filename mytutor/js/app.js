@@ -585,6 +585,9 @@ window.MT = window.MT || {};
       (MT.MAP_BANK && (MT.MAP_BANK.skills || MT.MAP_BANK.words || MT.MAP_BANK.items)
         ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/map" style="background:#1f8a70">📖 MAP Reading <span class="muted" style="color:#d9f2ea">· Skills · Words · Practice</span></button></div>'
         : '') +
+      (MT.QUIZ_1204 && MT.QUIZ_1204.questions && MT.QUIZ_1204.questions.length
+        ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/enquiz" style="background:#c65d21">✍️ Week 12–14 Quiz Practice <span class="muted" style="color:#fbe4d5">· 6 groups · 5 each</span></button></div>'
+        : '') +
       (MT.READING_BANK && MT.READING_BANK.books && MT.READING_BANK.books.length
         ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/reading" style="background:#b0562e">📚 Reading Corner <span class="muted" style="color:#f3ddd0">· Chapter books · Close reading</span></button></div>'
         : '') +
@@ -3020,7 +3023,71 @@ window.MT = window.MT || {};
     return html + '</div>';
   }
 
+  /* ===== MT-EN-QUIZ-1204 · Week 12–14 quiz practice（数据＝MT.QUIZ_1204，只增不改） ===== */
+  var eqState = null;
+  function vEnQuiz(r) {
+    var bank = MT.QUIZ_1204;
+    if (!bank || !bank.questions || !bank.questions.length) {
+      mount('<div class="card"><h2>Quiz practice</h2><p class="muted">Questions are on the way.</p></div>', 'english'); bindGo(); return;
+    }
+    var names = { G1: '✍️ Sentence writing', G2: '🔁 To Be verbs', G3: '📑 Text features', G4: '🔤 Vowel teams ue/ui/ew/ay', G5: '📖 Wilma Rudolph', G6: '📏 Abbreviations' };
+    var byGroup = {}, order = [];
+    bank.questions.forEach(function (q) { if (!byGroup[q.group]) { byGroup[q.group] = []; order.push(q.group); } byGroup[q.group].push(q); });
+    var html = '<div class="card"><h2>Week 12–14 Quiz Practice</h2><p class="muted">Six groups · five questions each · from this week’s workbook.</p>';
+    order.forEach(function (g) {
+      var weak = byGroup[g].some(function (q) { return q.weak; });
+      html += '<button class="topic-card" data-go="#/enquiz/' + esc(g) + '" style="width:100%;text-align:left;margin:6px 0"><strong>' + esc(names[g] || g) + '</strong>' +
+        '<span class="muted"> · ' + byGroup[g].length + ' questions' + (weak ? ' · teacher flagged' : '') + '</span></button>';
+    });
+    html += '</div>';
+    mount(html, 'english'); bindGo();
+  }
+  function vEnQuizRun(g) {
+    var qs = ((MT.QUIZ_1204 || {}).questions || []).filter(function (q) { return q.group === g; });
+    if (!qs.length) { go('#/enquiz'); return; }
+    eqState = { g: g, qs: qs, idx: 0, correct: 0, answered: false };
+    renderEnQuizQ();
+  }
+  function renderEnQuizQ() {
+    var s = eqState;
+    if (!s) { go('#/enquiz'); return; }
+    if (s.idx >= s.qs.length) {
+      mount('<div class="card"><h2>Done! 🎉</h2><p style="font-size:22px">You got <strong>' + s.correct + ' / ' + s.qs.length + '</strong> right.</p>' +
+        '<div class="row" style="margin-top:12px"><button class="btn btn-primary grow" id="eq-retry">Try again</button>' +
+        '<button class="btn btn-ghost grow" data-go="#/enquiz">All groups</button></div></div>', 'english');
+      bindGo();
+      var rb = document.getElementById('eq-retry'); if (rb) rb.onclick = function () { vEnQuizRun(s.g); };
+      return;
+    }
+    var q = s.qs[s.idx];
+    var html = '<div class="card"><p class="muted">Question ' + (s.idx + 1) + ' of ' + s.qs.length + '</p>' +
+      '<h2 style="line-height:1.45">' + esc(q.q) + '</h2><div id="eq-opts">';
+    q.options.forEach(function (o, i) {
+      html += '<button class="btn eq-opt" data-i="' + i + '" style="display:block;width:100%;margin:8px 0;text-align:left">' + 'ABCD'[i] + '. ' + esc(o) + '</button>';
+    });
+    html += '</div><div id="eq-fb" class="muted" style="margin-top:8px"></div></div>';
+    mount(html, 'english');
+    var btns = qsa('#eq-opts .eq-opt');
+    btns.forEach(function (b) {
+      b.onclick = function () {
+        if (s.answered) return;
+        s.answered = true;
+        var pick = q.options[+b.getAttribute('data-i')];
+        var ok = (pick === q.a);
+        if (ok) s.correct++;
+        btns.forEach(function (x) { x.disabled = true; });
+        b.style.background = ok ? '#2e9e5b' : '#d64545'; b.style.color = '#fff';
+        if (!ok) { var ab = btns[q.options.indexOf(q.a)]; if (ab) { ab.style.background = '#2e9e5b'; ab.style.color = '#fff'; } }
+        document.getElementById('eq-fb').innerHTML = (ok ? '✅ Correct! ' : '❌ Not quite. ') + esc(q.explain) +
+          '<div style="margin-top:10px"><button class="btn btn-primary" id="eq-next">' + (s.idx + 1 < s.qs.length ? 'Next →' : 'See results') + '</button></div>';
+        document.getElementById('eq-next').onclick = function () { s.idx++; s.answered = false; renderEnQuizQ(); };
+        if (VO && VO.say) VO.say(q.a, { lang: 'en-US' });
+      };
+    });
+  }
+
   var VIEWS = {
+    enquiz: function (r) { r.a ? vEnQuizRun(r.a) : vEnQuiz(r); },
     home: vHome, subject: vSubject, preview: function (r) { r.b ? vPreviewDetail(r) : vPreviewList(r); },
     recite: vRecite, setup: vSetup, quiz: vQuiz, result: vResult, chat: vChat, wrongbook: vWrongbook, parent: vParent,
     essay: function (r) { r.a ? (r.b ? vEssayUnit(r) : vEssayLevel(r)) : vEssayHome(); },
