@@ -273,9 +273,14 @@ window.MT = window.MT || {};
       aiReviewing: 'Teacher is reading your work…',
       score: 'Score', perfect: 'Perfect run!', again: '🔁 Play again', home: '🏠 Home',
       wrongbook: '📕 Mistakes', stars: 'stars',
+      /* 1210S 缺陷修复（DEV，12-10）：EN 表扬池混入 4 条与 cheers 池重复的错答话术
+       * （'So close! Try once more.'/'Check the hint!'/'Almost — look at the units!'/
+       * 'One more try — you can do it!'）→ pickOne 均匀随机（L22），答对约 44% 概率见
+       * 重试文案（quizLang 默认 en，波及全科目；1210S 批 7 冒烟 4 题实机捕获）。
+       * 修：删 4 条，留 5 条正向表扬与 zh 池同数量；zh 池一字未动。
+       * 测试：engineering/my-tutor-math/test-praises-pool-1210s.js（修前红 T2/T3，修后全绿） */
       praises: ['Great job! 🌟', 'Perfect! Show it to your parents!', 'Nice thinking!', "You've got this!",
-                 'So close! Try once more.', 'Check the hint!', 'Almost — look at the units!',
-                 "You're getting better every time!", 'One more try — you can do it!'],
+                 "You're getting better every time!"],
       cheers: ['So close! Try once more.', 'Check the hint!', 'Let\'s slow down and read it again.',
                "Almost — look at the units!", 'One more try — you can do it!'],
       timeUsed: 'Time', seconds: 's', minutes: 'm', correctOf: 'correct',
@@ -356,6 +361,10 @@ window.MT = window.MT || {};
     /* 卷面新槽位（MATH-02） */
     open_number_line: '开放数轴', bar_model: '条形模型', place_value: '数位与方块',
     table_read: '读表', pattern: '图形规律', square_count: '数方块',
+    /* MT-POLISH-1203②补挂（D-R11-3 同族：INGEST-03 数学七型＋clock_time 交付时标签表未含，chip 显裸 id） */
+    len_conv: '单位换算', strategy_comp: '分步加法', number_form: '组两位数', shape_tf: '图形判断',
+    area_rowcol: '按行算面积', perimeter_fix: '周长练习', vertical_orig: '竖式减法（原题）',
+    clock_time: '一刻钟报时',
     vocab_match: '词义匹配', vocab_sent: '选词填空', vocab_def: '看义选词', spell_rule: '拼读规则',
     grammar: '语法', reading_skill: '阅读技能', alpha_order: '字母顺序', writing: '写作',
     sci: '科学',
@@ -373,6 +382,11 @@ window.MT = window.MT || {};
     /* 卷面新槽位（MATH-02） */
     open_number_line: 'Open Number Line', bar_model: 'Bar Model', place_value: 'Place Value',
     table_read: 'Read the Table', pattern: 'Figure Patterns', square_count: 'Count the Squares',
+    /* MT-POLISH-1203②补挂（英面，同上八键） */
+    len_conv: 'Unit Conversions', strategy_comp: 'Partial Sums', number_form: 'Making 2-Digit Numbers',
+    shape_tf: 'Shapes: True or False', area_rowcol: 'Area by Rows', perimeter_fix: 'Perimeter Practice',
+    vertical_orig: 'Subtraction Columns', clock_time: 'Quarter Past & To',
+    u45: 'U45 Review',   /* MT-MATH-U45-1210P: chip label; math UI is English-only */
     listen: 'Listening', cn2en: 'Chinese → English', en2cn: 'English → Chinese', spell: 'Spelling',
     cloze: 'Fill in the Blank', phrase: 'Situations & Phrases', vocab_match: 'Word Meanings',
     vocab_sent: 'Fill in the Blank', vocab_def: 'Match the Meaning', spell_rule: 'Phonics',
@@ -601,6 +615,9 @@ window.MT = window.MT || {};
   /* ================= 视图 2：科目菜单 ================= */
   function vSubject(r) {
     var subj = r.a;
+    /* MT-POLISH-1203④：Essay 正典模块在 #/essay（L1/L3 自有流程，ESSAY-MOD-01）；#/subject/essay 无主题可列，
+     * 且其 Start practice 会经 genQ 的 bySubj 回落静默出数学习题——科目页对 essay 一律 redirect 正典口 */
+    if (subj === 'essay') { go('#/essay'); return; }
     if (!cfg.subjects || !cfg.subjects[subj]) { go('#/home'); return; }
     var html = subjectHead(subj) +
       '<div class="row" style="margin:10px 0">' +
@@ -1112,6 +1129,10 @@ window.MT = window.MT || {};
           return '<details class="w-rubric"><summary>' + (quizLang === 'zh' ? '📋 老师会看这些' : '📋 What the teacher looks for') + '</summary><ul>' +
             ck.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></details>';
         })() : '');
+    /* MT-MATH-U45-1210P: clean redrawn figures only (figClean-gated), through the existing
+     * AMC figure channel style. The 20261108 scan ban is untouched: teacher-marked original scans
+     * never carry figClean, so no <img> re-enters for any existing bank. */
+    if (q.figClean && q.img) html += '<div class="amc-fig" style="margin:8px 0"><img src="' + esc(q.img) + '" alt="question figure" style="max-width:100%;border-radius:10px"></div>';
     if (q.table) html += tableHtml(q.table);
     if (q.rows && q.rows.length) {
       html += '<div class="q-text q-mono" style="margin-top:8px">' + q.rows.map(function (r) { return esc(String(r)); }).join('\n') + '</div>';
@@ -2736,12 +2757,23 @@ window.MT = window.MT || {};
       box.setAttribute('data-on', '1');
       /* Chief 11-19 接口约定：ans 未双源核（留空/非法）→ 不并列 Answer、永不硬造；后补即点亮。
        * 形态互锁：五选题答案必须是指派字母；数字解答案只配自由作答形态（数字串），串形＝视同未验证 */
+      /* MT-AMC-INGEST-1207（Chief 裁准 Researcher 票拟④）：分支三——无选项题（options==null）且
+       * 答案为单字母 A–E（看图选字母题，选项在图内）⇒ 视同已核；null 答案与非单字母串形仍走未核分支 */
       var shapeOk = q.options ? ('ABCDE'.includes(q.answer) && q.options[q.answer])
-                              : (q.answer != null && q.answer !== '' && !'ABCDE'.includes(String(q.answer)));
-      var ansSide = q.options ? '(' + esc(q.answer) + ') ' + esc(q.options[q.answer]) : esc(String(q.answer));
+                              : (q.answer != null && q.answer !== '' &&
+                                 (!'ABCDE'.includes(String(q.answer)) || /^[A-E]$/.test(String(q.answer))));
+      var ansSide = q.options ? '(' + esc(q.answer) + ') ' + esc(q.options[q.answer])
+                              : (/^[A-E]$/.test(String(q.answer)) ? '(' + esc(String(q.answer)) + ')' : esc(String(q.answer)));
+      /* MT-AMC-UI-1207（家长 12-07 令「AMC 答案和讲解」）：explain 在场→Answer 行下加一段讲解；
+       * explain 缺省/空→外观与现状逐字同（零回归）；shapeOk 假（答案未核）分支不动、永不硬显讲解 */
+      var explainHtml = (shapeOk && q.explain && String(q.explain).trim())
+        ? '<div class="card" style="background:#f4f6fb;box-shadow:none;margin:8px 0 4px">' +
+          '<p style="margin:2px 0 4px"><b>How to solve it</b></p>' +
+          '<p style="margin:2px 0">' + esc(String(q.explain)) + '</p></div>'
+        : '';
       box.innerHTML = shapeOk
         ? '<p style="font-size:19px;margin:8px 0">Your answer: <b>' + esc(mine) + '</b>&nbsp;·&nbsp;Answer: <b>' + ansSide + '</b></p>' +
-          '<p class="muted">Did you get the same? You be the judge — school checks the rest.</p>'
+          '<p class="muted">Did you get the same? You be the judge — school checks the rest.</p>' + explainHtml
         : '<p style="font-size:19px;margin:8px 0">Your answer: <b>' + esc(mine) + '</b></p>' +
           '<p class="muted">Answer not verified yet — ask your teacher.</p>';
       qs('#amc-reveal').disabled = true; qs('#amc-reveal').textContent = 'Checked 👍';
