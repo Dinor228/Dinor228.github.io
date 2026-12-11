@@ -5141,10 +5141,298 @@
   }
 ];
   /*REAL-END*/
+  /* ===== MT-READ-1210B (DEV 12-11): catalog-only booklist cards —
+   * 12 in-copyright commercial titles from a third-party teacher post
+   * (parent photos 12-10). Chief ruled license='catalog-only' (schema
+   * addition to 'PD'|'free'|'purchased'): cards carry NO book text and
+   * NO chapters; reading.js renders them as a card wall + guidance view,
+   * never the reader. Source: staging/incoming-1210-reading/
+   * booklist-draft.json (c71a0f68…) + guidance-draft.md (6dee7f9b…);
+   * all guidance questions self-authored (MAP red line 11-22).
+   * If the parent later provides a copy of a title, that book moves to
+   * license='purchased' + LAN-only per the 12-01 ruling.
+   * Lexile: only The City of Ember verified by direct fetch; the other
+   * 11 are single-source pending recheck (full status in lexile_status). */
+  var CATALOG = {
+    "license": "catalog-only",
+    "disclosure": "Booklist from a third-party teacher's social-media post (photos by parent, 2026-12-10). Not NWEA official. Catalog cards only — this app does not carry the books' text.",
+    "levels": {
+      "G3-4": {
+        "title": "Whole-book reading - from \"finished it\" to evidence-based expression",
+        "practice": "retell -> summary -> evidence-based response",
+        "focus": [
+          "Characters and motivations - do not just label a character good or kind; explain WHY the character made a choice.",
+          "Plot and cause-effect - see how conflicts, turns, and events connect; do not write a flat list of things that happened.",
+          "Theme and evidence - a theme is not one word; use details from across chapters to explain what the book is really about.",
+          "Vocabulary and background knowledge - learn important words, word parts, and background on purpose so long texts stay understandable."
+        ],
+        "note": "Finishing the book is only the start; what you say about it must have evidence."
+      },
+      "G4-5": {
+        "title": "Long-text analysis - from comprehension to analytical reasoning",
+        "practice": "comprehension -> analysis -> CER",
+        "focus": [
+          "Characters and point of view - compare what different characters experience, choose, and believe; notice how the point of view shapes what you understand.",
+          "The author's craft - notice how the author builds structure, conflict, clues, and language, and what those choices do to the reader.",
+          "Evidence and reasoning - do not only find a line of evidence; explain WHY that evidence supports your idea.",
+          "Across texts and academic expression - compare themes, viewpoints, and methods across texts, then move into discussion and academic writing."
+        ],
+        "note": "Change the task first, then change the book."
+      }
+    },
+    "habits": [
+      "Retell the story in your own words.",
+      "Summarize it in a few sentences.",
+      "Self-check: what was my view, what was my evidence, what was my reasoning?"
+    ],
+    "books": [
+      {
+        "id": "cat-because-of-winn-dixie",
+        "title": "Because of Winn-Dixie",
+        "author": "Kate DiCamillo",
+        "level": "G3-4",
+        "lexile": 670,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://hub.lexile.com/find-a-book/details/9780763607760/",
+        "license": "catalog-only",
+        "fit_note": "670L below Elvis 900L = fluent-read zone; good for independent reading with depth focus (theme/evidence)",
+        "questions": [
+          "Why does Opal keep Winn-Dixie so close? Point to one scene that shows it.",
+          "Opal makes friends quickly in this town. Name one person she befriends and explain what that says about her."
+        ],
+        "cover": {
+          "emoji": "🐕",
+          "bg": "#c2703d"
+        }
+      },
+      {
+        "id": "cat-charlotte-s-web",
+        "title": "Charlotte's Web",
+        "author": "E.B. White (pictures by Garth Williams)",
+        "level": "G3-4",
+        "lexile": 680,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://hub.lexile.com/find-a-book/details/9780590505840/",
+        "license": "catalog-only",
+        "fit_note": "680L below current = fluent read; classic for character-motivation and theme work",
+        "questions": [
+          "Why does Wilbur trust Charlotte? Find one moment where she proves it.",
+          "Some readers say this book is about friendship; others say it is about saying goodbye. Which do you think, and what evidence from the book supports you?"
+        ],
+        "cover": {
+          "emoji": "🕸️",
+          "bg": "#6b7fa8"
+        }
+      },
+      {
+        "id": "cat-the-one-and-only-ivan",
+        "title": "The One and Only Ivan",
+        "author": "Katherine Applegate",
+        "level": "G3-4",
+        "lexile": 570,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://hub.lexile.com/find-a-book/details/9780061992254/",
+        "license": "catalog-only",
+        "fit_note": "570L well below current = easiest of the list; fluent read, first-person perspective practice",
+        "questions": [
+          "Ivan describes everything he sees from the cage. How does that point of view change how you feel about the circus?",
+          "Why does Ivan decide to help Ruby's egg? What does that choice tell you about who he has become?"
+        ],
+        "cover": {
+          "emoji": "🐘",
+          "bg": "#8a8f98"
+        }
+      },
+      {
+        "id": "cat-the-wild-robot",
+        "title": "The Wild Robot",
+        "author": "Peter Brown",
+        "level": "G3-4",
+        "lexile": 740,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://hub.lexile.com/find-a-book/details/9780316316668/",
+        "license": "catalog-only",
+        "fit_note": "740L near current = readable stretch; short chapters suit G2 attention span",
+        "questions": [
+          "Roz starts by following rules and ends by caring. Point to one event that changed her.",
+          "The animals do not trust Roz at first. What do they learn about her, and how?"
+        ],
+        "cover": {
+          "emoji": "🤖",
+          "bg": "#4a7f8c"
+        }
+      },
+      {
+        "id": "cat-frindle",
+        "title": "Frindle",
+        "author": "Andrew Clements",
+        "level": "G3-4",
+        "lexile": 830,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://www.simonandschuster.com/books/Frindle/Andrew-Clements/9780689818769",
+        "license": "catalog-only",
+        "fit_note": "830L near current = stretch; school-humor plot holds a 7-year-old reader",
+        "questions": [
+          "Is frindle a real word by the end of the book? Use two events from the story to argue your side.",
+          "Mrs. Ivanova never gets angry at Nick. Why does that matter for how the prank ends?"
+        ],
+        "cover": {
+          "emoji": "✏️",
+          "bg": "#b08a3e"
+        }
+      },
+      {
+        "id": "cat-the-mouse-and-the-motorcycle",
+        "title": "The Mouse and the Motorcycle",
+        "author": "Beverly Cleary",
+        "level": "G3-4",
+        "lexile": 860,
+        "lexile_status": "single-source-pending-recheck (rif.org 405 human-verification, not re-checkable this session)",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://www.rif.org/literacy-central/book/mouse-and-motorcycle",
+        "license": "catalog-only",
+        "fit_note": "860L near current = stretch; note: some editions measure lower - edition matters",
+        "questions": [
+          "Keith is kind to Ralph at first, then careless. Find the moment Ralph decides for himself.",
+          "What makes Ralph brave in this adventure? Point to one scene that shows it."
+        ],
+        "cover": {
+          "emoji": "🏍️",
+          "bg": "#8c5a4a"
+        }
+      },
+      {
+        "id": "cat-wonder",
+        "title": "Wonder",
+        "author": "R.J. Palacio",
+        "level": "G4-5",
+        "lexile": 790,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://hub.lexile.com/find-a-book/details/9780375869020",
+        "license": "catalog-only",
+        "fit_note": "790L below current = fluent read; multi-perspective structure is exactly the G4-5 point-of-view focus",
+        "questions": [
+          "The book tells the story from several people's points of view. Name two narrators and explain how their view of Auggie differs.",
+          "Why does the author let characters change their minds about each other? Find one example."
+        ],
+        "cover": {
+          "emoji": "🌟",
+          "bg": "#b8860b"
+        }
+      },
+      {
+        "id": "cat-front-desk",
+        "title": "Front Desk",
+        "author": "Kelly Yang",
+        "level": "G4-5",
+        "lexile": 640,
+        "lexile_status": "single-source-pending-recheck (rif.org 405, not re-checkable)",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://www.rif.org/literacy-central/book/front-desk",
+        "license": "catalog-only",
+        "fit_note": "640L below current = fluent read; contemporary realistic fiction",
+        "questions": [
+          "Mia keeps a notebook of rules she breaks. Why does the author show us those pages?",
+          "Mia says something is \"not fair\" many times. What does she do about it, and does that change by the end?"
+        ],
+        "cover": {
+          "emoji": "🛎️",
+          "bg": "#4a7a6b"
+        }
+      },
+      {
+        "id": "cat-holes",
+        "title": "Holes",
+        "author": "Louis Sachar",
+        "level": "G4-5",
+        "lexile": 660,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://school.teachingbooks.net/tb.cgi?tid=3108",
+        "license": "catalog-only",
+        "fit_note": "660L below current = fluent read; interleaved plot trains cause-effect tracking (photo3 focus 02)",
+        "questions": [
+          "Three storylines happen at once and connect at the end. Pick one connection and explain how the clues were planted earlier.",
+          "Why does Zero dig? Trace his reasons from the first chapter to the last."
+        ],
+        "cover": {
+          "emoji": "🕳️",
+          "bg": "#9a7b4f"
+        }
+      },
+      {
+        "id": "cat-hatchet",
+        "title": "Hatchet",
+        "author": "Gary Paulsen",
+        "level": "G4-5",
+        "lexile": 1020,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://shop.scholastic.com/teachers-ecommerce/teacher/books/hatchet-9780545462204.html",
+        "license": "catalog-only",
+        "fit_note": "1020L above Elvis 900L = challenging; suggest shared reading rather than solo (annotation only)",
+        "questions": [
+          "Bill makes many mistakes while Brian learns to survive. Which mistake helps Brian most, and how?",
+          "How does Brian's thinking change from chapter 1 to the end? Point to two moments."
+        ],
+        "cover": {
+          "emoji": "🪓",
+          "bg": "#6b8e4e"
+        }
+      },
+      {
+        "id": "cat-the-lightning-thief",
+        "title": "The Lightning Thief",
+        "author": "Rick Riordan",
+        "level": "G4-5",
+        "lexile": 680,
+        "lexile_status": "single-source-pending-recheck",
+        "lexile_label": "pending recheck",
+        "lexile_source": "https://hub.lexile.com/find-a-book/details/9780786856299/",
+        "license": "catalog-only",
+        "fit_note": "680L below current = fluent read despite series reputation; high engagement payoff",
+        "questions": [
+          "Percy narrates in his own voice, funny and blunt. How does that voice change scary scenes?",
+          "Grover hides something from Percy. Find the clue and explain what it means."
+        ],
+        "cover": {
+          "emoji": "⚡",
+          "bg": "#7a5ea8"
+        }
+      },
+      {
+        "id": "cat-the-city-of-ember",
+        "title": "The City of Ember",
+        "author": "Jeanne DuPrau",
+        "level": "G4-5",
+        "lexile": 680,
+        "lexile_status": "VERIFIED-direct-fetch",
+        "lexile_label": "verified",
+        "lexile_source": "https://www.readbrightly.com/books/9780375822742/the-city-of-ember-by-jeanne-duprau/ (fetched 2026-12-10, HTTP 200, 'Reading level: Lexile: 680L | ATOS: 5.0')",
+        "license": "catalog-only",
+        "fit_note": "680L below current = fluent read; mystery structure suits evidence-hunting practice (photo3 focus 03)",
+        "questions": [
+          "Lina finds part of an old message. Explain, step by step, how the clues lead the two friends to a decision.",
+          "The people of Ember follow the rules of the mayor but ignore the past. What does the author want readers to notice about that?"
+        ],
+        "cover": {
+          "emoji": "🏛️",
+          "bg": "#8a6b4a"
+        }
+      }
+    ]
+  };
+
   var BOOKS = REAL_BOOKS.concat([{
     id: 'BK-mock-lantern',
     title: 'The Paper Lantern',
-    author: 'MT Demo（self-authored placeholder）',
+    author: 'MT Demo (self-authored placeholder)',
     lexile: 900,
     lexile_src: ['mock://estimate-skeleton-1', 'mock://estimate-skeleton-2'],
     license: 'PD',
@@ -5197,6 +5485,7 @@
     schema: 'reading-1.0',
     mock: true,
     books: BOOKS,
+    catalog: CATALOG,
     source: 'MT-READING-02 骨架 mock 书（自撰）；真书单候 MT-READING-01（Researcher）交件换弹夹'
   };
 })();
