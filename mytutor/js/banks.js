@@ -3967,7 +3967,11 @@ MT.banks = {
    *   NUMBER_FORM（数字形式）· ROUND（四舍五入）· PARTITION（等分）· TIME_CLOCK（钟点）
    * MONEY_USD 也不单建槽：$ 推理题并入 word120 的 mode:'usd'（MATH-ET-07）。 */
   /* == MATH-02 DATA == */
-  /* == MATH-02 DATA（构建净化：内部生成注记与配图路径注释已按 MT-PAGES-01 G1 移除）== */
+  /* 由 engineering/my-tutor-math/build-math-data.mjs 生成（MATH-02）。不要手改本区块，改数据请改抽取件后重跑脚本。
+     生成时间 2026-11-05T18:04:26.526Z｜原题 75 条｜槽位 MATH_ONL=1 MATH_BARMODEL=2 MATH_PLACE=4 MATH_TABLE=1 MATH_PATTERN=0 MATH_SQUARE=1
+     pending（未作答、不判分、不进弱点权重）12 条｜动手题（量/画，不判分）2 条｜弱点加权 11 条｜降日常池 8 条｜题型兜底讲解 48 条
+     配图 15 页 → my-tutor/static/img/paper/（needsFigure=17 条需看图作答）｜存疑标记 9 条
+*/
   "MATH_ORIGINS": [
    {
     "type": "calc120_add",
@@ -5210,6 +5214,26 @@ MT.banks = {
       "explain": "Ones: 1 − 7 needs regrouping — borrow a ten to get 11 − 7 = 4. Tens: 3 − 2 = 1. So 41 − 27 = 14.",
       "explainZh": "个位 1−7 不够减，借 1 个十变 11−7＝4；十位剩 3−2＝1，所以 41−27＝14。" }
   ],
+  /* MT-MATH-TIME-1203B（DEV 12-03）：认识钟表自编组——Quarter Past/To・同刻多表达・看针读时，
+   * 源＝engineering/my-tutor-math/math-time-telling-pack.json（针 8e5daaa7…，license=original 自编零搬真题），
+   * 三组 [5,5,5] 答案分布 A4/B4/C4/D3；池 daily＝家庭练习，不进期中模拟卷 53 题结构（同 INGEST-03 判例） */
+  "MATH_CLOCKQ": [
+    {"type":"clock_time","no":"T1·Q1","q":"It is 2:15. Which one means the same time?","a":"quarter past two","opts":["quarter past two","quarter to two","quarter past three","half past two"],"pool":"daily","src":"〔自编·math-time-telling T1·Q1〕","explain":"At 2:15 the minute hand has gone a quarter of the way around, so we say quarter past two. Quarter to two would be 1:45.","explainZh":"","skill":"quarter past / quarter to"},
+    {"type":"clock_time","no":"T1·Q2","q":"It is 7:45. Which one means the same time?","a":"quarter to eight","opts":["quarter past eight","quarter to eight","quarter to seven","half past eight"],"pool":"daily","src":"〔自编·math-time-telling T1·Q2〕","explain":"At 7:45 there are 15 minutes left before 8, so we say quarter to eight — the hour word moves on to eight.","explainZh":"","skill":"quarter past / quarter to"},
+    {"type":"clock_time","no":"T1·Q3","q":"The minute hand points to 3 and the hour hand has passed 4. What time is it?","a":"quarter past four","opts":["quarter to four","half past four","quarter past four","quarter past three"],"pool":"daily","src":"〔自编·math-time-telling T1·Q3〕","explain":"The minute hand on 3 means 15 minutes, a quarter. The hour hand has passed 4, so it is quarter past four.","explainZh":"","skill":"quarter past / quarter to"},
+    {"type":"clock_time","no":"T1·Q4","q":"The minute hand points to 9 and the hour hand is between 10 and 11. What time is it?","a":"quarter to eleven","opts":["quarter past eleven","quarter past ten","half past eleven","quarter to eleven"],"pool":"daily","src":"〔自编·math-time-telling T1·Q4〕","explain":"The minute hand on 9 means 15 minutes before the next hour. The hour hand is going to 11, so it is quarter to eleven.","explainZh":"","skill":"quarter past / quarter to"},
+    {"type":"clock_time","no":"T1·Q5","q":"When we say 'quarter past', how many minutes have passed after the hour?","a":"15 minutes","opts":["15 minutes","30 minutes","45 minutes","60 minutes"],"pool":"daily","src":"〔自编·math-time-telling T1·Q5〕","explain":"A quarter of an hour is 15 minutes, so quarter past means 15 minutes after the hour.","explainZh":"","skill":"quarter past / quarter to"},
+    {"type":"clock_time","no":"T2·Q1","q":"It is 11:15. Which one does NOT mean the same time?","a":"quarter to eleven","opts":["eleven fifteen","quarter to eleven","quarter past eleven","quarter after eleven"],"pool":"daily","src":"〔自编·math-time-telling T2·Q1〕","explain":"11:15 can be eleven fifteen, quarter past eleven, or quarter after eleven. Quarter to eleven is 10:45, a different time.","explainZh":"","skill":"multiple-expression swap"},
+    {"type":"clock_time","no":"T2·Q2","q":"Which one means the same as 'quarter to seven'?","a":"fifteen minutes before seven","opts":["forty-five minutes before seven","fifteen minutes after seven","fifteen minutes before seven","quarter past seven"],"pool":"daily","src":"〔自编·math-time-telling T2·Q2〕","explain":"Quarter to seven means 15 minutes before 7, which is 6:45. The teacher also writes it as 15 min to/before 7.","explainZh":"","skill":"multiple-expression swap"},
+    {"type":"clock_time","no":"T2·Q3","q":"'30 min after 10' means the same as which one?","a":"half past ten","opts":["quarter past ten","half past eleven","thirty minutes before ten","half past ten"],"pool":"daily","src":"〔自编·math-time-telling T2·Q3〕","explain":"30 minutes is half an hour, so 30 min after 10 is half past ten, or 10:30.","explainZh":"","skill":"multiple-expression swap"},
+    {"type":"clock_time","no":"T2·Q4","q":"It is 4:15. Which of these is another correct way to say it?","a":"quarter after four","opts":["quarter after four","quarter to four","quarter after three","forty-five minutes after four"],"pool":"daily","src":"〔自编·math-time-telling T2·Q4〕","explain":"Quarter after means the same as quarter past, so 4:15 is quarter after four. 45 minutes after 4 would be 4:45.","explainZh":"","skill":"multiple-expression swap"},
+    {"type":"clock_time","no":"T2·Q5","q":"It is 12:45. Which is another correct way to say it?","a":"quarter to one","opts":["quarter past one","quarter to one","quarter to twelve","forty-five minutes after one"],"pool":"daily","src":"〔自编·math-time-telling T2·Q5〕","explain":"At 12:45 there are 15 minutes left before 1, so the hour word moves on: quarter to one.","explainZh":"","skill":"multiple-expression swap"},
+    {"type":"clock_time","no":"T3·Q1","q":"The minute hand points to 3 and the hour hand is between 8 and 9. What time is it?","a":"quarter past eight","opts":["quarter past nine","half past eight","quarter past eight","quarter to nine"],"pool":"daily","src":"〔自编·math-time-telling T3·Q1〕","explain":"The minute hand on 3 means 15 minutes. The hour hand has passed 8, so it is quarter past eight.","explainZh":"","skill":"read clock hands"},
+    {"type":"clock_time","no":"T3·Q2","q":"The minute hand points to 9 and the hour hand is between 5 and 6. What time is it?","a":"quarter to six","opts":["quarter past six","quarter past five","quarter to five","quarter to six"],"pool":"daily","src":"〔自编·math-time-telling T3·Q2〕","explain":"The minute hand on 9 means a quarter before the next hour, so it is quarter to six, or 5:45.","explainZh":"","skill":"read clock hands"},
+    {"type":"clock_time","no":"T3·Q3","q":"The minute hand points to 12 and the hour hand points to 9. What time is it?","a":"nine o'clock","opts":["nine o'clock","nine thirty","twelve o'clock","twelve thirty"],"pool":"daily","src":"〔自编·math-time-telling T3·Q3〕","explain":"The minute hand on 12 means o'clock, and the hour hand on 9 makes it nine o'clock.","explainZh":"","skill":"read clock hands"},
+    {"type":"clock_time","no":"T3·Q4","q":"The minute hand points to 6 and the hour hand has passed 2. What time is it?","a":"half past two","opts":["two o'clock","half past two","half past three","quarter past two"],"pool":"daily","src":"〔自编·math-time-telling T3·Q4〕","explain":"The minute hand on 6 means half past. The hour hand has passed 2, so it is half past two.","explainZh":"","skill":"read clock hands"},
+    {"type":"clock_time","no":"T3·Q5","q":"What time is 'fifteen minutes before nine'?","a":"8:45","opts":["9:15","8:15","8:45","9:45"],"pool":"daily","src":"〔自编·math-time-telling T3·Q5〕","explain":"Fifteen minutes before 9 is the same as quarter to nine, which is 8:45.","explainZh":"","skill":"read clock hands"}
+  ],
   "MATH_PATTERN": [],
   "MATH_SQUARE": [
    {
@@ -5230,6 +5254,300 @@ MT.banks = {
     "explainZh": "一格一格数图形**里面**的整格，一行一行数；数的是格子，不是线。",
     "explainSrc": "type-procedure"
    }
+  ],
+  /* MT-MATH-U45-1210P (DEV 12-10): U45 summer worksheet review - 37 groups / 108 questions.
+   * Source (canonical, read-only): engineering/my-tutor-math/u45-final-pack-v2.json
+   *   md5 a2d30500e0e01d6f3d55062604258136 / 151,991 B; license=parent-provided-copy-redrawn.
+   * Figures: 15 clean-redrawn PNGs (no teacher marks, no answers visible) at static/img/u45/,
+   *   manifest md5 476322e2..., wired via qmap (18 refs). figClean=true marks them for the
+   *   math-view figure channel; the 20261108 scan ban is untouched (graded scans never carry figClean).
+   * Pool daily = home practice (same INGEST-03/1203B precedent; not in the midterm paper structure).
+   * 91 gradable (MC 59 + numeric 28 + TF 4) serve daily; 17 draw-and-check/open items are
+   *   grade:false (a=null) per the servable contract - migrated, valid, midterm-only.
+   * CJK=0 across question/options/explain/metadata (parent red line). Group order and <=5 per group kept. */
+  "MATH_U45": [
+    /* G1 - Let's Share Lunch (Enrichment 4-7, p27) - 3 q */
+    { "type": "u45", "no": "G1-Q1", "q": "Five children want to share a small pizza. Draw lines to show the pizza in fifths.", "pool": "daily", "src": "[U45 worksheet - Let's Share Lunch (Enrichment 4-7, p27)]",
+      "explain": "Fifths means 5 equal shares. A pizza is one whole circle, and a whole circle turns 360 degrees. Draw 5 lines from the center to the edge so every piece is the same size. 360 divided by 5 equals 72, so each slice opens 72 degrees. Each of the 5 children gets 1/5 of the pizza.", "img": "img/u45/u45-1354-circle5.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    { "type": "u45", "no": "G1-Q2", "q": "Six children want to share a tray of apple crisp. Draw two ways to show the apple crisp in sixths.", "pool": "daily", "src": "[U45 worksheet - Let's Share Lunch (Enrichment 4-7, p27)]",
+      "explain": "Sixths means 6 equal shares. Way 1: draw 6 lines from the center to the edge; 360 divided by 6 equals 60, so each piece opens 60 degrees. Way 2: any other arrangement that gives 6 pieces of exactly the same size, such as 6 equal strips. In both ways each share is 1/6 and 6 shares make 1 whole tray.", "img": "img/u45/u45-1354-trays6.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    { "type": "u45", "no": "G1-Q3", "q": "Draw lines to show the pie in eighths!", "pool": "daily", "src": "[U45 worksheet - Let's Share Lunch (Enrichment 4-7, p27)]",
+      "explain": "Eighths means 8 equal shares. The pie is one whole circle that turns 360 degrees. Draw 8 lines from the center to the edge so every slice is the same size. 360 divided by 8 equals 45, so each slice opens 45 degrees. Each piece is 1/8 of the pie.", "img": "img/u45/u45-1354-circle8.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    /* G2 - Right Angles in Two Shapes (Daily Review 4-7, p28) - 1 q */
+    { "type": "u45", "no": "G2-Q1", "q": "There are a quadrilateral and a pentagon. The quadrilateral has 2 right angles. The pentagon has 3 right angles. How many angles are not right angles in these two shapes in total?",
+      "a": "4", "pool": "daily", "src": "[U45 worksheet - Right Angles in Two Shapes (Daily Review 4-7, p28)]", "explain": "A quadrilateral has 4 angles and a pentagon has 5 angles. The quadrilateral has 2 right angles, so 4 minus 2 equals 2 of its angles are not right angles. The pentagon has 3 right angles, so 5 minus 3 equals 2 of its angles are not right angles. Together, 2 plus 2 equals 4 angles are not right angles." },
+    /* G3 - Two Equal Shares (Reteach 4-8, p29) - 1 q */
+    { "type": "u45", "no": "G3-Q1", "q": "Draw lines to show two different ways to show the same shape with 2 equal shares.", "pool": "daily", "src": "[U45 worksheet - Two Equal Shares (Reteach 4-8, p29)]",
+      "explain": "Equal shares must be the same size. To show 2 equal shares in a shape, draw one line that cuts the shape into two pieces of exactly the same size. Way 1: draw a line down the middle to make a left half and a right half. Way 2: draw a line across the middle to make a top half and a bottom half. Both ways give 2 shares that are each half of the shape.", "img": "img/u45/u45-1356-rect2mid.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    /* G4 - True or False: Sharing Cornbread (BML 4-8, p30) - 4 q */
+    { "type": "u45", "no": "G4-Q1", "q": "Allen wants to share cornbread with 3 friends.", "a": "True",
+      "opts": ["True", "False"], "pool": "daily", "src": "[U45 worksheet - True or False: Sharing Cornbread (BML 4-8, p30)]", "explain": "True. The problem says Allen wants to share the pan of cornbread with 3 friends." },
+    { "type": "u45", "no": "G4-Q2", "q": "The cornbread will be shared among 3 people.", "a": "False",
+      "opts": ["True", "False"], "pool": "daily", "src": "[U45 worksheet - True or False: Sharing Cornbread (BML 4-8, p30)]", "explain": "False. Allen shares with 3 friends, so there are 4 people in all: Allen plus his 3 friends. The cornbread is shared among 4 people, not 3." },
+    { "type": "u45", "no": "G4-Q3", "q": "Equal shares are the same size.", "a": "True",
+      "opts": ["True", "False"], "pool": "daily", "src": "[U45 worksheet - True or False: Sharing Cornbread (BML 4-8, p30)]", "explain": "True. That is what makes shares equal: every share must be exactly the same size." },
+    { "type": "u45", "no": "G4-Q4", "q": "There is only one way for Allen to equally share with his friends.", "a": "False",
+      "opts": ["True", "False"], "pool": "daily", "src": "[U45 worksheet - True or False: Sharing Cornbread (BML 4-8, p30)]", "explain": "False. There is more than one way to split cornbread into 4 equal shares. You can cut it into 4 columns, or into 4 blocks. Different arrangements can still give everyone an equal share." },
+    /* G5 - Sharing 16 Squares (Enrichment 4-8, p31) - 2 q */
+    { "type": "u45", "no": "G5-Q1", "q": "Rachel has a pan of cornbread with 16 squares. She wants to share the cornbread equally with 3 of her friends. How many squares are in each equal share?",
+      "a": "4", "pool": "daily", "src": "[U45 worksheet - Sharing 16 Squares (Enrichment 4-8, p31)]", "explain": "Rachel shares with 3 friends, so there are 4 people in all: Rachel plus 3 friends. The pan has 16 squares. 16 divided by 4 equals 4, so each equal share has 4 squares. Check: 4 people times 4 squares equals 16 squares." },
+    { "type": "u45", "no": "G5-Q2", "q": "Draw lines to show the pan of cornbread with equal shares. Show 6 different ways.", "pool": "daily", "src": "[U45 worksheet - Sharing 16 Squares (Enrichment 4-8, p31)]",
+      "explain": "There are 4 people (Rachel and 3 friends), so each share must have the same number of squares: 16 divided by 4 equals 4. Draw 6 different arrangements where the pan is split into 4 equal groups of 4 squares. For example: four 2-by-2 blocks, four columns of 4, or four rows of 4. Every way must give each person exactly 4 squares.", "img": "img/u45/u45-1358-grid4x4.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    /* G6 - Sixths and Compensation (Daily Review 4-8, p32) - 2 q */
+    { "type": "u45", "no": "G6-Q1", "q": "Draw lines to show two different ways to divide the shape into sixths.", "pool": "daily", "src": "[U45 worksheet - Sixths and Compensation (Daily Review 4-8, p32)]",
+      "explain": "Sixths means 6 equal shares. Each share is 1/6 of the whole, and 6 shares make 1 whole. Way 1: cut the shape into 6 pieces from the center, like slicing a pie into 6 equal slices of 60 degrees each. Way 2: divide the shape into 6 equal strips or rows. In both ways every piece must be exactly the same size.", "img": "img/u45/u45-1359-shape6.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    { "type": "u45", "no": "G6-Q2", "q": "Show two different ways to use compensation to find the sum 37 + 25.",
+      "a": "62", "pool": "daily", "src": "[U45 worksheet - Sixths and Compensation (Daily Review 4-8, p32)]", "explain": "Compensation changes the numbers to make adding easier while keeping the sum the same. Way 1: add 3 to 37 to make 40, and take 3 from 25 to make 22, so 40 + 22 = 62. Way 2: add 5 to 25 to make 30, so 37 + 30 = 67, then take 5 back: 67 - 5 = 62. Both ways give 37 + 25 = 62." },
+    /* G7 - Color Designs with Equal Shares (Reteach 4-9, p33) - 2 q */
+    { "type": "u45", "no": "G7-Q1", "q": "Marco wants to color a rectangle with 3 colors. Each color must have an equal share. Show two ways Marco can color the rectangle.", "pool": "daily", "src": "[U45 worksheet - Color Designs with Equal Shares (Reteach 4-9, p33)]",
+      "explain": "The rectangle is split into 3 equal shares, one for each color. Each share must be the same size: 1/3 of the rectangle. Way 1: split the rectangle into 3 equal columns. Way 2: split it into 3 equal rows. Color each share a different color. For example, if the rectangle has 9 squares, each share has 3 squares because 9 divided by 3 equals 3.", "img": "img/u45/u45-1360-rect3.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    { "type": "u45", "no": "G7-Q2", "q": "Show two different ways to color the rectangle with 2 colors. Each color must have an equal share.", "pool": "daily", "src": "[U45 worksheet - Color Designs with Equal Shares (Reteach 4-9, p33)]",
+      "explain": "The rectangle is split into 2 equal shares, one for each color. Each share is 1/2 of the rectangle and must be the same size. Way 1: split the rectangle into 2 equal columns. Way 2: split it into 2 equal rows. Color each half a different color.", "img": "img/u45/u45-1360-rect2.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    /* G8 - Equal Shares Concept (BML 4-9, p34) - 2 q */
+    { "type": "u45", "no": "G8-Q1", "q": "Which tells what thirds means?", "a": "Three equal parts of a whole",
+      "opts": ["Three equal parts of a whole", "Twelve equal parts of a whole", "Three of four equal parts of a whole", "Three unequal parts of a whole"], "pool": "daily", "src": "[U45 worksheet - Equal Shares Concept (BML 4-9, p34)]", "explain": "Thirds means 3 equal parts of a whole, so 'Three equal parts of a whole' is correct. Twelve equal parts are twelfths. Three of four equal parts are three fourths. Three unequal parts are not equal shares." },
+    { "type": "u45", "no": "G8-Q2", "q": "Which statement about equal shares does the design show?", "a": "Equal shares can have different shapes.",
+      "opts": ["Equal shares must have the same color.", "Equal shares can have different sizes.", "Equal shares can have different shapes.", "Equal shares need to be in rows or columns."], "pool": "daily", "src": "[U45 worksheet - Equal Shares Concept (BML 4-9, p34)]", "explain": "Equal shares must be the same size, but they can be different shapes. Color does not matter, and shares do not have to be in rows or columns. So 'Equal shares can have different shapes' is the true statement. You can cut a rectangle into equal shares that are long strips or blocks of different shapes." },
+    /* G9 - Color Them In (Enrichment 4-9, p35) - 2 q */
+    { "type": "u45", "no": "G9-Q1", "q": "Show 2 ways to draw fourths. Color each fourth a different color.", "pool": "daily", "src": "[U45 worksheet - Color Them In (Enrichment 4-9, p35)]",
+      "explain": "Fourths means 4 equal shares. Each share is 1/4 of the whole and 4 shares make 1 whole. Way 1: draw 2 lines that cross at the center, like cutting a sandwich into 4 equal pieces. Way 2: draw 4 equal strips or columns. If you cut from the center of a circle, each piece opens 90 degrees because 360 divided by 4 equals 90. Color each fourth a different color.", "img": "img/u45/u45-1362-shape4.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    { "type": "u45", "no": "G9-Q2", "q": "Show 2 ways to draw thirds. Color each third a different color.", "pool": "daily", "src": "[U45 worksheet - Color Them In (Enrichment 4-9, p35)]",
+      "explain": "Thirds means 3 equal shares. Each share is 1/3 of the whole and 3 shares make 1 whole. Way 1: draw 2 lines from the center to split the shape into 3 equal pieces; if you cut a circle each piece opens 120 degrees because 360 divided by 3 equals 120. Way 2: divide the shape into 3 equal rows or columns. Color each third a different color.", "img": "img/u45/u45-1362-shape3.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    /* G10 - Rope Braiding and Shapes (Daily Review 4-9, p36) - 2 q */
+    { "type": "u45", "no": "G10-Q1", "q": "Three children are having a rope-braiding competition. In one hour, Aiden braided 3 yards of rope, Lisa braided 11 feet, and Mia braided 2 yards 1 foot. How many feet of rope did they braid in total?",
+      "a": "27", "pool": "daily", "src": "[U45 worksheet - Rope Braiding and Shapes (Daily Review 4-9, p36)]", "explain": "Change everything to feet. 1 yard equals 3 feet. Aiden: 3 yards equals 3 times 3 equals 9 feet. Lisa: 11 feet. Mia: 2 yards 1 foot equals (2 times 3) plus 1 equals 7 feet. Add them: 9 plus 11 plus 7 equals 27 feet." },
+    { "type": "u45", "no": "G10-Q2", "q": "All second-grade students each drew one shape. 48 students drew triangles, 21 students drew squares, 29 students drew rhombuses, 41 students drew pentagons, 26 students drew rectangles, and 15 students drew hexagons. How many fewer students drew triangles than drew quadrilaterals?",
+      "a": "28", "pool": "daily", "src": "[U45 worksheet - Rope Braiding and Shapes (Daily Review 4-9, p36)]", "explain": "A quadrilateral has 4 sides. Squares, rhombuses, and rectangles are all quadrilaterals. Add them: 21 plus 29 plus 26 equals 76 students drew quadrilaterals. Pentagons have 5 sides and hexagons have 6 sides, so they are not quadrilaterals. 48 students drew triangles. 76 minus 48 equals 28, so 28 fewer students drew triangles than quadrilaterals." },
+    /* G11 - Solving Problems with Coins (5-1) - 2 q */
+    { "type": "u45", "no": "G11-Q1", "q": "Count on to find the total value of two nickels, a quarter, and three pennies.",
+      "a": "38", "pool": "daily", "src": "[U45 worksheet - Solving Problems with Coins (5-1)]", "explain": "A nickel is 5 cents and a quarter is 25 cents. Start with the quarter: 25 cents. Count on for the two nickels: 25 plus 10 equals 35. Count on for the three pennies: 35 plus 3 equals 38. The total value is 38 cents. Check by adding every coin: 5 + 5 + 25 + 1 + 1 + 1 = 38." },
+    { "type": "u45", "no": "G11-Q2", "q": "Tori has 2 quarters, 1 dime, and 1 nickel. How many cents does Tori have?",
+      "a": "65", "pool": "daily", "src": "[U45 worksheet - Solving Problems with Coins (5-1)]", "explain": "A quarter is 25 cents, so 2 quarters equal 50 cents. A dime is 10 cents. A nickel is 5 cents. Add them: 50 + 10 + 5 = 65. Tori has 65 cents." },
+    /* G12 - Coin Sense: Fewest Coins (5-1) - 5 q */
+    { "type": "u45", "no": "G12-Q1", "q": "Use the fewest possible coins to pay for a toy that costs 75 cents. How many coins do you use?",
+      "a": "3", "pool": "daily", "src": "[U45 worksheet - Coin Sense: Fewest Coins (5-1)]", "explain": "The fewest coins for 75 cents is 3 quarters. 25 + 25 + 25 = 75, which uses 3 coins. Checking every other combination shows none uses fewer than 3 coins." },
+    { "type": "u45", "no": "G12-Q2", "q": "Use the fewest possible coins to pay for a toy that costs 89 cents. How many coins do you use?",
+      "a": "8", "pool": "daily", "src": "[U45 worksheet - Coin Sense: Fewest Coins (5-1)]", "explain": "The fewest coins for 89 cents is 3 quarters, 1 dime, and 4 pennies. 75 + 10 + 4 = 89, which uses 3 + 1 + 4 = 8 coins. Checking every other combination shows none uses fewer than 8 coins." },
+    { "type": "u45", "no": "G12-Q3", "q": "Use the fewest possible coins to pay for a toy that costs 66 cents. How many coins do you use?",
+      "a": "5", "pool": "daily", "src": "[U45 worksheet - Coin Sense: Fewest Coins (5-1)]", "explain": "The fewest coins for 66 cents is 2 quarters, 1 dime, 1 nickel, and 1 penny. 50 + 10 + 5 + 1 = 66, which uses 2 + 1 + 1 + 1 = 5 coins. Checking every other combination shows none uses fewer than 5 coins." },
+    { "type": "u45", "no": "G12-Q4", "q": "Use the fewest possible coins to pay for a toy that costs 48 cents. How many coins do you use?",
+      "a": "6", "pool": "daily", "src": "[U45 worksheet - Coin Sense: Fewest Coins (5-1)]", "explain": "The fewest coins for 48 cents is 1 quarter, 2 dimes, and 3 pennies. 25 + 20 + 3 = 48, which uses 1 + 2 + 3 = 6 coins. Checking every other combination shows none uses fewer than 6 coins." },
+    { "type": "u45", "no": "G12-Q5", "q": "Use the fewest possible coins to pay for a toy that costs 57 cents. How many coins do you use?",
+      "a": "5", "pool": "daily", "src": "[U45 worksheet - Coin Sense: Fewest Coins (5-1)]", "explain": "The fewest coins for 57 cents is 2 quarters, 1 nickel, and 2 pennies. 50 + 5 + 2 = 57, which uses 2 + 1 + 2 = 5 coins. Checking every other combination shows none uses fewer than 5 coins." },
+    /* G13 - Squirrel Sam's Nut Shop (5-2) - 4 q */
+    { "type": "u45", "no": "G13-Q1", "q": "A bunny pays for a Small Bag of Nuts that costs 35 cents with two quarters. How much change does the bunny get?",
+      "a": "15", "pool": "daily", "src": "[U45 worksheet - Squirrel Sam's Nut Shop (5-2)]", "explain": "Two quarters equal 50 cents. The bag costs 35 cents. 50 - 35 = 15, so the bunny gets 15 cents in change. Yes, the bunny gets change." },
+    { "type": "u45", "no": "G13-Q2", "q": "The raccoon buys two Peanut Cookies that cost 20 cents each. He pays with one quarter and two dimes. How much change does the raccoon get?",
+      "a": "5", "pool": "daily", "src": "[U45 worksheet - Squirrel Sam's Nut Shop (5-2)]", "explain": "Two Peanut Cookies cost 20 + 20 = 40 cents. One quarter and two dimes equal 25 + 10 + 10 = 45 cents. 45 - 40 = 5, so the raccoon gets 5 cents in change." },
+    { "type": "u45", "no": "G13-Q3", "q": "A deer wants a Fresh Leaf Wrap that costs 50 cents. The deer gives 10 nickels. How much change does the deer get?",
+      "a": "0", "pool": "daily", "src": "[U45 worksheet - Squirrel Sam's Nut Shop (5-2)]", "explain": "10 nickels equal 50 cents. The wrap costs 50 cents. 50 - 50 = 0, so the deer gets no change. The deer pays exactly the right amount." },
+    { "type": "u45", "no": "G13-Q4", "q": "What is the total amount of money Sam earned today?",
+      "a": "125", "pool": "daily", "src": "[U45 worksheet - Squirrel Sam's Nut Shop (5-2)]", "explain": "Sam sold three things today: 1 Small Bag of Nuts (35 cents) to the bunny, 2 Peanut Cookies (20 + 20 = 40 cents) to the raccoon, and 1 Fresh Leaf Wrap (50 cents) to the deer. Add the prices of what he sold: 35 + 40 + 50 = 125. Sam earned 125 cents today." },
+    /* G14 - Daily Review: Place Value and Word Problems (5-2/5-3) - 3 q */
+    { "type": "u45", "no": "G14-Q1", "q": "Bella the Beekeeper collected 52 jars of honey last weekend. She kindly gave 15 jars to her cousin as a gift. Today, Bella harvested more honey from her hives. After adding today's harvest, she now has 94 jars of honey in total. How many jars of honey did Bella collect today?",
+      "a": "57", "pool": "daily", "src": "[U45 worksheet - Daily Review: Place Value and Word Problems (5-2/5-3)]", "explain": "Start with 52 jars. Bella gave away 15, so 52 - 15 = 37 jars left. Today she collected some more, and now she has 94 in total. So today's harvest is 94 - 37 = 57 jars. Bella collected 57 jars today." },
+    { "type": "u45", "no": "G14-Q2", "q": "Amy has 12 ones. Frank has 2 more tens than Amy. What is the sum of their numbers?",
+      "a": "44", "pool": "daily", "src": "[U45 worksheet - Daily Review: Place Value and Word Problems (5-2/5-3)]", "explain": "Amy has 12 ones, which is the number 12. Frank has 2 more tens than Amy. 2 tens is 20, so Frank's number is 12 + 20 = 32. The sum of their numbers is 12 + 32 = 44." },
+    { "type": "u45", "no": "G14-Q3", "q": "Compare 92 and 24. Which number has a digit 2 with the greater value?",
+      "a": "24", "pool": "daily", "src": "[U45 worksheet - Daily Review: Place Value and Word Problems (5-2/5-3)]", "explain": "In 92, the digit 2 is in the ones place, so its value is 2. In 24, the digit 2 is in the tens place, so its value is 20. Since 20 is greater than 2, the number 24 has the digit 2 with the greater value." },
+    /* G15 - Solving Problems with Dollar Bills (5-3) - 2 q */
+    { "type": "u45", "no": "G15-Q1", "q": "Manuel spent two $10 bills and two $5 bills on a jacket. Now he has $6. How much money did Manuel have before spending?",
+      "a": "36", "pool": "daily", "src": "[U45 worksheet - Solving Problems with Dollar Bills (5-3)]", "explain": "Manuel spent two $10 bills and two $5 bills. That is 10 + 10 + 5 + 5 = 30 dollars spent. Now he has $6 left. Before spending, he had 30 + 6 = 36 dollars." },
+    { "type": "u45", "no": "G15-Q2", "q": "Roger buys a baseball bat that costs $28. He pays the clerk with two $20 bills. How much change does Roger get?",
+      "a": "12", "pool": "daily", "src": "[U45 worksheet - Solving Problems with Dollar Bills (5-3)]", "explain": "Two $20 bills equal 40 dollars. The bat costs 28 dollars. 40 - 28 = 12, so Roger gets $12 in change. The clerk can give the change as one $10 bill and two $1 bills." },
+    /* G16 - Mindful Money (5-3) - 4 q */
+    { "type": "u45", "no": "G16-Q1", "q": "Katy buys a video game, a paint kit, and two sets of markers. How much does she spend?", "a": "46",
+      "pool": "daily", "src": "[U45 worksheet - Mindful Money (5-3)]", "explain": "From the price table: a video game is $26, a paint kit is $12, and a set of markers is $4. Katy buys 26 + 12 + 4 + 4 = 46 dollars. She spends $46.", "img": "img/u45/u45-1373-pricetable.png", "figClean": true },
+    { "type": "u45", "no": "G16-Q2", "q": "Juan has two $10 bills, one $5 bill, and three $1 bills. How much more money does he need to buy building blocks and a jigsaw puzzle?", "a": "6",
+      "pool": "daily", "src": "[U45 worksheet - Mindful Money (5-3)]", "explain": "Juan has 10 + 10 + 5 + 1 + 1 + 1 = 28 dollars. Building blocks cost $23 and a jigsaw puzzle costs $11, so he needs 23 + 11 = 34 dollars. He needs 34 - 28 = 6 dollars more.", "img": "img/u45/u45-1373-pricetable.png", "figClean": true },
+    { "type": "u45", "no": "G16-Q3", "q": "Sue buys building blocks and a paint kit. Jordan buys a video game, a set of markers, and a paint kit. How much more does Jordan spend than Sue?", "a": "7",
+      "pool": "daily", "src": "[U45 worksheet - Mindful Money (5-3)]", "explain": "Sue buys building blocks ($23) and a paint kit ($12): 23 + 12 = 35 dollars. Jordan buys a video game ($26), a set of markers ($4), and a paint kit ($12): 26 + 4 + 12 = 42 dollars. Jordan spends 42 - 35 = 7 dollars more than Sue.", "img": "img/u45/u45-1373-pricetable.png", "figClean": true },
+    { "type": "u45", "no": "G16-Q4", "q": "Suppose you have one $20 bill and two $10 bills. Tell two items you could buy. How much money will you have left?", "pool": "daily", "src": "[U45 worksheet - Mindful Money (5-3)]",
+      "explain": "You have 20 + 10 + 10 = 40 dollars. Look at the price table and pick any two items whose total cost is $40 or less. For example, a video game ($26) and a jigsaw puzzle ($11) cost 26 + 11 = 37 dollars, so you would have 40 - 37 = 3 dollars left. There are many correct answers: any two items you can afford work, and the money left equals $40 minus their total cost.", "img": "img/u45/u45-1373-pricetable.png", "figClean": true, "grade": false, "pendingNote": "This one is open-ended - write your answer on paper, then compare with the explanation." },
+    /* G17 - Hammy's Snack Shop Word Problems (5-3) - 2 q */
+    { "type": "u45", "no": "G17-Q1", "q": "Hammy the Hamster buys two small bags of Crunchy Corn Chips and pays with 3 quarters. He gets 9 cents in change. How many cents does each small bag cost?",
+      "a": "33", "pool": "daily", "src": "[U45 worksheet - Hammy's Snack Shop Word Problems (5-3)]", "explain": "Three quarters equal 75 cents. Hammy gets 9 cents back, so he spent 75 - 9 = 66 cents on the two bags. Each bag costs 66 / 2 = 33 cents." },
+    { "type": "u45", "no": "G17-Q2", "q": "Later, Hammy buys two Mini Sunflower Treats that cost 26 cents each. He pays with 75 cents again. How much change does Hammy get this time?",
+      "a": "23", "pool": "daily", "src": "[U45 worksheet - Hammy's Snack Shop Word Problems (5-3)]", "explain": "Two treats at 26 cents each cost 26 + 26 = 52 cents. Hammy pays with 75 cents, so his change is 75 - 52 = 23 cents." },
+    /* G18 - Estimate the Length (5-4) - 2 q */
+    { "type": "u45", "no": "G18-Q1", "q": "About how long is a pencil?", "a": "7 in.",
+      "opts": ["7 yd", "7 in.", "7 ft"], "pool": "daily", "src": "[U45 worksheet - Estimate the Length (5-4)]", "explain": "A pencil is about 7 inches long. 7 yards is about 21 feet and 7 feet is about 84 inches; both are far too long for a pencil." },
+    { "type": "u45", "no": "G18-Q2", "q": "About how long is an ant?", "a": "3 cm",
+      "opts": ["3 m", "3 ft", "3 cm"], "pool": "daily", "src": "[U45 worksheet - Estimate the Length (5-4)]", "explain": "An ant is about 3 centimeters long. 3 meters is about 10 feet and 3 feet is about 91 centimeters; both are far too long for an ant." },
+    /* G19 - Draw Hands on the Clock (5-5) - 2 q */
+    { "type": "u45", "no": "G19-Q1", "q": "Class starts at ten minutes after one. Draw the hands on the clock face to show the time class starts.", "pool": "daily", "src": "[U45 worksheet - Draw Hands on the Clock (5-5)]",
+      "explain": "Ten minutes after one is 1:10. The minute hand points to the 2, because 10 minutes is 2 groups of 5. The hour hand points a little past the 1. Draw the short hour hand just past 1 and the long minute hand on the 2.", "img": "img/u45/u45-1379-clockblank.png", "figClean": true, "grade": false, "pendingNote": "This one is a draw-and-check task - draw it on paper, then read the explanation." },
+    { "type": "u45", "no": "G19-Q2", "q": "Draw hands on the clock that shows your favorite time of the day. Then explain why it is your favorite time.", "pool": "daily", "src": "[U45 worksheet - Draw Hands on the Clock (5-5)]",
+      "explain": "Pick your favorite time, then show it on the clock. The minute hand points to the number that matches the minutes (each number is 5 minutes), and the hour hand points a little past the hour. For example, at 3:30 the minute hand points to 6 and the hour hand is halfway between 3 and 4. Any given time has one correct pair of hand positions, so check that your hands match your chosen time.", "img": "img/u45/u45-1380-clockblank.png", "figClean": true, "grade": false, "pendingNote": "This one is open-ended - write your answer on paper, then compare with the explanation." },
+    /* G20 - It's About Time! Part 1 (5-5) - 4 q */
+    { "type": "u45", "no": "G20-Q1", "q": "My hour hand is in the middle of 4 and 6. My minute hand is pointing to the 12. What time do I show?", "a": "5:00",
+      "opts": ["4:00", "5:00", "6:00", "5:30"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 1 (5-5)]", "explain": "The minute hand on 12 means exactly on the hour (:00). The hour hand in the middle of 4 and 6 points to 5. So the clock shows 5:00." },
+    { "type": "u45", "no": "G20-Q2", "q": "My minute hand is pointing to the 6. My hour hand is between the 1 and the 2. What time do I show?", "a": "1:30",
+      "opts": ["1:06", "2:30", "1:30", "6:30"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 1 (5-5)]", "explain": "The minute hand on 6 means 30 minutes, or half past. The hour hand between 1 and 2 means the hour is 1. So the clock shows 1:30." },
+    { "type": "u45", "no": "G20-Q3", "q": "My hour hand is between the 2 and the 3. My minute hand is pointing to the 1. What time do I show?", "a": "2:05",
+      "opts": ["2:05", "2:01", "3:05", "12:05"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 1 (5-5)]", "explain": "The minute hand on 1 means 5 minutes. The hour hand between 2 and 3 means the hour is 2, just past 2. So the clock shows 2:05." },
+    { "type": "u45", "no": "G20-Q4", "q": "My minute hand is pointing to the 3. My hour hand is between the 8 and the 9. What time do I show?", "a": "8:15",
+      "opts": ["8:03", "9:15", "3:15", "8:15"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 1 (5-5)]", "explain": "The minute hand on 3 means 15 minutes, a quarter past. The hour hand between 8 and 9 means the hour is 8. So the clock shows 8:15." },
+    /* G21 - It's About Time! Part 2 (5-5) - 3 q */
+    { "type": "u45", "no": "G21-Q1", "q": "My hour hand is between the 7 and the 8. My minute hand is pointing to the 10. What time do I show?", "a": "7:50",
+      "opts": ["7:50", "7:10", "8:50", "6:50"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 2 (5-5)]", "explain": "The minute hand on 10 means 50 minutes. The hour hand between 7 and 8 means the hour is 7; it is close to 8 because 50 minutes have passed. So the clock shows 7:50." },
+    { "type": "u45", "no": "G21-Q2", "q": "My minute hand is pointing to the 8. My hour hand is between the 9 and the 10. What time do I show?", "a": "9:40",
+      "opts": ["9:08", "9:40", "10:40", "8:40"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 2 (5-5)]", "explain": "The minute hand on 8 means 40 minutes. The hour hand between 9 and 10 means the hour is 9. So the clock shows 9:40." },
+    { "type": "u45", "no": "G21-Q3", "q": "My hour hand is between the 11 and the 12. My minute hand is pointing to the 11. What time do I show?", "a": "11:55",
+      "opts": ["11:11", "12:55", "11:55", "10:55"], "pool": "daily", "src": "[U45 worksheet - It's About Time! Part 2 (5-5)]", "explain": "The minute hand on 11 means 55 minutes. The hour hand between 11 and 12 means the hour is 11; it is close to 12 because 55 minutes have passed. So the clock shows 11:55." },
+    /* G22 - Daily Review: Expressions and Shapes (5-5/5-6) - 5 q */
+    { "type": "u45", "no": "G22-Q1", "q": "Which expression has the same value as 98 - 49?", "a": "24 + 25",
+      "opts": ["24 + 25", "85 - 28", "15 + 75", "25 + 35"], "pool": "daily", "src": "[U45 worksheet - Daily Review: Expressions and Shapes (5-5/5-6)]", "explain": "98 - 49 = 49. Among the choices, 24 + 25 = 49. So 24 + 25 has the same value as 98 - 49." },
+    { "type": "u45", "no": "G22-Q2", "q": "Which expression has the same value as 55 + 35?", "a": "15 + 75",
+      "opts": ["24 + 25", "85 - 28", "15 + 75", "25 + 35"], "pool": "daily", "src": "[U45 worksheet - Daily Review: Expressions and Shapes (5-5/5-6)]", "explain": "55 + 35 = 90. Among the choices, 15 + 75 = 90. So 15 + 75 has the same value as 55 + 35." },
+    { "type": "u45", "no": "G22-Q3", "q": "Which expression has the same value as 24 + 33?", "a": "85 - 28",
+      "opts": ["24 + 25", "85 - 28", "15 + 75", "25 + 35"], "pool": "daily", "src": "[U45 worksheet - Daily Review: Expressions and Shapes (5-5/5-6)]", "explain": "24 + 33 = 57. Among the choices, 85 - 28 = 57. So 85 - 28 has the same value as 24 + 33." },
+    { "type": "u45", "no": "G22-Q4", "q": "Which expression has the same value as 105 - 45?", "a": "25 + 35",
+      "opts": ["24 + 25", "85 - 28", "15 + 75", "25 + 35"], "pool": "daily", "src": "[U45 worksheet - Daily Review: Expressions and Shapes (5-5/5-6)]", "explain": "105 - 45 = 60. Among the choices, 25 + 35 = 60. So 25 + 35 has the same value as 105 - 45." },
+    { "type": "u45", "no": "G22-Q5", "q": "There is a polygon with 100 sides. How many vertices does it have?",
+      "a": "100", "pool": "daily", "src": "[U45 worksheet - Daily Review: Expressions and Shapes (5-5/5-6)]", "explain": "Every polygon has the same number of vertices as it has sides. A polygon with 100 sides has 100 vertices, and it also has 100 angles." },
+    /* G23 - Sam's Reading Time (5-6) - 1 q */
+    { "type": "u45", "no": "G23-Q1", "q": "The clock shows the time Sam always reads. Write that time in 3 different ways.", "pool": "daily", "src": "[U45 worksheet - Sam's Reading Time (5-6)]",
+      "explain": "The clock shows 3:45. Three ways to write it are 3:45, quarter to 4, and fifteen to 4 (also said as three forty-five). At 3:45 the minute hand points to 9 and the hour hand is between 3 and 4, close to 4.", "img": "img/u45/u45-1383-clock345.png", "figClean": true, "grade": false, "pendingNote": "This one is open-ended - write your answer on paper, then compare with the explanation." },
+    /* G24 - Early or Late? Write the Arrival Time (5-6) - 4 q */
+    { "type": "u45", "no": "G24-Q1", "q": "Kim arrives at 25 minutes after 3. What time does Kim arrive?", "a": "3:25",
+      "opts": ["3:20", "3:25", "2:35", "4:25"], "pool": "daily", "src": "[U45 worksheet - Early or Late? Write the Arrival Time (5-6)]", "explain": "25 minutes after 3 means 3:00 plus 25 minutes, which is 3:25." },
+    { "type": "u45", "no": "G24-Q2", "q": "Lena arrives at quarter after 6. What time does Lena arrive?", "a": "6:15",
+      "opts": ["5:15", "6:45", "6:30", "6:15"], "pool": "daily", "src": "[U45 worksheet - Early or Late? Write the Arrival Time (5-6)]", "explain": "A quarter after 6 means 15 minutes after 6:00, which is 6:15." },
+    { "type": "u45", "no": "G24-Q3", "q": "Chris arrives at 20 minutes before 1. What time does Chris arrive?", "a": "12:40",
+      "opts": ["12:40", "1:20", "12:20", "11:40"], "pool": "daily", "src": "[U45 worksheet - Early or Late? Write the Arrival Time (5-6)]", "explain": "20 minutes before 1:00 means counting back 20 minutes from 1:00, which gives 12:40." },
+    { "type": "u45", "no": "G24-Q4", "q": "Cory arrives at 5 minutes before 10. What time does Cory arrive?", "a": "9:55",
+      "opts": ["9:45", "10:05", "9:55", "9:50"], "pool": "daily", "src": "[U45 worksheet - Early or Late? Write the Arrival Time (5-6)]", "explain": "5 minutes before 10:00 means counting back 5 minutes from 10:00, which gives 9:55." },
+    /* G25 - Make 30 Cents Five Different Ways (5-6) - 1 q */
+    { "type": "u45", "no": "G25-Q1", "q": "Show 30 cents in five different ways using dimes, nickels, and pennies. Write one way in each row of the table.", "pool": "daily", "src": "[U45 worksheet - Make 30 Cents Five Different Ways (5-6)]",
+      "explain": "One way: 1 dime + 4 nickels = 10 + 20 = 30 cents. Other valid ways: 3 dimes; 2 dimes + 2 nickels; 1 dime + 2 nickels + 10 pennies; 6 nickels; 30 pennies. Any five different rows that each add to 30 cents are correct.", "img": "img/u45/u45-1386-table30.png", "figClean": true, "grade": false, "pendingNote": "This one is open-ended - write your answer on paper, then compare with the explanation." },
+    /* G26 - A.M. or P.M.? Circle the Correct Time (5-7) - 5 q */
+    { "type": "u45", "no": "G26-Q1", "q": "Pete jumps rope before breakfast at 7:00. Does Pete jump rope at 7:00 in the morning or at 7:00 in the evening?", "a": "in the morning",
+      "opts": ["in the morning", "in the evening"], "pool": "daily", "src": "[U45 worksheet - A.M. or P.M.? Circle the Correct Time (5-7)]", "explain": "Before breakfast happens in the morning, so 7:00 here means 7:00 in the morning (a.m.)." },
+    { "type": "u45", "no": "G26-Q2", "q": "Make the bed before school at 7:15. Circle the correct time.", "a": "7:15 a.m.",
+      "opts": ["7:15 a.m.", "7:15 p.m."], "pool": "daily", "src": "[U45 worksheet - A.M. or P.M.? Circle the Correct Time (5-7)]", "explain": "School starts in the morning, so before school at 7:15 means 7:15 a.m." },
+    { "type": "u45", "no": "G26-Q3", "q": "Play the piano after school at 3:45. Circle the correct time.", "a": "3:45 p.m.",
+      "opts": ["3:45 a.m.", "3:45 p.m."], "pool": "daily", "src": "[U45 worksheet - A.M. or P.M.? Circle the Correct Time (5-7)]", "explain": "After school is in the afternoon, so 3:45 means 3:45 p.m." },
+    { "type": "u45", "no": "G26-Q4", "q": "Walk the dog after waking up at 8:25. Circle the correct time.", "a": "8:25 a.m.",
+      "opts": ["8:25 a.m.", "8:25 p.m."], "pool": "daily", "src": "[U45 worksheet - A.M. or P.M.? Circle the Correct Time (5-7)]", "explain": "You wake up in the morning, so after waking up at 8:25 means 8:25 a.m." },
+    { "type": "u45", "no": "G26-Q5", "q": "Read a story after dinner at 7:45. Circle the correct time.", "a": "7:45 p.m.",
+      "opts": ["7:45 a.m.", "7:45 p.m."], "pool": "daily", "src": "[U45 worksheet - A.M. or P.M.? Circle the Correct Time (5-7)]", "explain": "Dinner in this routine comes in the evening, so after dinner at 7:45 means 7:45 p.m." },
+    /* G27 - Stargazing at 10:00 (5-7) - 3 q */
+    { "type": "u45", "no": "G27-Q1", "q": "Gina went outside to stargaze at 10:00 on a clear moonless night. Is this 10:00 a.m. or 10:00 p.m.?", "a": "10:00 p.m.",
+      "opts": ["10:00 a.m.", "10:00 p.m."], "pool": "daily", "src": "[U45 worksheet - Stargazing at 10:00 (5-7)]", "explain": "The best time to stargaze is on a clear moonless night, and stars are seen at night, so 10:00 means 10:00 p.m." },
+    { "type": "u45", "no": "G27-Q2", "q": "What are two things you might do around 10:00 a.m.?", "pool": "daily",
+      "src": "[U45 worksheet - Stargazing at 10:00 (5-7)]", "explain": "Open answer. Any two reasonable morning activities are correct, for example: having classes at school, or break time.", "grade": false, "pendingNote": "This one is open-ended - write your answer on paper, then compare with the explanation." },
+    { "type": "u45", "no": "G27-Q3", "q": "What are two things you might do around 10:00 p.m.?", "pool": "daily",
+      "src": "[U45 worksheet - Stargazing at 10:00 (5-7)]", "explain": "Open answer. Any two reasonable late-evening activities are correct, for example: sleeping, or doing homework.", "grade": false, "pendingNote": "This one is open-ended - write your answer on paper, then compare with the explanation." },
+    /* G28 - Order the Times and Pick the Right Time (5-7) - 5 q */
+    { "type": "u45", "no": "G28-Q1", "q": "Order these times from earliest to latest. Write the letters in the boxes. A: 20 past 4 in the afternoon. B: 9:25 a.m. C: 5:00 p.m. D: a quarter to 9 in the morning. E: 10 minutes before 3 o'clock in the afternoon. F: 12:00 p.m. (noon).", "a": "D B F E A C",
+      "opts": ["F D B E A C", "D B F E A C", "D B E F A C", "C A E F B D"], "pool": "daily", "src": "[U45 worksheet - Order the Times and Pick the Right Time (5-7)]", "explain": "Minutes after midnight: D 8:45 a.m. = 525, B 9:25 a.m. = 565, F noon = 720, E 2:50 p.m. = 890, A 4:20 p.m. = 980, C 5:00 p.m. = 1020. Earliest to latest: D B F E A C." },
+    { "type": "u45", "no": "G28-Q2", "q": "When does a vampire usually go out to hunt?", "a": "12:00 a.m.",
+      "opts": ["12:00 a.m.", "6:00 a.m.", "12:00 p.m.", "4:00 p.m."], "pool": "daily", "src": "[U45 worksheet - Order the Times and Pick the Right Time (5-7)]", "explain": "Vampires come out at night in stories, and 12:00 a.m. is midnight, so a vampire hunts at 12:00 a.m." },
+    { "type": "u45", "no": "G28-Q3", "q": "When does a rooster usually crow to wake people up?", "a": "6:00 a.m.",
+      "opts": ["6:00 p.m.", "12:00 a.m.", "8:00 p.m.", "6:00 a.m."], "pool": "daily", "src": "[U45 worksheet - Order the Times and Pick the Right Time (5-7)]", "explain": "A rooster crows early in the morning to wake people up, so the answer is 6:00 a.m." },
+    { "type": "u45", "no": "G28-Q4", "q": "When would a child normally eat lunch at school?", "a": "12:00 p.m.",
+      "opts": ["12:00 a.m.", "12:00 p.m.", "6:00 a.m.", "6:00 p.m."], "pool": "daily", "src": "[U45 worksheet - Order the Times and Pick the Right Time (5-7)]", "explain": "School lunch is at midday, and 12:00 p.m. is noon, so lunch is at 12:00 p.m." },
+    { "type": "u45", "no": "G28-Q5", "q": "When would a kid usually do homework?", "a": "7:00 p.m.",
+      "opts": ["7:00 a.m.", "1:00 p.m.", "7:00 p.m.", "11:00 a.m."], "pool": "daily", "src": "[U45 worksheet - Order the Times and Pick the Right Time (5-7)]", "explain": "Kids usually do homework after school and dinner, in the evening, so 7:00 p.m. fits best." },
+    /* G29 - Class Schedule: Morning Times (5-7) - 5 q */
+    { "type": "u45", "no": "G29-Q1", "q": "The class schedule says Chinese class starts at '25 to 9' in the morning. What time is that?", "a": "8:35 a.m.",
+      "opts": ["9:25 a.m.", "8:25 a.m.", "8:35 a.m.", "8:35 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Morning Times (5-7)]", "explain": "'25 to 9' means 25 minutes before 9:00. 9:00 minus 25 minutes is 8:35, and the morning block is a.m., so the time is 8:35 a.m." },
+    { "type": "u45", "no": "G29-Q2", "q": "PE starts at '25 past 9'. What time is that?", "a": "9:25 a.m.",
+      "opts": ["9:25 a.m.", "8:35 a.m.", "9:15 a.m.", "9:25 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Morning Times (5-7)]", "explain": "'25 past 9' means 25 minutes after 9:00, which is 9:25. PE is in the morning block, so the time is 9:25 a.m." },
+    { "type": "u45", "no": "G29-Q3", "q": "Math starts at 'half past 10'. What time is that?", "a": "10:30 a.m.",
+      "opts": ["11:30 a.m.", "10:30 a.m.", "10:30 p.m.", "10:15 a.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Morning Times (5-7)]", "explain": "'Half past 10' means 30 minutes after 10:00, which is 10:30. Math is in the morning block, so the time is 10:30 a.m." },
+    { "type": "u45", "no": "G29-Q4", "q": "Lunch starts at '10 past 11'. What time is that?", "a": "11:10 a.m.",
+      "opts": ["10:10 a.m.", "11:10 a.m.", "11:10 p.m.", "10:11 a.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Morning Times (5-7)]", "explain": "'10 past 11' means 10 minutes after 11:00, which is 11:10. Lunch is before noon, so the time is 11:10 a.m." },
+    { "type": "u45", "no": "G29-Q5", "q": "Recess starts at '10 to 12'. What time is that?", "a": "11:50 a.m.",
+      "opts": ["12:10 p.m.", "10:50 a.m.", "11:50 a.m.", "11:50 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Morning Times (5-7)]", "explain": "'10 to 12' means 10 minutes before 12:00. 12:00 minus 10 minutes is 11:50, still in the morning, so the time is 11:50 a.m." },
+    /* G30 - Class Schedule: Afternoon Times (5-7) - 5 q */
+    { "type": "u45", "no": "G30-Q1", "q": "The class schedule shows a class starting at 'quarter past 12' in the afternoon block. What time is that?", "a": "12:15 p.m.",
+      "opts": ["12:15 a.m.", "1:45 p.m.", "12:15 p.m.", "12:45 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Afternoon Times (5-7)]", "explain": "'Quarter past 12' means 15 minutes after 12:00, which is 12:15. This class is in the afternoon block, so the time is 12:15 p.m." },
+    { "type": "u45", "no": "G30-Q2", "q": "A class starts at 'quarter to 1' in the afternoon. What time is that?", "a": "12:45 p.m.",
+      "opts": ["1:15 p.m.", "12:45 p.m.", "12:45 a.m.", "1:45 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Afternoon Times (5-7)]", "explain": "'Quarter to 1' means 15 minutes before 1:00. 1:00 minus 15 minutes is 12:45, and the afternoon block is p.m., so the time is 12:45 p.m." },
+    { "type": "u45", "no": "G30-Q3", "q": "A class starts at 'half past 1' in the afternoon. What time is that?", "a": "1:30 p.m.",
+      "opts": ["2:30 p.m.", "1:30 a.m.", "1:30 p.m.", "12:30 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Afternoon Times (5-7)]", "explain": "'Half past 1' means 30 minutes after 1:00, which is 1:30. The afternoon block is p.m., so the time is 1:30 p.m." },
+    { "type": "u45", "no": "G30-Q4", "q": "A class starts at '25 past 2' in the afternoon. What time is that?", "a": "2:25 p.m.",
+      "opts": ["1:35 p.m.", "2:25 a.m.", "3:25 p.m.", "2:25 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Afternoon Times (5-7)]", "explain": "'25 past 2' means 25 minutes after 2:00, which is 2:25. The afternoon block is p.m., so the time is 2:25 p.m." },
+    { "type": "u45", "no": "G30-Q5", "q": "Homework time starts at '3 o'clock' in the afternoon. What time is that?", "a": "3:00 p.m.",
+      "opts": ["3:00 a.m.", "3:00 p.m.", "4:00 p.m.", "2:00 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Afternoon Times (5-7)]", "explain": "'3 o'clock' means exactly 3:00. Homework time is in the afternoon, so the time is 3:00 p.m." },
+    /* G31 - Class Schedule: Home Time (5-7) - 1 q */
+    { "type": "u45", "no": "G31-Q1", "q": "Home Time starts at '10 to 4'. What time is that?", "a": "3:50 p.m.",
+      "opts": ["4:10 p.m.", "3:50 a.m.", "4:50 p.m.", "3:50 p.m."], "pool": "daily", "src": "[U45 worksheet - Class Schedule: Home Time (5-7)]", "explain": "'10 to 4' means 10 minutes before 4:00. 4:00 minus 10 minutes is 3:50, and home time is in the afternoon, so the time is 3:50 p.m." },
+    /* G32 - Elapsed Time: Movie and Work (5-8) - 2 q */
+    { "type": "u45", "no": "G32-Q1", "q": "Michael's favorite movie starts at 4:00. The movie is 1 hour and 10 minutes long. What time will the movie end?", "a": "5:10",
+      "opts": ["4:10", "5:00", "5:10", "5:20"], "pool": "daily", "src": "[U45 worksheet - Elapsed Time: Movie and Work (5-8)]", "explain": "Start at 4:00. Add 1 hour to get 5:00, then add 10 minutes to get 5:10. The movie ends at 5:10." },
+    { "type": "u45", "no": "G32-Q2", "q": "Zack starts work at 8:30. He leaves for work at 8:00 and travels for one hour. Will he be early or late?", "a": "late",
+      "opts": ["early", "late"], "pool": "daily", "src": "[U45 worksheet - Elapsed Time: Movie and Work (5-8)]", "explain": "Zack leaves at 8:00 and travels for one hour, so he arrives at 9:00. Work starts at 8:30, and 9:00 is after 8:30, so he will be late." },
+    /* G33 - Additional Practice: Elapsed Time (5-8) - 4 q */
+    { "type": "u45", "no": "G33-Q1", "q": "Maris walks the dog at 7:00. The walk lasts for 30 minutes. At what time does the walk end?", "a": "7:30",
+      "opts": ["6:30", "7:30", "7:45", "8:00"], "pool": "daily", "src": "[U45 worksheet - Additional Practice: Elapsed Time (5-8)]", "explain": "Start at 7:00 and count on 30 minutes: 7:00 plus 30 minutes is 7:30. The walk ends at 7:30." },
+    { "type": "u45", "no": "G33-Q2", "q": "Ronnie starts to cook dinner at 5:00. He cooks for one hour. At what time does he finish?", "a": "6:00",
+      "opts": ["6:00", "5:30", "6:30", "4:00"], "pool": "daily", "src": "[U45 worksheet - Additional Practice: Elapsed Time (5-8)]", "explain": "Start at 5:00 and count on one hour: 5:00 plus 1 hour is 6:00. Ronnie finishes at 6:00." },
+    { "type": "u45", "no": "G33-Q3", "q": "Betsy gets on the bus at 10:00. She rides for 2 hours. At what time does she get off the bus?", "a": "12:00",
+      "opts": ["12:00", "11:00", "12:30", "8:00"], "pool": "daily", "src": "[U45 worksheet - Additional Practice: Elapsed Time (5-8)]", "explain": "Start at 10:00 and count on 2 hours: 10:00 plus 2 hours is 12:00. Betsy gets off the bus at 12:00." },
+    { "type": "u45", "no": "G33-Q4", "q": "Ricky leaves his house at 4:30. He gets to the store at 5:15. How many minutes did Ricky walk?",
+      "a": "45", "pool": "daily", "src": "[U45 worksheet - Additional Practice: Elapsed Time (5-8)]", "explain": "From 4:30 to 5:00 is 30 minutes, and from 5:00 to 5:15 is 15 minutes. 30 plus 15 is 45, so Ricky walked for 45 minutes." },
+    /* G34 - A Tour of the City Chart (5-8) - 4 q */
+    { "type": "u45", "no": "G34-Q1", "q": "The museum visit starts at 10:30 and lasts 2 hours. What time does it end?", "a": "12:30",
+      "opts": ["12:00", "12:30", "1:00", "11:30"], "pool": "daily", "src": "[U45 worksheet - A Tour of the City Chart (5-8)]", "explain": "The chart says the museum visit starts at 10:30. Add 2 hours: 10:30 plus 2 hours is 12:30. The visit ends at 12:30." },
+    { "type": "u45", "no": "G34-Q2", "q": "The play starts at 7:00 and lasts 1 hour and 30 minutes. What time does it end?", "a": "8:30",
+      "opts": ["8:00", "8:30", "7:30", "9:00"], "pool": "daily", "src": "[U45 worksheet - A Tour of the City Chart (5-8)]", "explain": "The chart says the play starts at 7:00. Add 1 hour to get 8:00, then add 30 minutes to get 8:30. The play ends at 8:30." },
+    { "type": "u45", "no": "G34-Q3", "q": "Maggie gets to the park at 12:00. The buggy ride starts at 12:45. How long does she wait to take the buggy ride?", "a": "45 minutes",
+      "opts": ["15 minutes", "30 minutes", "45 minutes", "1 hour"], "pool": "daily", "src": "[U45 worksheet - A Tour of the City Chart (5-8)]", "explain": "From 12:00 to 12:45 is 45 minutes. Maggie waits 45 minutes." },
+    { "type": "u45", "no": "G34-Q4", "q": "Vinnie leaves his house at 1:15. The dinosaur movie at the Science Center starts at 2:15. How much time does he have to get to the Science Center before the movie begins?", "a": "1 hour",
+      "opts": ["30 minutes", "1 hour", "1 hour and 30 minutes", "2 hours"], "pool": "daily", "src": "[U45 worksheet - A Tour of the City Chart (5-8)]", "explain": "From 1:15 to 2:15 is exactly 1 hour. Vinnie has 1 hour to get to the Science Center." },
+    /* G35 - Circle the Equivalent Time (5-9) - 4 q */
+    { "type": "u45", "no": "G35-Q1", "q": "Mario reads from 12:00 to 12:30. How long does he read?", "a": "30 minutes",
+      "opts": ["15 minutes", "30 minutes", "60 minutes"], "pool": "daily", "src": "[U45 worksheet - Circle the Equivalent Time (5-9)]", "explain": "From 12:00 to 12:30 is 30 minutes. Among these options the length of Mario's reading is 30 minutes." },
+    { "type": "u45", "no": "G35-Q2", "q": "Jamal sings for 15 minutes. That is the same as...", "a": "one quarter hour",
+      "opts": ["one quarter hour", "one hour", "half an hour"], "pool": "daily", "src": "[U45 worksheet - Circle the Equivalent Time (5-9)]", "explain": "The equivalent times table says 15 minutes = one quarter hour. So 15 minutes is the same as one quarter hour." },
+    { "type": "u45", "no": "G35-Q3", "q": "My bus ride home is 30 minutes long. That is the same as...", "a": "half an hour",
+      "opts": ["one quarter hour", "half an hour", "one hour"], "pool": "daily", "src": "[U45 worksheet - Circle the Equivalent Time (5-9)]", "explain": "The equivalent times table says 30 minutes = half an hour. So a 30-minute bus ride is the same as half an hour." },
+    { "type": "u45", "no": "G35-Q4", "q": "Aunt Sandy lived in Canada for 12 months. That is the same as...", "a": "1 year",
+      "opts": ["1 day", "1 week", "1 year"], "pool": "daily", "src": "[U45 worksheet - Circle the Equivalent Time (5-9)]", "explain": "The equivalent times table says 12 months = 1 year. So 12 months is the same as 1 year." },
+    /* G36 - Afternoon Schedules (5-9) - 4 q */
+    { "type": "u45", "no": "G36-Q1", "q": "Use the afternoon schedule. How many hours long is Science?", "a": "1 hour",
+      "opts": ["1 hour", "2 hours", "half an hour"], "pool": "daily", "src": "[U45 worksheet - Afternoon Schedules (5-9)]", "explain": "Science runs from 12:45 to 1:45. From 12:45 to 1:45 is 60 minutes, which is 1 hour." },
+    { "type": "u45", "no": "G36-Q2", "q": "Which two activities are half an hour long?", "a": "Music and Social Studies",
+      "opts": ["Science and Story Time", "Music and Social Studies", "Recess and Clean Up", "Music and Science"], "pool": "daily", "src": "[U45 worksheet - Afternoon Schedules (5-9)]", "explain": "Half an hour is 30 minutes. Music runs 12:15-12:45 (30 minutes) and Social Studies runs 2:15-2:45 (30 minutes). They are the only two activities that are half an hour long." },
+    { "type": "u45", "no": "G36-Q3", "q": "Name other activities that are as long as Recess.", "a": "Story Time and Clean Up",
+      "opts": ["Music and Science", "Story Time and Social Studies", "Story Time and Clean Up", "Clean Up and Music"], "pool": "daily", "src": "[U45 worksheet - Afternoon Schedules (5-9)]", "explain": "Recess runs 1:45-2:00, which is 15 minutes. Story Time (2:00-2:15) and Clean Up (2:45-3:00) are the other activities that last 15 minutes." },
+    { "type": "u45", "no": "G36-Q4", "q": "How long are Story Time and Social Studies together?", "a": "45 minutes",
+      "opts": ["30 minutes", "45 minutes", "1 hour"], "pool": "daily", "src": "[U45 worksheet - Afternoon Schedules (5-9)]", "explain": "Story Time is 15 minutes long and Social Studies is 30 minutes long. Together they are 15 + 30 = 45 minutes." },
+    /* G37 - Family Day Schedule (5-9) - 1 q */
+    { "type": "u45", "no": "G37-Q1", "q": "Use the Family Day schedule. How long does the Arts and Crafts Show last?", "a": "1 hour and 30 minutes",
+      "opts": ["30 minutes", "1 hour", "1 hour and 30 minutes", "2 hours"], "pool": "daily", "src": "[U45 worksheet - Family Day Schedule (5-9)]", "explain": "The schedule says the Arts and Crafts Show starts at 2:00 and ends at 3:30. From 2:00 to 3:30 is 90 minutes, which is 1 hour and 30 minutes." },
+    /* MT-MATH-U45-1210S (DEV 12-10): batch 7 coin combinations merged - +3 groups (G38-G40) / +9 q,
+     * all gradable (MC 7 + numeric 2), pool daily, no figure assets. Source (read-only):
+     * staging/u45-course/batch7-coin-pack.json md5 2189761ac7286b687fc3e745f1b6079e / 14,000 B
+     * (Researcher MT-MATH-U45-1210R; parent-approved upgrade, Chief 12-10 ingest order; audit
+     * staging/u45-course/audit-batch7-coin.md md5 7dcb04e55de149958d3d6a09eaca10b2).
+     * Slot totals now: 40 groups / 117 questions, 100 gradable daily (MC 66 + numeric 30 + TF 4)
+     * + 17 grade:false midterm-only. Held-summary class-2 pages 1369/1375 cleared through the
+     * existing formats (zero format expansion); 1375 tally-draw sub-item remains held. */
+    /* G38 - $1 Clues: Which Coins? (Enrichment 5-2) - 3 q */
+    { "type": "u45", "no": "G38-Q1", "q": "Each child has $1 in coins. Derek has 4 coins. Which shows Derek's coins?", "a": "4 quarters",
+      "opts": ["4 dimes", "2 quarters and 2 dimes", "4 quarters", "1 quarter and 3 dimes"], "pool": "daily", "src": "[U45 worksheet - $1 Clues: Which Coins? (Enrichment 5-2)]", "explain": "A quarter is 25 cents, so 4 quarters make 100 cents, which is $1. The other choices are worth less: 4 dimes is 40 cents, 2 quarters and 2 dimes is 70 cents, and 1 quarter and 3 dimes is 55 cents." },
+    { "type": "u45", "no": "G38-Q2", "q": "Each child has $1 in coins. Jamie has 10 of the same coin. Which coin does Jamie have?", "a": "dimes",
+      "opts": ["quarters", "dimes", "nickels", "pennies"], "pool": "daily", "src": "[U45 worksheet - $1 Clues: Which Coins? (Enrichment 5-2)]", "explain": "Ten dimes make 100 cents, which is $1. Ten quarters would be 250 cents, ten nickels would be 50 cents, and ten pennies would be 10 cents." },
+    { "type": "u45", "no": "G38-Q3", "q": "Each child has $1 in coins. Elena has 100 coins. Which coin does Elena have?", "a": "pennies",
+      "opts": ["nickels", "dimes", "quarters", "pennies"], "pool": "daily", "src": "[U45 worksheet - $1 Clues: Which Coins? (Enrichment 5-2)]", "explain": "One hundred pennies make 100 cents, which is $1. One hundred nickels would be 500 cents, one hundred dimes would be 1,000 cents, and one hundred quarters would be 2,500 cents." },
+    /* G39 - $1 Clues: Which Coins? Part 2 (Enrichment 5-2) - 3 q */
+    { "type": "u45", "no": "G39-Q1", "q": "Each child has $1 in coins. Roxanne has 5 of one coin and 2 of another coin. Which shows Roxanne's coins?", "a": "5 dimes and 2 quarters",
+      "opts": ["5 nickels and 2 dimes", "5 quarters and 2 nickels", "5 dimes and 2 quarters", "5 dimes and 2 nickels"], "pool": "daily", "src": "[U45 worksheet - $1 Clues: Which Coins? Part 2 (Enrichment 5-2)]", "explain": "Five dimes are 50 cents and two quarters are 50 cents, together 100 cents, which is $1. The other choices are not $1: 5 nickels and 2 dimes is 45 cents, 5 quarters and 2 nickels is 135 cents, and 5 dimes and 2 nickels is 60 cents." },
+    { "type": "u45", "no": "G39-Q2", "q": "Each child has $1 in coins. Nina has 3 of one coin and 5 of another coin. Which shows Nina's coins?", "a": "3 quarters and 5 nickels",
+      "opts": ["3 quarters and 5 dimes", "3 dimes and 5 nickels", "3 nickels and 5 dimes", "3 quarters and 5 nickels"], "pool": "daily", "src": "[U45 worksheet - $1 Clues: Which Coins? Part 2 (Enrichment 5-2)]", "explain": "Three quarters are 75 cents and five nickels are 25 cents, together 100 cents, which is $1. The other choices are not $1: 3 quarters and 5 dimes is 125 cents, 3 dimes and 5 nickels is 55 cents, and 3 nickels and 5 dimes is 65 cents." },
+    { "type": "u45", "no": "G39-Q3", "q": "Each child has $1 in coins. Todd has 8 of one coin and 4 of another coin. Which shows Todd's coins?", "a": "8 dimes and 4 nickels",
+      "opts": ["8 dimes and 4 nickels", "8 nickels and 4 dimes", "8 quarters and 4 nickels", "8 dimes and 4 pennies"], "pool": "daily", "src": "[U45 worksheet - $1 Clues: Which Coins? Part 2 (Enrichment 5-2)]", "explain": "Eight dimes are 80 cents and four nickels are 20 cents, together 100 cents, which is $1. The other choices are not $1: 8 nickels and 4 dimes is 80 cents, 8 quarters and 4 nickels is 220 cents, and 8 dimes and 4 pennies is 84 cents." },
+    /* G40 - Ways to Show 45¢ (Problems Solving 5-4) - 3 q */
+    { "type": "u45", "no": "G40-Q1", "q": "Make 45 cents. Start with one quarter. How many dimes do you need to get to 45 cents?",
+      "a": "2", "pool": "daily", "src": "[U45 worksheet - Ways to Show 45\u00a2 (Problems Solving 5-4)]", "explain": "A quarter is 25 cents and a dime is 10 cents. Two dimes are 20 cents. 25 plus 20 equals 45. Check: 25 + 10 + 10 = 45." },
+    { "type": "u45", "no": "G40-Q2", "q": "You have 35 cents. Count on by nickels to make 45 cents. How many nickels do you need?",
+      "a": "2", "pool": "daily", "src": "[U45 worksheet - Ways to Show 45\u00a2 (Problems Solving 5-4)]", "explain": "A nickel is 5 cents. Count on from 35: 40, then 45. That takes 2 nickels. Check: 35 + 5 + 5 = 45." },
+    { "type": "u45", "no": "G40-Q3", "q": "Make 45 cents using only quarters and nickels. Which shows a way to make 45 cents?", "a": "1 quarter and 4 nickels",
+      "opts": ["2 quarters", "1 quarter and 4 nickels", "1 quarter and 2 nickels", "5 nickels"], "pool": "daily", "src": "[U45 worksheet - Ways to Show 45\u00a2 (Problems Solving 5-4)]", "explain": "One quarter is 25 cents and four nickels are 20 cents, together 45 cents. The other choices are not 45 cents: 2 quarters is 50 cents, 1 quarter and 2 nickels is 35 cents, and 5 nickels is 25 cents." },
   ],
   /* == MATH-02 DATA END == */
   TYPE_WEIGHT:   {
@@ -5277,7 +5595,11 @@ MT.banks = {
     "mul": 0.5,
     "seq": 0.4,
     "calc_add": 0.5, "calc_sub": 0.5, "calc100": 0.5, "len": 0.6, "word": 0.5, "shape": 0.5,
-    "clock": 0.3, "money": 0.3
+    "clock": 0.3, "money": 0.3,
+    /* MT-MATH-TIME-1203B：自编读钟组＝日常池低权重（同 clock 档，不抢期中高频槽） */
+    "clock_time": 0.3,
+    /* MT-MATH-U45-1210P: U45 summer review (108 q, mixed fractions/shapes/time/money) - moderate weight, Chief may re-tune */
+    "u45": 1.0
   }
 };
 
@@ -5572,6 +5894,10 @@ MT.banks = {
   MATH_TAG.open_number_line = 'strategy'; MATH_TAG.place_value = 'js120';
   MATH_TAG.bar_model = 'wordapp'; MATH_TAG.table_read = 'wordapp';
   MATH_TAG.pattern = 'shapes'; MATH_TAG.square_count = 'shapes';
+  /* MT-MATH-TIME-1203B：认识钟表自编组归入既有 clock 卡（config.js cfg.topics.math 的 clock 主题） */
+  MATH_TAG.clock_time = 'clock';
+  /* MT-MATH-U45-1210P: own tag - mixed review pack, no cross-card mapping */
+  MATH_TAG.u45 = 'u45';
 
   function mkMath(type, q, a, opts, speak, explain, explainZh) {
     /* a 允许为 null：未作答(pending)/动手(manual)条目卷面没有可判的答案，
@@ -6918,7 +7244,11 @@ MT.banks = {
     table_read: 'MATH_TABLE', pattern: 'MATH_PATTERN', square_count: 'MATH_SQUARE',
     /* INGEST-03 新槽（数据空 → chip 自动隐藏，同 MATH-02 规矩） */
     len_conv: 'MATH_LENCONV', strategy_comp: 'MATH_STRAT2', number_form: 'MATH_NUMFORM',
-    shape_tf: 'MATH_SHAPETF', perimeter_fix: 'MATH_PERIM2', area_rowcol: 'MATH_AREA2', vertical_orig: 'MATH_VERT2'
+    shape_tf: 'MATH_SHAPETF', perimeter_fix: 'MATH_PERIM2', area_rowcol: 'MATH_AREA2', vertical_orig: 'MATH_VERT2',
+    /* MT-MATH-TIME-1203B 认识钟表自编组（数据空 → chip 自动隐藏，同 MATH-02 规矩） */
+    clock_time: 'MATH_CLOCKQ',
+    /* MT-MATH-U45-1210P: U45 summer worksheet review (data empty -> chip auto-hides, same MATH-02 rule) */
+    u45: 'MATH_U45'
   };
   function typeHasData(t, pool) {
     var k = DATA_GATE[t];
@@ -6942,7 +7272,7 @@ MT.banks = {
         'calc120_add', 'calc120_sub', 'vertical_add', 'vertical_sub', 'strategy', 'len_mixed', 'perimeter', 'shape2d', 'shape3d', 'area_grid', 'word120',
         'open_number_line', 'bar_model', 'place_value', 'table_read', 'pattern', 'square_count',
         /* INGEST-03 〔原题·老师批改版〕新题型 */
-        'len_conv', 'strategy_comp', 'number_form', 'shape_tf', 'perimeter_fix', 'area_rowcol', 'vertical_orig'],
+        'len_conv', 'strategy_comp', 'number_form', 'shape_tf', 'perimeter_fix', 'area_rowcol', 'vertical_orig', 'clock_time', 'u45'],
       english: ['listen', 'cn2en', 'en2cn', 'spell', 'cloze', 'phrase', 'vocab_match', 'vocab_sent', 'vocab_def', 'spell_rule', 'grammar', 'reading_skill', 'alpha_order', 'writing'],
       science: ['sci_observe', 'sci_animals', 'sci_plants', 'sci']
     };
@@ -7015,8 +7345,9 @@ MT.banks = {
       it.speak || String(it.q), it.explain || '', it.explainZh || '');
     q.src = it.src;                       /* 「转录件 图N·NNN.jpg 题号」——溯源标记，家长区/讲解尾部可见 */
     q.pool = it.pool || 'midterm';
-    if (it.img) q.img = it.img;           /* 透传字段（构建副本数据区无 img 项） */
+    if (it.img) q.img = it.img;           /* 卷面原页（static/img/paper/…）：图形题答题前看，其余答后看 */
     if (it.needsFigure) q.needsFigure = true;
+    if (it.figClean) q.figClean = true;   /* MT-MATH-U45-1210P: clean redrawn-figure marker; math view renders <img> ONLY for figClean items */
     if (it.aRef) q.aRef = it.aRef;        /* 卷面没写、但参考答案可给出的条目（不判分，只在讲评区展示） */
     if (it.table) q.table = it.table;     /* TABLE_READ 用，app.js 渲染成表格 */
     if (it.rows) q.rows = it.rows;        /* ONL/partial sums 的跳步表 */
@@ -7143,6 +7474,10 @@ MT.banks = {
     perimeter_fix: slotGen('MATH_PERIM2', 'perimeter_fix'),
     area_rowcol: slotGen('MATH_AREA2', 'area_rowcol'),
     vertical_orig: slotGen('MATH_VERT2', 'vertical_orig'),
+    /* MT-MATH-TIME-1203B 认识钟表自编组（纯数据驱动，同 INGEST-03 判例；不动 genClock） */
+    clock_time: slotGen('MATH_CLOCKQ', 'clock_time'),
+    /* MT-MATH-U45-1210P: U45 pure-data slot (same INGEST-03/1203B precedent; no generator touched) */
+    u45: slotGen('MATH_U45', 'u45'),
     /* 英语 */
     listen: genListen, cn2en: genCn2En, en2cn: genEn2Cn, spell: genSpell, cloze: genCloze, phrase: genPhrase,
     vocab_match: genVocabMatch, vocab_sent: genVocabSent, vocab_def: genVocabDef,
@@ -7195,7 +7530,7 @@ MT.banks = {
         'calc120_add', 'calc120_sub', 'vertical_add', 'vertical_sub', 'strategy', 'len_mixed', 'perimeter', 'shape2d', 'shape3d', 'area_grid', 'word120',
         'open_number_line', 'bar_model', 'place_value', 'table_read', 'pattern', 'square_count',
         /* INGEST-03 〔原题·老师批改版〕新题型 */
-        'len_conv', 'strategy_comp', 'number_form', 'shape_tf', 'perimeter_fix', 'area_rowcol', 'vertical_orig'],
+        'len_conv', 'strategy_comp', 'number_form', 'shape_tf', 'perimeter_fix', 'area_rowcol', 'vertical_orig', 'clock_time', 'u45'],
       english: ['listen', 'cn2en', 'en2cn', 'spell', 'cloze', 'phrase',
         'vocab_match', 'vocab_sent', 'vocab_def', 'spell_rule', 'grammar', 'reading_skill', 'alpha_order', 'writing',
         'en_sort', 'en_match', 'en_order', 'en_fill'],

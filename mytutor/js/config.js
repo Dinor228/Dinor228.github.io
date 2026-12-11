@@ -116,7 +116,7 @@ MT.cfg = {
           '1 hour = 60 minutes — you can skip rope about 60 times in 1 minute!',
         ],
         example: { q: 'Minute hand on 12, hour hand on 8 — what time is it?', a: '8 o’clock, exactly 8:00.' },
-        gen: { types: ['clock'] } },
+        gen: { types: ['clock', 'clock_time'] } }, /* MT-POLISH-1203①：clock_time（1203B 自编一刻钟组）挂进 Telling Time 主题，否则 UI 不可达 */
       { id: 'rmb', title: 'Money: Yuan, Jiao, Fen', emoji: '💰', brief: 'Counting money and change',
         points: [
           '1 yuan = 10 jiao, 1 jiao = 10 fen.',
@@ -126,6 +126,14 @@ MT.cfg = {
         ],
         example: { q: '1 yuan 5 jiao = ? jiao', a: '15 jiao. 1 yuan is 10 jiao, plus 5 more.' },
         gen: { types: ['money'] } },
+      { id: 'u45', title: 'U45 Summer Review', emoji: '📒', brief: 'Fractions, shapes, time & money from summer worksheets',
+        points: [
+          'Equal shares: every part must be the same size - a fraction counts those equal parts.',
+          'Read the picture first: clocks, grids and price tables hold the numbers you need.',
+          'Draw it out: lines that split a shape into equal parts show the fraction.',
+        ],
+        example: { q: 'A pizza is cut into 8 equal slices. What fraction is 3 slices?', a: '3/8. Eight equal slices are eighths, so 3 slices are three eighths.' },
+        gen: { types: ['u45'] } }, /* MT-MATH-U45-1210P: U45 slot chip reachability */
     ],
     english: [
       { id: 'phonics', title: 'Phonics', emoji: '🔠', brief: 'Letter sounds · CVC blending',
