@@ -593,6 +593,7 @@ window.MT = window.MT || {};
     });
     html += '</div>' +
       '<div style="margin-top:18px"><button class="btn btn-primary btn-big" data-go="#/setup">' + esc(T('quickStart')) + '</button></div>' +
+      '<div class="home-mods">' +
       (MT.BF_BANK && MT.BF_BANK.sets && MT.BF_BANK.sets.length
         ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/bf" style="background:#2e75b6">⏱ Basic Facts <span class="muted" style="color:#dbe9f7">· 2 sets · timed</span></button></div>'
         : '') +
@@ -614,7 +615,8 @@ window.MT = window.MT || {};
         : '') +
       ((MT.banks && MT.banks.RECITE && MT.banks.RECITE.length) || (typeof window !== 'undefined' && window.RT && window.RT.data)
         ? '<div style="margin-top:10px"><button class="btn btn-ghost btn-big" data-go="#/recite">' + esc(T('reciteEntry')) + '</button></div>'
-        : '');
+        : '') +
+      '</div>';
     mount(html);
     bindGo();
   }
@@ -665,6 +667,9 @@ window.MT = window.MT || {};
     var oT = enSafe(topic.title, 'title'), oB = enSafe(topic.brief, 'brief');
     var html = subjectHead(subj, esc(topic.emoji || '') + ' ' + esc(oT.text)) +
       '<p class="muted"' + (oB.red ? ' data-en-assert="red"' : '') + '>' + esc(oB.text) + '</p>';
+    /* MT-UI-IPAD-1215: U45 preview card gets a top shortcut to the dedicated module (no scroll to find it) */
+    if (subj === 'math' && tid === 'u45') html += '<div style="margin:8px 0"><button class="btn btn-primary btn-big" data-go="#/u45">📒 Open U45 review &amp; practice</button></div>';
+    html += '<div class="pt-list">';   /* MT-UI-IPAD-1215: wide-screen 2-column point list */
     (topic.points || []).forEach(function (p, i) {
       var oP = enSafe(p, 'points[' + i + ']');
       html += '<div class="point-item"><span class="pt-no">' + (i + 1) + '</span>' +
@@ -672,6 +677,7 @@ window.MT = window.MT || {};
         (tts ? '<button class="say-btn" data-say="' + i + '" aria-label="' + esc(T('sayAria')) + '">🔊</button>' : '') +
         '</div>';
     });
+    html += '</div>';
     if (tts && (topic.points || []).length > 1) {
       html += '<div class="row" style="margin:8px 0"><button class="btn btn-ghost btn-sm" id="auto-read">' + esc(T('autoRead')) + '</button>' +
         '<button class="btn btn-ghost btn-sm" id="read-stop">' + esc(T('stopRead')) + '</button></div>';
@@ -3135,17 +3141,27 @@ window.MT = window.MT || {};
     var topic = null;
     ((cfg.topics && cfg.topics.math) || []).forEach(function (t) { if (t.id === 'u45') topic = t; });
     var tts = VO.available().tts;
+    var practice = '<h3 class="sec-title">✏️ U45 practice</h3>' +
+      '<div class="row" style="flex-wrap:wrap;gap:8px">' +
+      '<button class="btn btn-primary btn-big" data-u45-count="5">▶ Start U45 practice · 5 questions</button>' +
+      '<button class="btn btn-ghost btn-big" data-u45-count="10">10 questions</button>' +
+      '<button class="btn btn-ghost btn-big" data-u45-count="20">20 questions</button></div>' +
+      '<p class="muted" style="margin-top:8px">Every set is drawn from the whole Unit 4–5 pack (117 questions): equal shares, shapes, length, clocks, schedules, money.</p>';
     var html = crumbs(['#/home', T('back')]) +
       '<h2 class="view-title">📒 U45 Summer Review</h2>' +
-      '<p class="muted">Unit 4–5 review: read the lesson, then practise questions from the whole U45 pack.</p>';
+      '<p class="muted">Unit 4–5 review: read the lesson, then practise questions from the whole U45 pack.</p>' +
+      /* MT-UI-IPAD-1215: practice buttons FIRST — no 4-screen scroll needed to start practising */
+      practice;
     if (topic) {
       html += '<h3 class="sec-title">📖 Review lesson</h3>';
+      html += '<div class="pt-list">';   /* MT-UI-IPAD-1215: wide-screen 2-column point list */
       (topic.points || []).forEach(function (p, i) {
         html += '<div class="point-item"><span class="pt-no">' + (i + 1) + '</span>' +
           '<span class="pt-text">' + esc(p) + '</span>' +
           (tts ? '<button class="say-btn" data-say="' + i + '" aria-label="' + esc(T('sayAria')) + '">🔊</button>' : '') +
           '</div>';
       });
+      html += '</div>';
       if (tts && (topic.points || []).length > 1) {
         html += '<div class="row" style="margin:8px 0"><button class="btn btn-ghost btn-sm" id="auto-read">' + esc(T('autoRead')) + '</button>' +
           '<button class="btn btn-ghost btn-sm" id="read-stop">' + esc(T('stopRead')) + '</button></div>';
@@ -3155,12 +3171,8 @@ window.MT = window.MT || {};
           '<div class="ex-a">' + esc(topic.example.a) + '</div></div>';
       }
     }
-    html += '<h3 class="sec-title">✏️ U45 practice</h3>' +
-      '<div class="row" style="flex-wrap:wrap;gap:8px">' +
-      '<button class="btn btn-primary btn-big" data-u45-count="5">▶ Start U45 practice · 5 questions</button>' +
-      '<button class="btn btn-ghost btn-big" data-u45-count="10">10 questions</button>' +
-      '<button class="btn btn-ghost btn-big" data-u45-count="20">20 questions</button></div>' +
-      '<p class="muted" style="margin-top:8px">Every set is drawn from the whole Unit 4–5 pack (117 questions): equal shares, shapes, length, clocks, schedules, money.</p>';
+    /* MT-UI-IPAD-1215: bottom of the lesson = ONE compact start button (full 3-button block is at the top) */
+    html += '<div style="margin-top:14px"><button class="btn btn-primary btn-big" data-u45-count="5">▶ Start U45 practice · 5 questions</button></div>';
     mount(html, 'math');
     qsa('[data-say]').forEach(function (b) {
       b.onclick = function () {
