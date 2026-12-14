@@ -1398,7 +1398,11 @@ window.MT = window.MT || {};
       ST.bumpMastery(q.subj, q.type, true);
     }
     var fb = qs('#feedback');
-    var checklist = '<span class="why">' + esc(T('checklist')) + esc(quizLang === 'en' ? (q.a_en || q.a || '') : (q.a || '')) + '</span>';
+    /* MT-AUDIT-FIX-1215 F1: English UI open-question Checklist never falls back to Chinese —
+       if a_en||a still carries CJK (data miss), log the red assertion and blank it out. */
+    var ckText = quizLang === 'en' ? (q.a_en || q.a || '') : (q.a || '');
+    if (quizLang === 'en' && EN_CJK.test(ckText)) { enHit(q, 'checklist', ckText); ckText = ''; }
+    var checklist = '<span class="why">' + esc(T('checklist')) + esc(ckText) + '</span>';
     /* 限时写作：收笔即结算时长（超时不拦笔，只提示 + 记进历史与家长台账） */
     var wline = '';
     if (q.type === 'writing') {

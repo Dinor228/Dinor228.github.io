@@ -5438,7 +5438,7 @@
     license: 'PD',
     source: 'mock',
     source_url: '',
-    grade_note: '骨架样书·自撰零搬运·难度对标 900L·内容二年级适龄（校园友谊）',
+    grade_note: 'Sample book · self-authored, zero copying · 900L target · grade-2 age-appropriate (school friendship)',  /* MT-AUDIT-FIX-1215 F2: English */
     cover: { emoji: '🏮', bg: '#7a4bbd' },
     est_minutes: 8,
     map_skills: ['detail', 'inference_character', 'detail_not', 'vocab_in_context'],

@@ -371,11 +371,11 @@ MT.banks = {
       "skill": "Author's Purpose",
       "passage": "Owls are birds that are well suited for hunting at night. Many owls have large eyes that help them see in low light. They can also turn their heads to look in different directions. These special features help owls find food when it is dark.",
       "q": "What is the author's purpose?",
-      "a": "inform（告诉读者知识）",
+      "a": "inform",
       "wrong": [
-        "persuade（说服读者）",
-        "entertain（逗读者开心）",
-        "none of the above（都不是）"
+        "persuade",
+        "entertain",
+        "none of the above"
       ],
       "src": "〔原题·复习卷图5 Q1〕"
     },
@@ -404,10 +404,10 @@ MT.banks = {
       "src": "〔原题·复习卷图5 Q3〕"
     },
     {
-      "skill": "开放简答",
+      "skill": "Open response",
       "passage": "Owls are birds that are well suited for hunting at night. Many owls have large eyes that help them see in low light. They can also turn their heads to look in different directions. These special features help owls find food when it is dark. Owls have excellent hearing. Their ears help them hear small animals moving through grass or leaves. When an owl hears a mouse, it can fly quietly toward its prey. Soft feathers help the owl move through the air without making much noise.",
       "q": "Explain two ways an owl's body helps it hunt for food. Use two details from the text.",
-      "a": "①大而亮的眼睛在暗处也看得清；②软羽毛让它飞得安静。",
+      "a": "Big, bright eyes help it see in the dark; soft feathers help it fly quietly.",
       "wrong": [],
       "open": true,
       "src": "〔原题·复习卷图5 Q4·开放〕"
@@ -416,11 +416,11 @@ MT.banks = {
       "skill": "Author's Purpose",
       "passage": "(From the story 'Clark the Shark')",
       "q": "What is the author's purpose for the story?",
-      "a": "Entertain（讲故事让人开心）",
+      "a": "Entertain",
       "wrong": [
-        "Persuade（说服）",
-        "Inform（告知知识）",
-        "Explain a rule（说明规则）"
+        "Persuade",
+        "Inform",
+        "Explain a rule"
       ],
       "src": "〔原题·复习卷 p.7〕"
     },
@@ -521,7 +521,7 @@ MT.banks = {
       "skill": "Genre",
       "passage": "(From the story 'Picture Day Perfection')",
       "q": "What is the genre of the story?",
-      "a": "Realistic fiction（真实生活故事）",
+      "a": "Realistic fiction",
       "wrong": [
         "Fantasy",
         "Biography",
@@ -606,7 +606,7 @@ MT.banks = {
       "skill": "Character Traits",
       "passage": "(From the story 'Picture Day Perfection')",
       "q": "Which character trait best describes the main character?",
-      "a": "naughty（淘气）",
+      "a": "naughty",
       "wrong": [
         "clean",
         "forgetful",
@@ -619,10 +619,10 @@ MT.banks = {
       "skill": "Author's Purpose",
       "passage": "Butterflies are insects with four colorful wings. They begin life as eggs, then become caterpillars. Butterflies drink nectar from flowers and help plants grow new seeds.",
       "q": "What is the author's purpose?",
-      "a": "inform（告诉读者知识）",
+      "a": "inform",
       "wrong": [
-        "persuade（说服读者）",
-        "entertain（逗读者开心）",
+        "persuade",
+        "entertain",
         "none of the above"
       ],
       "src": "〔原题·HWB p.13·段落据题意简述〕"
@@ -631,10 +631,10 @@ MT.banks = {
       "skill": "Author's Purpose",
       "passage": "Are you hungry? Brandy's Burgers are the biggest and juiciest in town! Come to Brandy's Burgers today and try one — you will love it!",
       "q": "What is the author's purpose?",
-      "a": "persuade（说服读者去尝试）",
+      "a": "persuade",
       "wrong": [
-        "inform（告诉读者知识）",
-        "entertain（逗读者开心）",
+        "inform",
+        "entertain",
         "explain a rule"
       ],
       "src": "〔原题·HWB p.14·段落据题意简述〕"
@@ -643,10 +643,10 @@ MT.banks = {
       "skill": "Author's Purpose",
       "passage": "One snowy morning, Ben rolled himself into a giant snowball and slid all the way down the hill — right into his teacher's mailbox! Everyone laughed for a whole minute.",
       "q": "What is the author's purpose?",
-      "a": "entertain（逗读者开心）",
+      "a": "entertain",
       "wrong": [
-        "inform（告诉读者知识）",
-        "persuade（说服读者）",
+        "inform",
+        "persuade",
         "give directions"
       ],
       "src": "〔原题·HWB p.15·段落据题意简述〕"
