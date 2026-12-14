@@ -3970,7 +3970,7 @@ MT.banks = {
   /* 由 engineering/my-tutor-math/build-math-data.mjs 生成（MATH-02）。不要手改本区块，改数据请改抽取件后重跑脚本。
      生成时间 2026-11-05T18:04:26.526Z｜原题 75 条｜槽位 MATH_ONL=1 MATH_BARMODEL=2 MATH_PLACE=4 MATH_TABLE=1 MATH_PATTERN=0 MATH_SQUARE=1
      pending（未作答、不判分、不进弱点权重）12 条｜动手题（量/画，不判分）2 条｜弱点加权 11 条｜降日常池 8 条｜题型兜底讲解 48 条
-     配图 15 页 → my-tutor/static/img/paper/（needsFigure=17 条需看图作答）｜存疑标记 9 条
+     配图 15 页 → my-tutor/static/img/paper/（needsFigure=17 条需看图作答→MT-MATH-1214 起 13 条，全部挂 img/mathfig 净图 figClean；另 3 条补图、7 条误标文本题、5 条短题面算术解封）｜存疑标记 9 条
 */
   "MATH_ORIGINS": [
    {
@@ -4180,7 +4180,9 @@ MT.banks = {
     "src": "review-part1.md 图2·002.jpg A2-3",
     "pool": "midterm",
     "aLetter": "C",
+    "img": "img/mathfig/grasshopper.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Circle the unit first, then change both sides to the same unit before comparing or adding.",
     "explainZh": "先圈单位，再把两边换成同一单位，然后才比较或相加。",
     "explainSrc": "type-procedure"
@@ -4198,7 +4200,9 @@ MT.banks = {
     "src": "review-part1.md 图2·002.jpg A2-4",
     "pool": "daily",
     "aLetter": "D",
+    "img": "img/mathfig/pencil-ruler.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Circle the unit first, then change both sides to the same unit before comparing or adding.",
     "explainZh": "先圈单位，再把两边换成同一单位，然后才比较或相加。",
     "explainSrc": "type-procedure"
@@ -4216,6 +4220,9 @@ MT.banks = {
     "src": "review-part1.md 图2·002.jpg A2-5",
     "pool": "midterm",
     "aLetter": "C",
+    "img": "img/mathfig/rect-30ft.png",
+    "needsFigure": true,
+    "figClean": true,
     "explain": "Perimeter is the distance all the way AROUND: trace the outside edge once and add every side.",
     "explainZh": "周长是「绕外圈一圈」的长度：只描外面一圈，把每条边加起来。",
     "explainSrc": "dev-derived"
@@ -4235,7 +4242,6 @@ MT.banks = {
     "dubious": true,
     "dubiousNote": "转录件【存疑】4：\"A/B/D 三选项上有深色横向划线、C 的\"8 ft\"被红笔圈两道并有深色斜划、圈内还压着蓝色笔迹；究竟是\"划掉错误选项\"还是\"老师作废该题\"无法判定。",
     "aLetter": "C",
-    "needsFigure": true,
     "explain": "Circle the unit first, then change both sides to the same unit before comparing or adding.",
     "explainZh": "先圈单位，再把两边换成同一单位，然后才比较或相加。",
     "explainSrc": "type-procedure"
@@ -4304,7 +4310,6 @@ MT.banks = {
     "src": "review-part1.md 图3·003.jpg A2-11",
     "pool": "midterm",
     "aLetter": "B",
-    "needsFigure": true,
     "explain": "Name the parts first: flat faces, edges, corners (vertices). Count each kind before you choose.",
     "explainZh": "先分清各部分：平平的面、棱、顶点，一类一类数清楚再选。",
     "explainSrc": "type-procedure"
@@ -4450,11 +4455,14 @@ MT.banks = {
    },
    {
     "type": "area_grid",
-    "q": "Add by rows or columns to find the area. Add by rows: ______________________ Add by columns: ______________________",
-    "a": "Add by rows: 4+4+4+4+4 = 20；Add by columns: 5+5+5+5 = 20；面积 = 20 square units",
+    "q": "Add by rows or columns to find the area. What is the area in square units?",
+    "a": "20",
     "opts": null,
     "src": "review-part1.md 图4·004.jpg A2-25",
     "pool": "midterm",
+    "img": "img/mathfig/area-grid-4x5.png",
+    "needsFigure": true,
+    "figClean": true,
     "explain": "Area counts the squares INSIDE. Count row by row, then check by counting columns.",
     "explainZh": "面积数的是「里面」的方格：一行一行数，再用一列一列数一遍对答案。",
     "explainSrc": "type-procedure"
@@ -4508,7 +4516,7 @@ MT.banks = {
    {
     "type": "shape2d",
     "q": "Draw a hexagon with 2 right angels.",
-    "a": "作图：一个六边形（6 条边），其中含 2 个直角",
+    "a": "A hexagon (6 sides) with 2 right angles.",
     "opts": null,
     "src": "review-part1.md 图5·005.jpg A2-33",
     "pool": "midterm",
@@ -4529,7 +4537,9 @@ MT.banks = {
     "pool": "midterm",
     "dubious": true,
     "dubiousNote": "转录件：上斜边与下斜边的数字为\"连笔花体 3，形似 2/∿\"，按印刷图实测该斜边与箭杆等长故读作 3；边长读数需人眼复核（若读作 2 则周长不为 15）。",
+    "img": "img/mathfig/arrow-perimeter.png",
     "needsFigure": true,
+    "figClean": true,
     "grade": false,
     "manual": true,
     "pendingNote": "Hands-on item: use a ruler and your pencil on paper, then show a grown-up.",
@@ -4645,7 +4655,6 @@ MT.banks = {
     "src": "review-part2.md 图1·008.jpg B-C-1",
     "pool": "daily",
     "aLetter": "C",
-    "needsFigure": true,
     "explain": "Circle the unit first (cm, m, in, ft). Different units cannot be compared until they match.",
     "explainZh": "先把单位圈出来（cm、m、in、ft）：单位不同，要先换成一样的才能比。",
     "explainSrc": "type-procedure"
@@ -4663,7 +4672,9 @@ MT.banks = {
     "src": "review-part2.md 图1·008.jpg B-C-2",
     "pool": "daily",
     "aLetter": "C",
+    "img": "img/mathfig/stapler-units.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Circle the unit first (cm, m, in, ft). Different units cannot be compared until they match.",
     "explainZh": "先把单位圈出来（cm、m、in、ft）：单位不同，要先换成一样的才能比。",
     "explainSrc": "type-procedure"
@@ -4681,7 +4692,6 @@ MT.banks = {
     "src": "review-part2.md 图2·009.jpg B-C-3",
     "pool": "daily",
     "aLetter": "A",
-    "needsFigure": true,
     "explain": "Circle the unit first (cm, m, in, ft). Different units cannot be compared until they match.",
     "explainZh": "先把单位圈出来（cm、m、in、ft）：单位不同，要先换成一样的才能比。",
     "explainSrc": "type-procedure"
@@ -4699,7 +4709,6 @@ MT.banks = {
     "src": "review-part2.md 图2·009.jpg B-C-4",
     "pool": "daily",
     "aLetter": "D",
-    "needsFigure": true,
     "explain": "Circle the unit first (cm, m, in, ft). Different units cannot be compared until they match.",
     "explainZh": "先把单位圈出来（cm、m、in、ft）：单位不同，要先换成一样的才能比。",
     "explainSrc": "type-procedure"
@@ -4780,7 +4789,9 @@ MT.banks = {
     "opts": null,
     "src": "review-part2.md 图3·010.jpg B-D-1a",
     "pool": "daily",
+    "img": "img/mathfig/key-ruler.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Circle the unit first, then change both sides to the same unit before comparing or adding.",
     "explainZh": "先圈单位，再把两边换成同一单位，然后才比较或相加。",
     "explainSrc": "type-procedure"
@@ -4788,11 +4799,13 @@ MT.banks = {
    {
     "type": "len_mixed",
     "q": "1. Read each ruler to find the length of each object. Write the number on the line and the unit in the brackets. about __________ ( __________ )",
-    "a": "about 11 in.",
+    "a": "11 in.",
     "opts": null,
     "src": "review-part2.md 图3·010.jpg B-D-1b",
     "pool": "daily",
+    "img": "img/mathfig/phone-ruler.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Circle the unit first, then change both sides to the same unit before comparing or adding. Before you read the ruler, find where the object STARTS. If it does not start at 0, count the gaps between the marks — not the last number you see.",
     "explainZh": "先圈单位，再把两边换成同一单位，然后才比较或相加。 读尺前先找物体从哪儿开始。不是从 0 开始，就数刻度之间的格子数，别直接读最后一个数字。",
     "explainSrc": "type-procedure",
@@ -4801,11 +4814,13 @@ MT.banks = {
    {
     "type": "perimeter",
     "q": "3. Henry uses these blocks to make different shapes. Find the total distance around each shape. __________ cm",
-    "a": "28 cm",
+    "a": "28",
     "opts": null,
     "src": "review-part2.md 图3·010.jpg B-D-3a",
     "pool": "midterm",
+    "img": "img/mathfig/blocks-perim1.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Perimeter is the distance all the way AROUND: trace the outside edge once and add every side.",
     "explainZh": "周长是「绕外圈一圈」的长度：只描外面一圈，把每条边加起来。",
     "explainSrc": "dev-derived"
@@ -4813,11 +4828,13 @@ MT.banks = {
    {
     "type": "perimeter",
     "q": "3. Henry uses these blocks to make different shapes. Find the total distance around each shape. __________ cm",
-    "a": "34 cm",
+    "a": "34",
     "opts": null,
     "src": "review-part2.md 图3·010.jpg B-D-3b",
     "pool": "midterm",
+    "img": "img/mathfig/blocks-perim2.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Perimeter is the distance all the way AROUND: trace the outside edge once and add every side. Perimeter is the distance around the OUTSIDE only. Trace the outline with one finger first, then ignore every line inside the shape.",
     "explainZh": "周长是「绕外圈一圈」的长度：只描外面一圈，把每条边加起来。 周长只算最外圈。先用手指沿外轮廓描一遍，图形里面的线全部不算。",
     "explainSrc": "dev-derived",
@@ -4854,7 +4871,6 @@ MT.banks = {
     "opts": null,
     "src": "review-part2.md 图4·011.jpg B-E-3",
     "pool": "daily",
-    "needsFigure": true,
     "explain": "Circle the unit first, then change both sides to the same unit before comparing or adding.",
     "explainZh": "先圈单位，再把两边换成同一单位，然后才比较或相加。",
     "explainSrc": "type-procedure"
@@ -4866,7 +4882,6 @@ MT.banks = {
     "opts": null,
     "src": "review-part2.md 图4·011.jpg B-E-4",
     "pool": "midterm",
-    "needsFigure": true,
     "explain": "Perimeter is the distance all the way AROUND: trace the outside edge once and add every side. Perimeter is the distance around the OUTSIDE only. Trace the outline with one finger first, then ignore every line inside the shape.",
     "explainZh": "周长是「绕外圈一圈」的长度：只描外面一圈，把每条边加起来。 周长只算最外圈。先用手指沿外轮廓描一遍，图形里面的线全部不算。",
     "explainSrc": "dev-derived",
@@ -4937,7 +4952,7 @@ MT.banks = {
    },
    {
     "type": "word120",
-    "q": "Do Martin and Luis have more or fewer stickers than Kaley?\nCircle:　more　fewer\n（下方大片空白，供 \"Explain\" 使用）",
+    "q": "Luis has 31 stickers. Martin has 12 fewer stickers than Luis. Kaley has 45 stickers. Do Martin and Luis have more or fewer stickers than Kaley? Circle: more or fewer",
     "a": null,
     "opts": null,
     "src": "u2-part3.md 图1·015.jpg u2p3-EXPLAIN-1",
@@ -4953,7 +4968,7 @@ MT.banks = {
    },
    {
     "type": "word120",
-    "q": "Which sentence tells you how to find the number of stickers Martin has? Underline it.\n（两条空横线）",
+    "q": "Luis has 31 stickers. Martin has 12 fewer stickers than Luis. Kaley has 45 stickers. Which sentence tells you how to find the number of stickers Martin has? Underline it.",
     "a": null,
     "opts": null,
     "src": "u2-part3.md 图1·015.jpg u2p3-EXPLAIN-2",
@@ -4968,7 +4983,7 @@ MT.banks = {
    },
    {
     "type": "perimeter",
-    "q": "enVision® STEM Ashlee's map shows where animals, land, and water are at a zoo. The distance around her map is 38 inches. What is the length of the missing side?\n│ Write an equation using a [?] for the unknown number. │ ← [?] 为一个方框里印着 \"?\" 的图标\n│ │\n│ enVision® STEM Ashlee's map shows │\n│ where animals, land, and water are │\n│ at a zoo. │\n│ │\n│ The distance around her map is │\n│ 38 inches. What is the length of │\n│ the missing side? │\n│ │\n│ ______ inches [ 地图插图 ] │\n│ 8 in. (上边) │\n│ 11 in. (左边) │\n│ ? in. (右边) │\n│ 8 in. (下边) │",
+    "q": "Ashlee's map shows where animals, land, and water are at a zoo. The distance around her map is 38 inches. What is the length of the missing side? Write an equation using a ? for the unknown number.",
     "a": null,
     "opts": null,
     "src": "u3-part5.md 图1·029.jpg u3p5-029",
@@ -4980,6 +4995,9 @@ MT.banks = {
     "pendingNote": "Not answered yet — you will do this one in class.",
     "pendingNoteZh": "这题卷面还没做，等你做完老师/家长会看。",
     "aRef": "长方形周长已知、给三条边求第四条边（38−11−8−8=11）",
+    "img": "img/mathfig/zoo-map.png",
+    "needsFigure": true,
+    "figClean": true,
     "explain": "Perimeter is the distance all the way AROUND: trace the outside edge once and add every side.",
     "explainZh": "周长是「绕外圈一圈」的长度：只描外面一圈，把每条边加起来。",
     "explainSrc": "dev-derived"
@@ -5001,7 +5019,7 @@ MT.banks = {
    },
    {
     "type": "shape2d",
-    "q": "Measure each side of following shapes. Shade all the rhombuses.\n- ① **正五边形**（pentagon，尖朝上） - ② **细长的平行四边形**（左右两条短斜边，上下两条长边，明显不等长） - ③ **正方形**（边与纸面平行） - ④ **向右倾斜的平行四边形/菱形**（四条边看起来等长，形似\"压扁的菱形\"；教师把它圈出并打 ✗，据此推定它才是本题要涂的菱形之一）",
+    "q": "Measure each side of the shapes below. Shade all the rhombuses.",
     "a": null,
     "opts": null,
     "src": "u4-part2.md 图3·010.jpg u4p2-010-MEASURE",
@@ -5011,7 +5029,9 @@ MT.banks = {
     "pendingNote": "Not answered yet — you will do this one in class.",
     "pendingNoteZh": "这题卷面还没做，等你做完老师/家长会看。",
     "aRef": "正确答案：应涂 ③ 正方形 与 ④ 右侧菱形；② 是邻边不等长的平行四边形，不是菱形，不应涂",
+    "img": "img/mathfig/rhombus-shapes.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Count the sides and the corners one by one, then decide. A polygon is closed and flat with straight sides.",
     "explainZh": "一条一条数边、数角，再判断。平面图形是封闭的、平平的、边是直的。",
     "explainSrc": "type-procedure"
@@ -5249,7 +5269,9 @@ MT.banks = {
     "src": "review-part1.md 图3·003.jpg A2-13",
     "pool": "midterm",
     "aLetter": "B",
+    "img": "img/mathfig/area7-grid.png",
     "needsFigure": true,
+    "figClean": true,
     "explain": "Count the whole squares inside the shape, one row at a time — count squares, not lines.",
     "explainZh": "一格一格数图形**里面**的整格，一行一行数；数的是格子，不是线。",
     "explainSrc": "type-procedure"

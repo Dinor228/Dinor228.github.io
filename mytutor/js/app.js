@@ -101,7 +101,10 @@ window.MT = window.MT || {};
   function genQSafe(subj, level, types, pool) {
     /* 20261108 Chief 热修：拦截依赖原卷截图的题（题面<15字或needsFigure）——banks 只读，消费端拦 */
     var q = __genQSafeOrig(subj, level, types, pool);
-    if (q && q.img && (((q.q || '').trim().length < 15) || q.needsFigure)) { console.warn('image-dependent item dropped', q.id || q.src); return null; }
+    /* MT-MATH-1214 (parent 12-14: "有题目但是没有原题的图片，最好识别出图片本身"):
+       clean redrawn figures (figClean) are allowed back; the 11-08 whole-page scan ban stays
+       for every photo reference — only figClean items can carry an <img> into the quiz view. */
+    if (q && q.img && !q.figClean && (((q.q || '').trim().length < 15) || q.needsFigure)) { console.warn('image-dependent item dropped', q.id || q.src); return null; }
     return q;
   }
   function __genQSafeOrig(subj, level, types, pool) {
@@ -605,6 +608,10 @@ window.MT = window.MT || {};
       (MT.READING_BANK && MT.READING_BANK.books && MT.READING_BANK.books.length
         ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/reading" style="background:#b0562e">📚 Reading Corner <span class="muted" style="color:#f3ddd0">· Chapter books · Close reading</span></button></div>'
         : '') +
+      /* MT-MATH-1214 (parent 12-14: Unit 4-5 review not clear, no dedicated practice entry): U45 module entry */
+      ((MT.banks && MT.banks.MATH_U45 && MT.banks.MATH_U45.length)
+        ? '<div style="margin-top:10px"><button class="btn btn-primary btn-big" data-go="#/u45" style="background:#8a5a2b">📒 U45 Summer Review <span class="muted" style="color:#f3e6d6">· Review lesson · Practice</span></button></div>'
+        : '') +
       ((MT.banks && MT.banks.RECITE && MT.banks.RECITE.length) || (typeof window !== 'undefined' && window.RT && window.RT.data)
         ? '<div style="margin-top:10px"><button class="btn btn-ghost btn-big" data-go="#/recite">' + esc(T('reciteEntry')) + '</button></div>'
         : '');
@@ -679,7 +686,10 @@ window.MT = window.MT || {};
       html += '<div style="margin-top:16px"><button class="btn btn-primary btn-big" id="recite-go">' + esc(T('reciteDrill')) + '</button></div>';
     }
     html += '<div style="margin-top:16px"><button class="btn btn-primary btn-big" id="drill">' + esc(T('drill')) + '</button></div>';
+    /* MT-MATH-1214: the U45 preview card links straight to the dedicated review + practice module */
+    if (subj === 'math' && tid === 'u45') html += '<div style="margin-top:10px"><button class="btn btn-ghost btn-big" data-go="#/u45">📒 U45 review lesson &amp; practice module</button></div>';
     mount(html, subj);
+    bindGo();
 
     qsa('[data-say]').forEach(function (b) {
       b.onclick = function () {
@@ -884,7 +894,7 @@ window.MT = window.MT || {};
   function startQuiz(subj, level, types, count, pool) {
     /* 20261108 Chief 热修：原卷扫描件含教师批改（答案可见），整题依赖图的题下架不出现 */
     if (Array.isArray(pool)) pool = pool.filter(function (it) {
-      return !(it && it.img && ((it.q || '').trim().length < 15 || it.needsFigure));
+      return !(it && it.img && !it.figClean && ((it.q || '').trim().length < 15 || it.needsFigure));
     });
     /* types 可以是题型数组，也可以是分段计划 [{types:[], n, label}]（期中模拟卷，按真卷三段命名） */
     var specs = (Array.isArray(types) && types.length && typeof types[0] === 'object')
@@ -3118,6 +3128,65 @@ window.MT = window.MT || {};
     });
   }
 
+  /* ================= MT-MATH-1214：U45 专属复习＋练习模块（家长 12-14 令） =================
+   * 复习讲义＝config.js topics.math u45 的 points（逐条可朗读）；练习入口＝startQuiz 直取 u45 题型
+   * pool='midterm'（全量 117 题，含 17 道动手题：grade:false 只在 midterm 池 servable）。 */
+  function vU45() {
+    var topic = null;
+    ((cfg.topics && cfg.topics.math) || []).forEach(function (t) { if (t.id === 'u45') topic = t; });
+    var tts = VO.available().tts;
+    var html = crumbs(['#/home', T('back')]) +
+      '<h2 class="view-title">📒 U45 Summer Review</h2>' +
+      '<p class="muted">Unit 4–5 review: read the lesson, then practise questions from the whole U45 pack.</p>';
+    if (topic) {
+      html += '<h3 class="sec-title">📖 Review lesson</h3>';
+      (topic.points || []).forEach(function (p, i) {
+        html += '<div class="point-item"><span class="pt-no">' + (i + 1) + '</span>' +
+          '<span class="pt-text">' + esc(p) + '</span>' +
+          (tts ? '<button class="say-btn" data-say="' + i + '" aria-label="' + esc(T('sayAria')) + '">🔊</button>' : '') +
+          '</div>';
+      });
+      if (tts && (topic.points || []).length > 1) {
+        html += '<div class="row" style="margin:8px 0"><button class="btn btn-ghost btn-sm" id="auto-read">' + esc(T('autoRead')) + '</button>' +
+          '<button class="btn btn-ghost btn-sm" id="read-stop">' + esc(T('stopRead')) + '</button></div>';
+      }
+      if (topic.example) {
+        html += '<h3 class="sec-title">' + esc(T('exampleTitle')) + '</h3><div class="example-box"><div class="ex-q">' + esc(topic.example.q) + '</div>' +
+          '<div class="ex-a">' + esc(topic.example.a) + '</div></div>';
+      }
+    }
+    html += '<h3 class="sec-title">✏️ U45 practice</h3>' +
+      '<div class="row" style="flex-wrap:wrap;gap:8px">' +
+      '<button class="btn btn-primary btn-big" data-u45-count="5">▶ Start U45 practice · 5 questions</button>' +
+      '<button class="btn btn-ghost btn-big" data-u45-count="10">10 questions</button>' +
+      '<button class="btn btn-ghost btn-big" data-u45-count="20">20 questions</button></div>' +
+      '<p class="muted" style="margin-top:8px">Every set is drawn from the whole Unit 4–5 pack (117 questions): equal shares, shapes, length, clocks, schedules, money.</p>';
+    mount(html, 'math');
+    qsa('[data-say]').forEach(function (b) {
+      b.onclick = function () {
+        var i = +b.getAttribute('data-say');
+        VO.say(topic.points[i], { lang: 'en-US' });
+      };
+    });
+    var ar = qs('#auto-read');
+    if (ar) ar.onclick = function () {
+      autoRead.on = true;
+      (function readNext(i) {
+        if (!autoRead.on) return;
+        if (i >= (topic.points || []).length) { autoRead.on = false; return; }
+        VO.say(topic.points[i], { lang: 'en-US', onend: function () { readNext(i + 1); } });
+      })(0);
+    };
+    var rs = qs('#read-stop');
+    if (rs) rs.onclick = function () { autoRead.on = false; VO.stop(); };
+    qsa('[data-u45-count]').forEach(function (b) {
+      b.onclick = function () {
+        var n = +b.getAttribute('data-u45-count') || 5;
+        startQuiz('math', 2, ['u45'], n, 'midterm');
+      };
+    });
+  }
+
   var VIEWS = {
     enquiz: function (r) { r.a ? vEnQuizRun(r.a) : vEnQuiz(r); },
     home: vHome, subject: vSubject, preview: function (r) { r.b ? vPreviewDetail(r) : vPreviewList(r); },
@@ -3133,7 +3202,9 @@ window.MT = window.MT || {};
       else vMapHome();
     },
     /* MT-READING-02 课外阅读（骨架版）：模块逻辑全在 reading.js，此处只开路由口 */
-    reading: function (r) { if (window.MT.reading) MT.reading.render(r); else go('#/home'); }
+    reading: function (r) { if (window.MT.reading) MT.reading.render(r); else go('#/home'); },
+    /* MT-MATH-1214: dedicated U45 review + practice module */
+    u45: function () { vU45(); }
   };
 
   function bindGo() {
