@@ -5194,8 +5194,43 @@
           "“And now, sir,” continued the doctor, “since I now know there’s such a fellow in my district, you may count I’ll have an eye upon you day and night. I’m not a doctor only, I’m a magistrate; and if I catch a breath of complaint against you, if it’s only for a piece of incivility like tonight’s, I’ll take effectual means to have you hunted down and routed out of this. Let that suffice.”",
           "Soon after Doctor Livesey’s horse came to the door and he rode away, but the captain held his peace that evening, and for many evenings to come."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "lodging",
+            "meaning_en": "a place to stay",
+            "quote": "the brown old seaman, with the saber cut, first took up his lodging under our roof."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI1-Q1",
+            "skill": "detail",
+            "stem": "At the start of the story, who takes a room at the Admiral Benbow Inn?",
+            "opts": {
+              "A": "A brown old seaman with a saber cut",
+              "B": "A blind beggar with a staff",
+              "C": "Dr. Livesey, the local doctor",
+              "D": "Squire Trelawney of Bristol"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"At the Admiral Benbow Squire Trelawney, Doctor Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only because there is still treasure not yet lifted, I take up my pen in the year of grace 17—, and go back to the time when my father kept the Admiral Benbow Inn, and the brown old seaman, with the saber cut, first took up his lodging under our roof.\"",
+            "explain": "The narrator says the brown old seaman with the saber cut first took up his lodging under their roof at the Admiral Benbow Inn."
+          },
+          {
+            "id": "TI1-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “the brown old seaman … first took up his lodging under our roof”, what does “lodging” mean?",
+            "opts": {
+              "A": "A place to stay",
+              "B": "A kind of sea-chest",
+              "C": "A job on a ship",
+              "D": "A piece of money"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"At the Admiral Benbow Squire Trelawney, Doctor Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only because there is still treasure not yet lifted, I take up my pen in the year of grace 17—, and go back to the time when my father kept the Admiral Benbow Inn, and the brown old seaman, with the saber cut, first took up his lodging under our roof.\"",
+            "explain": "He takes up his lodging under their roof — that is, a place to stay at the inn."
+          }
+        ]
       },
       {
         "id": "C1",
@@ -5302,8 +5337,43 @@
           "Even as he did so, he reeled, put his hand to his throat, stood swaying for a moment, and then, with a peculiar sound, fell from his whole height face foremost to the floor.",
           "I ran to him at once, calling to my mother. But haste was all in vain. The captain had been struck dead by thundering apoplexy. It is a curious thing to understand, for I had certainly never liked the man, though of late I had begun to pity him, but as soon as I saw that he was dead I burst into a flood of tears. It was the second death I had known, and the sorrow of the first was still fresh in my heart."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "apoplexy",
+            "meaning_en": "a sudden fit or stroke, in older medical language",
+            "quote": "The captain had been struck dead by thundering apoplexy."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI1-Q2",
+            "skill": "detail",
+            "stem": "What does the captain say will happen to him if he cannot get away?",
+            "opts": {
+              "A": "The doctor will send him to a hospital",
+              "B": "The pirates will give him the black spot",
+              "C": "The squire will buy his sea-chest",
+              "D": "He will lose his chest in a storm"
+            },
+            "ans": "B",
+            "evidence": "Ch 3: \"I can’t do that; they’d have the black spot on me by then.\"",
+            "explain": "He cries that he cannot stay a week because “they’d have the black spot on me by then” — the black spot is the pirates’ warning or summons."
+          },
+          {
+            "id": "TI1-Q3",
+            "skill": "detail",
+            "stem": "What happens to the captain soon after the blind man gives him the black spot?",
+            "opts": {
+              "A": "He sails away on the Hispaniola",
+              "B": "He is struck dead by apoplexy",
+              "C": "He hands the map to Silver",
+              "D": "He locks himself inside the sea-chest"
+            },
+            "ans": "B",
+            "evidence": "Ch 3: \"The captain had been struck dead by thundering apoplexy.\"",
+            "explain": "The text says plainly: “The captain had been struck dead by thundering apoplexy.”"
+          }
+        ]
       },
       {
         "id": "C3",
@@ -5339,7 +5409,13 @@
           "“My dear,” said my mother, suddenly, “take the money and run on. I am going to faint.”",
           "This was certainly the end for both of us, I thought. How I cursed the cowardice of the neighbors; how I blamed my poor mother for her honesty and her greed, for her past foolhardiness and present weakness! We were just at the little bridge, by good fortune, and I helped her, tottering as she was, to the edge of the bank, where, sure enough, she gave a sigh and fell on my shoulder. I do not know how I found the strength to do it all, and I am afraid it was roughly done, but I managed to drag her down the bank and a little way under the arch. Farther I could not move her, for the bridge was too low to let me do more than crawl below it. So there we had to stay—my mother almost entirely exposed, and both of us within earshot of the inn."
         ],
-        "vocab": [],
+        "vocab": [
+          {
+            "word": "oilskin",
+            "meaning_en": "cloth treated with oil so that water cannot pass through",
+            "quote": "And I’ll take this to square the count,” said I, picking up the oilskin packet."
+          }
+        ],
         "lesson": []
       },
       {
@@ -5457,8 +5533,29 @@
           "“You,” replied the doctor, “for you cannot hold your tongue. We are not the only men who know of this paper. These fellows who attacked the inn tonight—bold, desperate blades, for sure—and the rest who stayed aboard that lugger, and more, I dare say, not far off, are, one and all, through thick and thin, bound that they’ll get that money. We must none of us go alone till we get to sea. Jim and I shall stick together in the meanwhile; you’ll take Joyce and Hunter when you ride to Bristol, and, from first to last, not one of us must breathe a word of what we’ve found.”",
           "“Livesey,” returned the squire, “you are always in the right of it. I’ll be as silent as the grave.”"
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "soundings",
+            "meaning_en": "measurements of how deep the water is",
+            "quote": "fell out the map of an island, with latitude and longitude, soundings, names of hills and bays and inlets, and every particular that would be needed to bring a ship to a safe"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI1-Q4",
+            "skill": "inference",
+            "stem": "When Dr. Livesey opens the packet from the captain’s pocket, why is the map so important?",
+            "opts": {
+              "A": "It shows where the inn’s buried money is hidden",
+              "B": "It marks an island with every detail needed to bring a ship safely to anchor",
+              "C": "It proves the captain was really a doctor",
+              "D": "It is a letter from Squire Trelawney"
+            },
+            "ans": "B",
+            "evidence": "Ch 6: \"The doctor opened the seals with great care, and there fell out the map of an island, with latitude and longitude, soundings, names of hills and bays and inlets, and every particular that would be needed to bring a ship to a safe anchorage upon its shores.\"",
+            "explain": "Out falls the map of an island, with latitude, longitude, soundings and the names of hills and bays — everything needed to bring a ship to a safe anchorage."
+          }
+        ]
       },
       {
         "id": "C6",
@@ -5720,8 +5817,29 @@
           "When Dick returned, one after another of the trio took the pannikin and drank—one “To luck”; another with a “Here’s to old Flint,” and Silver himself saying, in a kind of song, “Here’s to ourselves, and hold your luff, plenty of prizes and plenty of duff.”",
           "Just then a sort of brightness fell upon me in the barrel, and, looking up, I found the moon had risen, and was silvering the mizzen-top and shining white on the luff of the foresail, and almost at the same time the voice on the lookout shouted, “Land ho!”"
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "quartermaster",
+            "meaning_en": "the ship's officer who looks after supplies and stores",
+            "quote": "Flint was cap’n; I was quartermaster, along of my timber leg."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI2-Q1",
+            "skill": "detail",
+            "stem": "Hidden in the apple barrel, what does Jim Hawkins overhear?",
+            "opts": {
+              "A": "Silver and his men plotting a mutiny",
+              "B": "The captain reading the map aloud",
+              "C": "Ben Gunn singing to himself",
+              "D": "Dr. Livesey talking with Squire Trelawney"
+            },
+            "ans": "A",
+            "evidence": "Ch 11: \"By a “gentleman of fortune” they plainly meant neither more nor less than a common pirate, and the little scene that I had overheard was the last act in the corruption of one of the honest hands—perhaps of the last one left aboard.\"",
+            "explain": "Jim listens from the apple barrel while Silver speaks of “gentlemen of fortune” — plainly a common pirate — and the little scene he overhears is the last act in the corruption of the honest hands."
+          }
+        ]
       },
       {
         "id": "C11",
@@ -5916,8 +6034,43 @@
           "The cannon-shot was followed, after a considerable interval, by a volley of small arms.",
           "Another pause, and then, not a quarter of a mile in front of me, I beheld the Union Jack flutter in the air above a wood."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "marooned",
+            "meaning_en": "left alone on a lonely island as a punishment",
+            "quote": "Marooned three years agone,” he continued, “and lived on goats since then, and berries and oysters."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI2-Q2",
+            "skill": "detail",
+            "stem": "What food does Ben Gunn say he has dreamed of for many a long night?",
+            "opts": {
+              "A": "Toasted cheese",
+              "B": "Roast beef and pudding",
+              "C": "Fresh oranges",
+              "D": "Salted fish"
+            },
+            "ans": "A",
+            "evidence": "Ch 15: \"Well, many’s the long night I’ve dreamed of cheese—toasted, mostly—and woke up again, and here I were.” “If ever I can get aboard again,” said I, “you shall have cheese by the stone.” All this time he had been feeling the stuff of my jacket, smoothing my hands, looking at my boots, and generally, in the intervals of his speech, showing a childish pleasure in the presence of a fellow-creature.\"",
+            "explain": "Ben asks Jim whether he has “a piece of cheese about you”, then admits: “many’s the long night I’ve dreamed of cheese—toasted, mostly”."
+          },
+          {
+            "id": "TI2-Q3",
+            "skill": "inference_character",
+            "stem": "What does Ben Gunn’s explanation of “marooned” tell us about his situation?",
+            "opts": {
+              "A": "He was shipwrecked by a storm",
+              "B": "He was put ashore on a distant island as a punishment",
+              "C": "He chose to live alone on the island",
+              "D": "He was the captain of a pirate ship"
+            },
+            "ans": "B",
+            "evidence": "Ch 15: \"Were you shipwrecked?” “Nay, mate,” said he, “marooned.” I had heard the word and I knew it stood for a horrible kind of punishment common enough among the buccaneers, in which the offender is put ashore with a little powder and shot and left behind on some desolate and distant island.\"",
+            "explain": "Jim knows the word stands for “a horrible kind of punishment common enough among the buccaneers,” in which a man is put ashore with a little powder and shot and left on a desolate island — and Ben says he was marooned three years ago."
+          }
+        ]
       },
       {
         "id": "C15",
@@ -6173,8 +6326,43 @@
           "“There!” he cried, “that’s what I think of ye. Before an hour’s out, I’ll stove in your old blockhouse like a rum puncheon. Laugh, by thunder, laugh! Before an hour’s out, ye’ll laugh upon the other side. Them that die’ll be the lucky ones.”",
           "And with a dreadful oath he stumbled off, plowed down the sand, was helped across the stockade, after four or five failures, by the man with the flag of truce, and disappeared in an instant afterward among the trees."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "buccaneer",
+            "meaning_en": "a pirate",
+            "quote": "Ten to one this is a trick.” Then he hailed the buccaneer."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI2-Q4",
+            "skill": "detail",
+            "stem": "What does Silver’s party carry to the stockade to arrange talks with Captain Smollett?",
+            "opts": {
+              "A": "A white flag of truce",
+              "B": "The map of the island",
+              "C": "A bottle of rum",
+              "D": "The captain’s papers"
+            },
+            "ans": "A",
+            "evidence": "Ch 20: \"Stand, or we fire.” “Flag of truce!” cried Silver.\"",
+            "explain": "Silver’s man calls out “Flag of truce!” and asks the captain to make terms — a white flag is the sign of a truce."
+          },
+          {
+            "id": "TI2-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “Then he hailed the buccaneer”, who is the buccaneer?",
+            "opts": {
+              "A": "A pirate",
+              "B": "A doctor",
+              "C": "A sailor in the navy",
+              "D": "A shopkeeper"
+            },
+            "ans": "A",
+            "evidence": "Ch 20: \"Ten to one this is a trick.” Then he hailed the buccaneer.\"",
+            "explain": "The captain calls out to Silver and his men — “buccaneer” means a pirate."
+          }
+        ]
       },
       {
         "id": "C20",
@@ -6273,8 +6461,29 @@
           "One was the great fire on shore, by which the defeated pirates lay carousing in the swamp. The other, a mere blur of light upon the darkness, indicated the position of the anchored ship. She had swung round to the ebb—her bow was now toward me—the only lights on board were in the cabin; and what I saw was merely a reflection on the fog of the strong rays that flowed from the stern window.",
           "The ebb had already run some time, and I had to wade through a long belt of swampy sand, where I sank several times above the ankle, before I came to the edge of the retreating water, and wading a little way in, with some strength and dexterity, set my coracle, keel downward, on the surface."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "coracle",
+            "meaning_en": "a small, light, round boat made of wicker and covered with skin or tar",
+            "quote": "I had not then seen a coracle, such as the ancient Britons made, but I have seen one since, and I can give you no fairer idea of Ben Gunn’s boat than by saying it was like the"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI3-Q1",
+            "skill": "detail",
+            "stem": "What does Jim Hawkins plan to do under cover of night to stop the mutineers from using the ship?",
+            "opts": {
+              "A": "Cut the Hispaniola adrift",
+              "B": "Burn the ship’s sails",
+              "C": "Take the ship’s boat to Ben Gunn",
+              "D": "Steal the map from Silver"
+            },
+            "ans": "A",
+            "evidence": "Ch 22: \"This was to slip out under cover of the night, cut the Hispaniola adrift, and let her go ashore where she fancied.\"",
+            "explain": "Jim’s plan is “to slip out under cover of the night, cut the Hispaniola adrift, and let her go ashore where she fancied.”"
+          }
+        ]
       },
       {
         "id": "C22",
@@ -6487,8 +6696,29 @@
           "“Bring a torch, Dick,” said Silver, when my capture was thus assured.",
           "And one of the men left the log-house, and presently returned with a lighted brand."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "parrot",
+            "meaning_en": "a brightly colored bird with a curved beak that can imitate speech",
+            "quote": "Silver’s green parrot, Captain Flint!"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "TI3-Q2",
+            "skill": "detail",
+            "stem": "What does Silver’s green parrot call out again and again?",
+            "opts": {
+              "A": "“Pieces of eight!”",
+              "B": "“Yo-ho-ho!”",
+              "C": "“Dead man’s chest!”",
+              "D": "“Fifteen men!”"
+            },
+            "ans": "A",
+            "evidence": "Ch 27: \"Silver’s green parrot, Captain Flint!\"",
+            "explain": "Silver’s green parrot, Captain Flint, keeps crying “Pieces of eight!” over and over like the clacking of a tiny mill."
+          }
+        ]
       },
       {
         "id": "C27",
@@ -6553,7 +6783,22 @@
           "And he took another swallow of the brandy, shaking his great fair head like a man who looks forward to the worst."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "TI3-Q3",
+            "skill": "inference_character",
+            "stem": "When the crew wants to kill Jim, what reason does Silver give for sparing him?",
+            "opts": {
+              "A": "Jim can be a witness to save them from the gallows",
+              "B": "Jim knows the way home",
+              "C": "Silver plans to sell Jim to the doctor",
+              "D": "Silver is afraid of Ben Gunn’s rifle"
+            },
+            "ans": "A",
+            "evidence": "Ch 28: \"Kill another and do yourselves no good, or spare me and keep a witness to save you from the gallows.” I stopped, for, I tell you, I was out of breath, and, to my wonder, not a man of them moved, but all sat staring at me like as many sheep.\"",
+            "explain": "Silver says: “Kill another and do yourselves no good, or spare me and keep a witness to save you from the gallows.” He keeps Jim close as a hostage too."
+          }
+        ]
       },
       {
         "id": "C28",
@@ -6826,7 +7071,22 @@
           "What a supper I had of it that night, with all my friends around me; and what a meal it was, with Ben Gunn’s salted goat, and some delicacies and a bottle of old wine from the Hispaniola. Never, I am sure, were people gayer or happier. And there was Silver, sitting back almost out of the firelight, but eating heartily, prompt to spring forward when anything was wanted, even joining quietly in our laughter—the same bland, polite, obsequious seaman of the voyage out."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "TI3-Q4",
+            "skill": "inference",
+            "stem": "When the pirates dig at the place marked on Flint’s chart, what do they find?",
+            "opts": {
+              "A": "Only a two-guinea piece of gold",
+              "B": "Seven hundred thousand pounds in gold",
+              "C": "Nothing at all",
+              "D": "A chest full of silver bars"
+            },
+            "ans": "A",
+            "evidence": "Ch 33: \"Morgan found a piece of gold.\"",
+            "explain": "“Morgan found a piece of gold” — a two-guinea piece — and that was all; the treasure had already been carried away to Ben Gunn’s cave."
+          }
+        ]
       },
       {
         "id": "C33",
@@ -6862,7 +7122,22 @@
           "The bar silver and the arms still lie, for all that I know, where Flint buried them; and certainly they shall lie there for me. Oxen and wain-ropes would not bring me back again to that accursed island, and the worst dreams that ever I have are when I hear the surf booming about its coasts, or start upright in bed, with the sharp voice of Captain Flint still ringing in my ears: “Pieces of eight! pieces of eight!”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "TI3-Q5",
+            "skill": "detail",
+            "stem": "What does Long John Silver do at the end of the story?",
+            "opts": {
+              "A": "He vanishes with a bag of coins",
+              "B": "He is hanged in England",
+              "C": "He stays on the island with Ben Gunn",
+              "D": "He returns to the Admiral Benbow Inn"
+            },
+            "ans": "A",
+            "evidence": "Ch 34: \"The sea-cook had not gone empty-handed.\"",
+            "explain": "“Silver was gone”; the sea-cook had not gone empty-handed, and Jim says the one-legged seaman has gone clean out of his life."
+          }
+        ]
       }
     ],
     "_provenance": {
@@ -6872,7 +7147,9 @@
       "total_words": 67756,
       "grade_note_audit": "OD 一致 850＋OpenTrolley 850 同值；海盗暴力——家长 12-15 已裁「都收」",
       "weakness_note_raw": "细节定位（多线索排序）",
-      "ingested": "ingest_reading_book.py DEV 11-30"
+      "ingested": "ingest_reading_book.py DEV 11-30",
+      "lesson_file": "lesson-treasure-island.json",
+      "lesson_md5": "0ec193d025601bf2c3262c6cf5a5e053"
     }
   },
   {
@@ -6955,8 +7232,43 @@
           "The dream by itself would have been a trifle, but while she was dreaming the window of the nursery blew open, and a boy did drop on the floor. He was accompanied by a strange light, no bigger than your fist, which darted about the room like a living thing; and I think it must have been this light that wakened Mrs. Darling.",
           "She started up with a cry, and saw the boy, and somehow she knew at once that he was Peter Pan. If you or I or Wendy had been there we should have seen that he was very like Mrs. Darling’s kiss. He was a lovely boy, clad in skeleton leaves and the juices that ooze out of trees; but the most entrancing thing about him was that he had all his first teeth. When he saw she was a grownup, he gnashed the little pearls at her."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "nursery",
+            "meaning_en": "a room where young children sleep and play",
+            "quote": "Of course her kennel was in the nursery."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "PW1-Q1",
+            "skill": "detail",
+            "stem": "Which boy flies into the nursery and becomes the children’s friend?",
+            "opts": {
+              "A": "Peter Pan",
+              "B": "John Darling",
+              "C": "Tootles",
+              "D": "James Hook"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"There never was a simpler happier family until the coming of Peter Pan.\"",
+            "explain": "The narrator says there never was a simpler happier family “until the coming of Peter Pan” — the boy who flies in through the nursery window."
+          },
+          {
+            "id": "PW1-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “Of course her kennel was in the nursery”, what does “nursery” mean?",
+            "opts": {
+              "A": "A room where young children sleep and play",
+              "B": "A garden for growing plants",
+              "C": "A school for babies",
+              "D": "A small kitchen"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"Of course her kennel was in the nursery.\"",
+            "explain": "Nana the dog has her kennel in the children’s nursery — the room where the Darling children sleep and play."
+          }
+        ]
       },
       {
         "id": "C1",
@@ -7068,7 +7380,13 @@
           "No. 27 was only a few yards distant, but there had been a slight fall of snow, and Father and Mother Darling picked their way over it deftly not to soil their shoes. They were already the only persons in the street, and all the stars were watching them. Stars are beautiful, but they may not take an active part in anything, they must just look on forever. It is a punishment put on them for something they did so long ago that no star now knows what it was. So the older ones have become glassy-eyed and seldom speak (winking is the star language), but the little ones still wonder. They are not really friendly to Peter, who has a mischievous way of stealing up behind them and trying to blow them out; but they are so fond of fun that they were on his side tonight, and anxious to get the grownups out of the way. So as soon as the door of 27 closed on Mr. and Mrs. Darling there was a commotion in the firmament, and the smallest of all the stars in the Milky Way screamed out:",
           "“Now, Peter!”"
         ],
-        "vocab": [],
+        "vocab": [
+          {
+            "word": "shadow",
+            "meaning_en": "the dark shape made when something blocks the light",
+            "quote": "As he leapt at the window Nana had closed it quickly, too late to catch him, but his shadow had not had time to get out; slam went the window and snapped it off."
+          }
+        ],
         "lesson": []
       },
       {
@@ -7267,8 +7585,58 @@
           "Then Peter knew that there was not a moment to lose. “Come,” he cried imperiously, and soared out at once into the night, followed by John and Michael and Wendy.",
           "Mr. and Mrs. Darling and Nana rushed into the nursery too late. The birds were flown."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "thimble",
+            "meaning_en": "a small metal or plastic cap worn to protect the finger when sewing",
+            "quote": "I shall know when you give it to me,” he replied stiffly; and not to hurt his feelings she gave him a thimble."
+          },
+          {
+            "word": "fairy",
+            "meaning_en": "a tiny magical being with wings",
+            "quote": "quickly, but when it came to rest for a second you saw it was a fairy, no longer than your hand, but still growing."
+          },
+          {
+            "word": "cunning",
+            "meaning_en": "clever at tricking people",
+            "quote": "With tails?” “Such long tails.” “Oh,” cried Wendy, “to see a mermaid!” He had become frightfully cunning."
+          },
+          {
+            "word": "mermaid",
+            "meaning_en": "a mythical sea creature with a woman's upper body and a fish's tail",
+            "quote": "With tails?” “Such long tails.” “Oh,” cried Wendy, “to see a mermaid!” He had become frightfully cunning."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "PW1-Q2",
+            "skill": "detail",
+            "stem": "What does Wendy sew onto Peter’s foot?",
+            "opts": {
+              "A": "His shadow",
+              "B": "A thimble",
+              "C": "A leaf",
+              "D": "His shoe"
+            },
+            "ans": "A",
+            "evidence": "Ch 3: \"I shall sew it on for you, my little man,” she said, though he was as tall as herself; and she got out her housewife, and sewed the shadow on to Peter’s foot.\"",
+            "explain": "Nana had snapped off Peter’s shadow in the window; Wendy gets out her sewing things and sews the shadow on to Peter’s foot."
+          },
+          {
+            "id": "PW1-Q3",
+            "skill": "detail",
+            "stem": "According to Peter, what must be blown on a child before the child can fly?",
+            "opts": {
+              "A": "Fairy dust",
+              "B": "Flour",
+              "C": "Star water",
+              "D": "Smoke"
+            },
+            "ans": "A",
+            "evidence": "Ch 3: \"Of course Peter had been trifling with them, for no one can fly unless the fairy dust has been blown on him.\"",
+            "explain": "Peter had been trifling with the children: no one can fly unless the fairy dust has been blown on him."
+          }
+        ]
       },
       {
         "id": "C3",
@@ -7407,7 +7775,22 @@
           "What else could poor Wendy do? She called to Peter and John and Michael, and got only mocking echoes in reply. She did not yet know that Tink hated her with the fierce hatred of a very woman. And so, bewildered, and now staggering in her flight, she followed Tink to her doom."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "PW1-Q4",
+            "skill": "detail",
+            "stem": "What directions does Peter give for the way to Neverland?",
+            "opts": {
+              "A": "“Second to the right, and straight on till morning.”",
+              "B": "“Left at the moon, then down the river.”",
+              "C": "“Past the second star, then turn back.”",
+              "D": "“Over the sea, then follow the sun.”"
+            },
+            "ans": "A",
+            "evidence": "Ch 4: \"The Flight “Second to the right, and straight on till morning.” That, Peter had told Wendy, was the way to the Neverland; but even birds, carrying maps and consulting them at windy corners, could not have sighted it with these instructions.\"",
+            "explain": "Peter tells Wendy: “Second to the right, and straight on till morning” — that was the way to Neverland."
+          }
+        ]
       },
       {
         "id": "C4",
@@ -7502,8 +7885,48 @@
           "“Quick, Tootles, quick,” she screamed. “Peter will be so pleased.”",
           "Tootles excitedly fitted the arrow to his bow. “Out of the way, Tink,” he shouted; and then he fired, and Wendy fluttered to the ground with an arrow in her breast."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "crocodile",
+            "meaning_en": "a large reptile with a long snout and strong jaws that lives in rivers",
+            "quote": "When they have passed, comes the last figure of all, a gigantic crocodile."
+          },
+          {
+            "word": "pirate",
+            "meaning_en": "a person who attacks and robs ships at sea",
+            "quote": "Let us now kill a pirate, to show Hook’s method."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "PW2-Q1",
+            "skill": "detail",
+            "stem": "Who is the captain of the pirate crew?",
+            "opts": {
+              "A": "James Hook",
+              "B": "Smee",
+              "C": "Peter Pan",
+              "D": "Tootles"
+            },
+            "ans": "A",
+            "evidence": "Ch 5: \"In the midst of them, the blackest and largest jewel in that dark setting, reclined James Hook, or as he wrote himself, Jas.\"",
+            "explain": "Among the pirates reclines “James Hook, or as he wrote himself, Jas. Hook” — the captain with a hook for a hand."
+          },
+          {
+            "id": "PW2-Q2",
+            "skill": "detail",
+            "stem": "What did the crocodile swallow that lets Hook hear it coming?",
+            "opts": {
+              "A": "A clock",
+              "B": "A bell",
+              "C": "A drum",
+              "D": "A whistle"
+            },
+            "ans": "A",
+            "evidence": "Ch 5: \"Smee,” he said huskily, “that crocodile would have had me before this, but by a lucky chance it swallowed a clock which goes tick tick inside it, and so before it can reach me I hear the tick and bolt.” He laughed, but in a hollow way.\"",
+            "explain": "Hook says the crocodile “swallowed a clock which goes tick tick inside it”, so he hears the ticking before it can reach him."
+          }
+        ]
       },
       {
         "id": "C5",
@@ -7649,7 +8072,22 @@
           "In they went; I don’t know how there was room for them, but you can squeeze very tight in the Neverland. And that was the first of the many joyous evenings they had with Wendy. By and by she tucked them up in the great bed in the home under the trees, but she herself slept that night in the little house, and Peter kept watch outside with drawn sword, for the pirates could be heard carousing far away and the wolves were on the prowl. The little house looked so cosy and safe in the darkness, with a bright light showing through its blinds, and the chimney smoking beautifully, and Peter standing on guard. After a time he fell asleep, and some unsteady fairies had to climb over him on their way home from an orgy. Any of the other boys obstructing the fairy path at night they would have mischiefed, but they just tweaked Peter’s nose and passed on."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "PW2-Q3",
+            "skill": "inference_character",
+            "stem": "Tootles proudly cries “I have shot the Wendy.” What does this show about Tinker Bell?",
+            "opts": {
+              "A": "She tricked the Lost Boys into shooting Wendy out of jealousy",
+              "B": "She wanted to protect Wendy from Hook",
+              "C": "She had never seen a Wendy before",
+              "D": "She was helping Peter test the boys’ aim"
+            },
+            "ans": "A",
+            "evidence": "Ch 6: \"You are too late,” he cried proudly, “I have shot the Wendy.\"",
+            "explain": "Tinker Bell’s jealousy made her tell the Lost Boys that Wendy was a bird, so Tootles shot her; later the boys tell Peter “of Tink’s crime.”"
+          }
+        ]
       },
       {
         "id": "C6",
@@ -7852,7 +8290,36 @@
           "Peter was not quite like other boys; but he was afraid at last. A tremor ran through him, like a shudder passing over the sea; but on the sea one shudder follows another till there are hundreds of them, and Peter felt just the one. Next moment he was standing erect on the rock again, with that smile on his face and a drum beating within him. It was saying, “To die will be an awfully big adventure.”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "PW2-Q4",
+            "skill": "detail",
+            "stem": "How do the mermaids treat Wendy while she stays on the island?",
+            "opts": {
+              "A": "They never give her a civil word",
+              "B": "They teach her to swim",
+              "C": "They give her a pearl necklace",
+              "D": "They sing her to sleep each night"
+            },
+            "ans": "A",
+            "evidence": "Ch 8: \"You must not think from this that the mermaids were on friendly terms with them; on the contrary, it was among Wendy’s lasting regrets that all the time she was on the island she never had a civil word from one of them.\"",
+            "explain": "It was among Wendy’s lasting regrets that she never had a civil word from one of the mermaids all the time she was on the island."
+          },
+          {
+            "id": "PW2-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “hear the mermaids singing”, what is a mermaid?",
+            "opts": {
+              "A": "A sea creature with a woman’s upper body and a fish’s tail",
+              "B": "A singing bird that lives by the sea",
+              "C": "A sailor’s wife",
+              "D": "A kind of fish that glows at night"
+            },
+            "ans": "A",
+            "evidence": "Ch 8: \"This is the nearest you ever get to it on the mainland, just one heavenly moment; if there could be two moments you might see the surf and hear the mermaids singing.\"",
+            "explain": "Mermaids are the mythical sea people of Neverland’s lagoon — women above the waist and fish below."
+          }
+        ]
       },
       {
         "id": "C8",
@@ -8240,7 +8707,22 @@
           "Now he crawled forward like a snake; and again, erect, he darted across a space on which the moonlight played: one finger on his lip and his dagger at the ready. He was frightfully happy."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "PW3-Q1",
+            "skill": "detail",
+            "stem": "How does Peter ask the children to save Tinker Bell’s life?",
+            "opts": {
+              "A": "Clap their hands if they believe in fairies",
+              "B": "Shout his name three times",
+              "C": "Sing a song about Neverland",
+              "D": "Come to the nursery window"
+            },
+            "ans": "A",
+            "evidence": "Ch 13: \"If you believe,” he shouted to them, “clap your hands; don’t let Tink die.” Many clapped.\"",
+            "explain": "Peter shouts: “If you believe … clap your hands; don’t let Tink die.” The children clap and Tinker Bell is saved."
+          }
+        ]
       },
       {
         "id": "C13",
@@ -8437,7 +8919,36 @@
           "The lateness of the hour was almost the biggest thing of all. She got them to bed in the pirates’ bunks pretty quickly, you may be sure; all but Peter, who strutted up and down on deck, until at last he fell asleep by the side of Long Tom. He had one of his dreams that night, and cried in his sleep for a long time, and Wendy held him tight."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "PW3-Q2",
+            "skill": "detail",
+            "stem": "What trick does Peter use to cross the water unseen by the crocodile and the pirates?",
+            "opts": {
+              "A": "He ticks like the clock inside the crocodile",
+              "B": "He swims under a floating log",
+              "C": "He turns himself into a bird",
+              "D": "He asks the mermaids to carry him"
+            },
+            "ans": "A",
+            "evidence": "Ch 15: \"Without giving a thought to what might be the feelings of a fellow-creature thus abruptly deprived of its closest companion, Peter at once considered how he could turn the catastrophe to his own use; and he decided to tick, so that wild beasts should believe he was the crocodile and let him pass unmolested.\"",
+            "explain": "Peter decides to tick so that wild beasts will believe he is the crocodile and let him pass unmolested."
+          },
+          {
+            "id": "PW3-Q3",
+            "skill": "detail",
+            "stem": "What happens to Captain Hook at the end of the fight with Peter?",
+            "opts": {
+              "A": "He jumps into the sea and the crocodile takes him",
+              "B": "He is captured and taken to England",
+              "C": "He sails away to another island",
+              "D": "He becomes one of the Lost Boys"
+            },
+            "ans": "A",
+            "evidence": "Ch 15: \"Bad form,” he cried jeeringly, and went content to the crocodile.\"",
+            "explain": "Hook cries “Bad form,” and goes content to the crocodile: “Thus perished James Hook.”"
+          }
+        ]
       },
       {
         "id": "C15",
@@ -8526,8 +9037,29 @@
           "“That’s Michael,” she said, and she stretched out her arms for the three little selfish children they would never envelop again. Yes, they did, they went round Wendy and John and Michael, who had slipped out of bed and run to her.",
           "“George, George,” she cried when she could speak; and Mr. Darling woke to share her bliss, and Nana came rushing in. There could not have been a lovelier sight; but there was none to see it except a strange boy who was staring in at the window. He had ecstasies innumerable that other children can never know; but he was looking through the window at the one joy from which he must be forever barred."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "kennel",
+            "meaning_en": "a small shelter for a dog",
+            "quote": "bitterness of his remorse he swore that he would never leave the kennel until his children came back."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "PW3-Q4",
+            "skill": "inference_character",
+            "stem": "After the children fly away, why does Mr. Darling sit in the kennel?",
+            "opts": {
+              "A": "Remorse: he blames himself and vows not to leave it until the children come back",
+              "B": "He wants to be a dog for a game",
+              "C": "Nana has asked him to guard the nursery",
+              "D": "He has lost the key to the house"
+            },
+            "ans": "A",
+            "evidence": "Ch 16: \"Darling’s dear invitations to him to come out he replied sadly but firmly: “No, my own one, this is the place for me.” In the bitterness of his remorse he swore that he would never leave the kennel until his children came back.\"",
+            "explain": "When the children flew away, Mr. Darling felt the blame was his for chaining Nana; in his remorse he swears he will never leave the kennel until they come back."
+          }
+        ]
       },
       {
         "id": "C16",
@@ -8703,7 +9235,22 @@
           "As you look at Wendy you may see her hair becoming white, and her figure little again, for all this happened long ago. Jane is now a common grownup, with a daughter called Margaret; and every spring-cleaning time, except when he forgets, Peter comes for Margaret and takes her to the Neverland, where she tells him stories about himself, to which he listens eagerly. When Margaret grows up she will have a daughter, who is to be Peter’s mother in turn; and thus it will go on, so long as children are gay and innocent and heartless."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "PW3-Q5",
+            "skill": "inference",
+            "stem": "What does the narrator say happens to Wendy when she grows up?",
+            "opts": {
+              "A": "She grows up and Peter no longer takes her to Neverland; later her daughter Jane goes with him",
+              "B": "She stays in Neverland forever with Peter",
+              "C": "She becomes captain of the Jolly Roger",
+              "D": "She forgets that she ever met Peter"
+            },
+            "ans": "A",
+            "evidence": "Ch 17: \"She was one of the kind that likes to grow up.\"",
+            "explain": "Wendy is one of the kind that likes to grow up; Peter cannot take her again, but years later he comes for her daughter Jane."
+          }
+        ]
       }
     ],
     "_provenance": {
@@ -8713,7 +9260,9 @@
       "total_words": 47081,
       "grade_note_audit": "OD Capstone 920/860 两条目→920 多源同值；家长 12-15 已裁「都收」",
       "weakness_note_raw": "细节定位（冒险叙事）",
-      "ingested": "ingest_reading_book.py DEV 11-30"
+      "ingested": "ingest_reading_book.py DEV 11-30",
+      "lesson_file": "lesson-peter-and-wendy.json",
+      "lesson_md5": "7078d0e5a2b50581a0fede991d9374ae"
     }
   },
   {
@@ -8756,8 +9305,48 @@
           "One day he was at this game, and did not know that the master was in the next field; but he was there, watching what was going on; over the hedge he jumped in a snap, and catching Dick by the arm, he gave him such a box on the ear as made him roar with the pain and surprise. As soon as we saw the master we trotted up nearer to see what went on.",
           "“Bad boy!” he said, “bad boy! to chase the colts. This is not the first time, nor the second, but it shall be the last. There—take your money and go home; I shall not want you on my farm again.” So we never saw Dick any more. Old Daniel, the man who looked after the horses, was just as gentle as our master, so we were well off."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "meadow",
+            "meaning_en": "a field of grass where animals can feed",
+            "quote": "My Early Home The first place that I can well remember was a large pleasant meadow with a pond of clear water in it."
+          },
+          {
+            "word": "gentle",
+            "meaning_en": "kind and calm; not rough",
+            "quote": "I hope you will grow up gentle and good, and never learn bad ways; do your work with a good will, lift your feet up well when you trot, and never bite or kick even in play.” I"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "BB1-Q1",
+            "skill": "detail",
+            "stem": "What is the first place Black Beauty says he can remember?",
+            "opts": {
+              "A": "A large pleasant meadow with a pond of clear water",
+              "B": "A busy London street",
+              "C": "A dark stable behind an inn",
+              "D": "A mountain farm in the north"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"My Early Home The first place that I can well remember was a large pleasant meadow with a pond of clear water in it.\"",
+            "explain": "Beauty opens his story: “The first place that I can well remember was a large pleasant meadow with a pond of clear water in it.”"
+          },
+          {
+            "id": "BB1-Q2",
+            "skill": "inference_character",
+            "stem": "What advice does Beauty’s mother give him when he is young?",
+            "opts": {
+              "A": "Grow up gentle and good, do your work with a good will, and never bite or kick even in play",
+              "B": "Run away from any master who uses a whip",
+              "C": "Always try to be the fastest horse in the field",
+              "D": "Keep away from other horses and never talk to them"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"I hope you will grow up gentle and good, and never learn bad ways; do your work with a good will, lift your feet up well when you trot, and never bite or kick even in play.” I have never forgotten my mother’s advice; I knew she was a wise old horse, and our master thought a great deal of her.\"",
+            "explain": "His mother hopes he will grow up gentle and good, never learn bad ways, work with a good will and “never bite or kick even in play.”"
+          }
+        ]
       },
       {
         "id": "C1",
@@ -8803,8 +9392,43 @@
           "Now if anyone wants to break in a young horse well, that is the way.",
           "My master often drove me in double harness with my mother, because she was steady and could teach me how to go better than a strange horse. She told me the better I behaved the better I should be treated, and that it was wisest always to do my best to please my master, “but,” said she, “there are a great many kinds of men; there are good thoughtful men like our master, that any horse may be proud to serve; and there are bad, cruel men, who never ought to have a horse or dog to call their own. Besides, there are a great many foolish men, vain, ignorant, and careless, who never trouble themselves to think; these spoil more horses than all, just for want of sense; they don’t mean it, but they do it for all that. I hope you will fall into good hands; but a horse never knows who may buy him, or who may drive him; it is all a chance for us; but still I say, do your best wherever it is, and keep up your good name.”"
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "bridle",
+            "meaning_en": "the straps and bit fitted around a horse's head to control it",
+            "quote": "the fields and lanes quietly, but now I was to have a bit and bridle; my master gave me some oats as usual, and after a good deal of coaxing he got the bit into my mouth, and the"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "BB1-Q3",
+            "skill": "detail",
+            "stem": "What does Black Beauty say “breaking in” means?",
+            "opts": {
+              "A": "Teaching a horse to wear a saddle and bridle and to carry a rider quietly",
+              "B": "Breaking a wild horse’s spirit with a whip",
+              "C": "Training a horse to pull a plough",
+              "D": "Selling a young horse at a fair"
+            },
+            "ans": "A",
+            "evidence": "Ch 3: \"It means to teach a horse to wear a saddle and bridle, and to carry on his back a man, woman or child; to go just the way they wish, and to go quietly.\"",
+            "explain": "Beauty explains: “It means to teach a horse to wear a saddle and bridle, and to carry on his back a man, woman or child; to go just the way they wish, and to go quietly.”"
+          },
+          {
+            "id": "BB1-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “now I was to have a bit and bridle”, what is a bridle?",
+            "opts": {
+              "A": "The straps and bit fitted around a horse’s head to control it",
+              "B": "A small saddle for children",
+              "C": "A bag of oats",
+              "D": "A wooden fence around the field"
+            },
+            "ans": "A",
+            "evidence": "Ch 3: \"I had of course long been used to a halter and a headstall, and to be led about in the fields and lanes quietly, but now I was to have a bit and bridle; my master gave me some oats as usual, and after a good deal of coaxing he got the bit into my mouth, and the bridle fixed, but it was a nasty thing!\"",
+            "explain": "Beauty is describing the gear he must learn to wear: the bit goes in his mouth and the bridle is strapped around his head."
+          }
+        ]
       },
       {
         "id": "C3",
@@ -8864,7 +9488,13 @@
           "As for Merrylegs, he and I soon became great friends; he was such a cheerful, plucky, good-tempered little fellow that he was a favorite with everyone, and especially with Miss Jessie and Flora, who used to ride him about in the orchard, and have fine games with him and their little dog Frisky.",
           "Our master had two other horses that stood in another stable. One was Justice, a roan cob, used for riding or for the luggage cart; the other was an old brown hunter, named Sir Oliver; he was past work now, but was a great favorite with the master, who gave him the run of the park; he sometimes did a little light carting on the estate, or carried one of the young ladies when they rode out with their father, for he was very gentle and could be trusted with a child as well as Merrylegs. The cob was a strong, well-made, good-tempered horse, and we sometimes had a little chat in the paddock, but of course I could not be so intimate with him as with Ginger, who stood in the same stable."
         ],
-        "vocab": [],
+        "vocab": [
+          {
+            "word": "rein",
+            "meaning_en": "a long strap used to guide or control a horse",
+            "quote": "Well, John, how does he go?” “First-rate, sir,” answered John, “he is as fleet as a deer, and has a fine spirit too; but the lightest touch of the rein will guide him."
+          }
+        ],
         "lesson": []
       },
       {
@@ -8895,7 +9525,22 @@
           "“After that he often came to see me, and when my mouth was healed the other breaker, Job, they called him, went on training me; he was steady and thoughtful, and I soon learned what he wanted.”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB1-Q4",
+            "skill": "inference_character",
+            "stem": "What does Ginger say about her own temper compared with Beauty’s?",
+            "opts": {
+              "A": "If she had had his bringing up she might have had as good a temper as he",
+              "B": "She was born with a better temper than any horse",
+              "C": "She likes to be angry and does not want to change",
+              "D": "Her temper is caused by too much corn feed"
+            },
+            "ans": "A",
+            "evidence": "Ch 7: \"Well,” said she, “if I had had your bringing up I might have had as good a temper as you, but now I don’t believe I ever shall.” “Why not?” I said.\"",
+            "explain": "Ginger tells Beauty that if she had had his bringing up she might have had as good a temper — her temper is the result of bad treatment, not nature."
+          }
+        ]
       },
       {
         "id": "C7",
@@ -9281,8 +9926,29 @@
           "York came round to our heads and shortened the rein himself—one hole, I think; every little makes a difference, be it for better or worse, and that day we had a steep hill to go up. Then I began to understand what I had heard of. Of course, I wanted to put my head forward and take the carriage up with a will, as we had been used to do; but no, I had to pull with my head up now, and that took all the spirit out of me, and the strain came on my back and legs. When we came in Ginger said, “Now you see what it is like; but this is not bad, and if it does not get much worse than this I shall say nothing about it, for we are very well treated here; but if they strain me up tight, why, let ’em look out! I can’t bear it, and I won’t.”",
           "Day by day, hole by hole, our bearing reins were shortened, and instead of looking forward with pleasure to having my harness put on, as I used to do, I began to dread it. Ginger, too, seemed restless, though she said very little. At last I thought the worst was over; for several days there was no more shortening, and I determined to make the best of it and do my duty, though it was now a constant harass instead of a pleasure; but the worst was not come."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "harness",
+            "meaning_en": "the straps and bands by which a horse is attached to a cart or carriage",
+            "quote": "shortened, and instead of looking forward with pleasure to having my harness put on, as I used to do, I began to dread it."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "BB2-Q1",
+            "skill": "detail",
+            "stem": "At Earlshall, what happens to the carriage horses as the bearing reins are shortened day by day?",
+            "opts": {
+              "A": "They begin to dread having their harness put on",
+              "B": "They grow stronger and happier",
+              "C": "They are sold to another farm",
+              "D": "They learn to pull the carriage faster"
+            },
+            "ans": "A",
+            "evidence": "Ch 22: \"I can’t bear it, and I won’t.” Day by day, hole by hole, our bearing reins were shortened, and instead of looking forward with pleasure to having my harness put on, as I used to do, I began to dread it.\"",
+            "explain": "“Day by day, hole by hole, our bearing reins were shortened,” and Beauty began to dread having his harness put on instead of looking forward to it with pleasure."
+          }
+        ]
       },
       {
         "id": "C22",
@@ -9304,7 +9970,22 @@
           "In my old home I always knew that John and my master were my friends; but here, although in many ways I was well treated, I had no friend. York might have known, and very likely did know, how that rein harassed me; but I suppose he took it as a matter of course that it could not be helped; at any rate, nothing was done to relieve me."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB2-Q2",
+            "skill": "detail",
+            "stem": "What does Ginger do when York tries to shorten her bearing rein?",
+            "opts": {
+              "A": "She rears up suddenly and knocks his hat off",
+              "B": "She stands completely still",
+              "C": "She bites the groom’s arm",
+              "D": "She lies down in the road"
+            },
+            "ans": "A",
+            "evidence": "Ch 23: \"She had a good idea of what was coming, and the moment York took the rein off the terret in order to shorten it she took her opportunity and reared up so suddenly that York had his nose roughly hit and his hat knocked off; the groom was nearly thrown off his legs.\"",
+            "explain": "Ginger sees what is coming and “took her opportunity and reared up so suddenly that York had his nose roughly hit and his hat knocked off.”"
+          }
+        ]
       },
       {
         "id": "C23",
@@ -9348,7 +10029,22 @@
           "Two days after the accident Blantyre paid me a visit; he patted me and praised me very much; he told Lord George that he was sure the horse knew of Annie’s danger as well as he did. “I could not have held him in if I would,” said he, “she ought never to ride any other horse.” I found by their conversation that my young mistress was now out of danger, and would soon be able to ride again. This was good news to me and I looked forward to a happy life."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB2-Q3",
+            "skill": "inference",
+            "stem": "Why does Lizzie run away with Lady Anne in “A Runaway Horse”?",
+            "opts": {
+              "A": "A young colt blunders against her hind legs and a whip cracks",
+              "B": "Lady Anne drops her whip",
+              "C": "A dog barks at her from the gate",
+              "D": "Blantyre forgets to hold her rein"
+            },
+            "ans": "A",
+            "evidence": "Ch 24: \"The colts were wild and frolicsome, and one of them bolted across the road and blundered up against Lizzie’s hind legs, and whether it was the stupid colt, or the loud cracking of the whip, or both together, I cannot say, but she gave a violent kick, and dashed off into a headlong gallop.\"",
+            "explain": "Some cart horses and colts come trotting out; one colt bolts across the road and blunders up against Lizzie’s hind legs, and she kicks and dashes off."
+          }
+        ]
       },
       {
         "id": "C24",
@@ -9366,7 +10062,22 @@
           "This could not go on; no horse could keep his footing under such circumstances; the pain was too great. I stumbled, and fell with violence on both my knees. Smith was flung off by my fall, and, owing to the speed I was going at, he must have fallen with great force. I soon recovered my feet and limped to the side of the road, where it was free from stones. The moon had just risen above the hedge, and by its light I could see Smith lying a few yards beyond me. He did not rise; he made one slight effort to do so, and then there was a heavy groan. I could have groaned, too, for I was suffering intense pain both from my foot and knees; but horses are used to bear their pain in silence. I uttered no sound, but I stood there and listened. One more heavy groan from Smith; but though he now lay in the full moonlight I could see no motion. I could do nothing for him nor myself, but, oh! how I listened for the sound of horse, or wheels, or footsteps! The road was not much frequented, and at this time of the night we might stay for hours before help came to us. I stood watching and listening. It was a calm, sweet April night; there were no sounds but a few low notes of a nightingale, and nothing moved but the white clouds near the moon and a brown owl that flitted over the hedge. It made me think of the summer nights long ago, when I used to lie beside my mother in the green pleasant meadow at Farmer Grey’s."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB2-Q4",
+            "skill": "inference_character",
+            "stem": "What was Reuben Smith’s one great fault, according to the story?",
+            "opts": {
+              "A": "A love of drink",
+              "B": "A cruel temper with horses",
+              "C": "Laziness in the stable",
+              "D": "Fear of driving at night"
+            },
+            "ans": "A",
+            "evidence": "Ch 25: \"The only wonder was that he should be in an under situation and not in the place of a head coachman like York; but he had one great fault and that was the love of drink.\"",
+            "explain": "Smith was a good and useful groom, but “he had one great fault and that was the love of drink.”"
+          }
+        ]
       },
       {
         "id": "C25",
@@ -9388,7 +10099,22 @@
           "Everybody pitied Susan. She was nearly out of her mind; she kept saying over and over again, “Oh! he was so good—so good! It was all that cursed drink; why will they sell that cursed drink? Oh Reuben, Reuben!” So she went on till after he was buried; and then, as she had no home or relations, she, with her six little children, was obliged once more to leave the pleasant home by the tall oak-trees, and go into that great gloomy Union House."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB2-Q5",
+            "skill": "detail",
+            "stem": "What happens to Black Beauty because of Reuben Smith’s drunken ride?",
+            "opts": {
+              "A": "He falls and cuts his knees",
+              "B": "He is stolen and sold abroad",
+              "C": "He loses his eyesight",
+              "D": "He is left in the woods to die"
+            },
+            "ans": "A",
+            "evidence": "Ch 26: \"They soon saw my cut knees.\"",
+            "explain": "Smith rides Beauty too hard after drinking; the horse falls and cuts his knees — “They soon saw my cut knees.”"
+          }
+        ]
       },
       {
         "id": "C26",
@@ -9656,8 +10382,29 @@
           "“And you never will,” said the governor. “Good Luck is rather particular who she rides with, and mostly prefers those who have got common sense and a good heart; at least that is my experience.”",
           "Governor Gray turned round again to his newspaper, and the other men went to their cabs."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "cab",
+            "meaning_en": "a carriage for hire",
+            "quote": "Polly and Dolly used to come in the morning to help with the cab—to brush and beat the cushions, and rub the glass, while Jerry was giving us a cleaning in the yard, and Harry was"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "BB3-Q1",
+            "skill": "inference_character",
+            "stem": "What is the narrator’s first judgment of Jerry Barker?",
+            "opts": {
+              "A": "“I never knew a better man than my new master.”",
+              "B": "“He was the hardest driver in London.”",
+              "C": "“I had never seen a busier cabman.”",
+              "D": "“He cared for nothing but money.”"
+            },
+            "ans": "A",
+            "evidence": "Ch 35: \"Jerry Barker I never knew a better man than my new master.\"",
+            "explain": "The chapter “Jerry Barker” begins with Beauty’s plain praise: “I never knew a better man than my new master.”"
+          }
+        ]
       },
       {
         "id": "C35",
@@ -9692,7 +10439,22 @@
           "“ ’Tis not for me to lay down plans for other people,” said Jerry, “but if they can’t walk so far they can go to what is nearer; and if it should rain they can put on their mackintoshes as they do on a weekday. If a thing is right it can be done, and if it is wrong it can be done without; and a good man will find a way. And that is as true for us cabmen as it is for the churchgoers.”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB3-Q2",
+            "skill": "detail",
+            "stem": "Why does Jerry refuse to take a fare on Sunday morning?",
+            "opts": {
+              "A": "He has only a six-days’ license, so a Sunday fare would not be legal",
+              "B": "He wants to visit his family in the country",
+              "C": "The horse is too tired to work on Sunday",
+              "D": "He is going to the New Church himself"
+            },
+            "ans": "A",
+            "evidence": "Ch 36: \"We go to the New Church now, and that is rather further than she can walk.” “Thank you, sir,” said Jerry, “but I have only taken out a six-days’ license,1 and therefore I could not take a fare on a Sunday; it would not be legal.” “Oh!” said the other, “I did not know yours was a six-days’ cab; but of course it would be very easy to alter your license.\"",
+            "explain": "Jerry says he has “only taken out a six-days’ license, and therefore I could not take a fare on a Sunday; it would not be legal.”"
+          }
+        ]
       },
       {
         "id": "C36",
@@ -9795,7 +10557,22 @@
           "A short time after this a cart with a dead horse in it passed our cabstand. The head hung out of the cart-tail, the lifeless tongue was slowly dropping with blood; and the sunken eyes! but I can’t speak of them, the sight was too dreadful. It was a chestnut horse with a long, thin neck. I saw a white streak down the forehead. I believe it was Ginger; I hoped it was, for then her troubles would be over. Oh! if men were more merciful they would shoot us before we came to such misery."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "BB3-Q3",
+            "skill": "detail",
+            "stem": "When a shabby old cab horse speaks to Beauty in the street, who is it?",
+            "opts": {
+              "A": "Ginger",
+              "B": "Merrylegs",
+              "C": "Beauty’s mother",
+              "D": "Lizzie"
+            },
+            "ans": "A",
+            "evidence": "Ch 40: \"There was a hopeless look in the dull eye that I could not help noticing, and then, as I was thinking where I had seen that horse before, she looked full at me and said, “Black Beauty, is that you?” It was Ginger! but how changed!\"",
+            "explain": "The old cab horse looks at him and says “Black Beauty, is that you?” — “It was Ginger! but how changed!”"
+          }
+        ]
       },
       {
         "id": "C40",
@@ -10053,8 +10830,29 @@
           "“Oh, grandpapa, how glad I am you bought him!”",
           "“So am I, my boy; but he has to thank you more than me; we must now be looking out for a quiet, genteel place for him, where he will be valued.”"
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "sale",
+            "meaning_en": "a public event where things are sold to the highest bidder",
+            "quote": "Farmer Thoroughgood and His Grandson Willie At this sale, of course I found myself in company with the old broken-down horses—some lame, some broken-winded, some old, and some"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "BB3-Q4",
+            "skill": "detail",
+            "stem": "At the sale, what does Farmer Thoroughgood do with Beauty?",
+            "opts": {
+              "A": "He buys him and gives him in charge of his grandson Willie",
+              "B": "He sends him straight to the knacker",
+              "C": "He sells him to a cab company",
+              "D": "He keeps him locked in a stable all winter"
+            },
+            "ans": "A",
+            "evidence": "Ch 48: \"Thoroughgood, for that was the name of my benefactor, gave orders that I should have hay and oats every night and morning, and the run of the meadow during the day, and, “you, Willie,” said he, “must take the oversight of him; I give him in charge to you.” The boy was proud of his charge, and undertook it in all seriousness.\"",
+            "explain": "Farmer Thoroughgood buys the broken-down Beauty, prescribes hay, oats and the meadow, and tells Willie: “I give him in charge to you.”"
+          }
+        ]
       },
       {
         "id": "C48",
@@ -10082,8 +10880,34 @@
           "“In your place he will last till he is twenty years old—perhaps more.”",
           "Willie always speaks to me when he can, and treats me as his special friend. My ladies have promised that I shall never be sold, and so I have nothing to fear; and here my story ends. My troubles are all over, and I am at home; and often before I am quite awake, I fancy I am still in the orchard at Birtwick, standing with my old friends under the apple trees."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "groom",
+            "meaning_en": "a person employed to care for horses",
+            "quote": "My Last Home One day during this summer the groom cleaned and dressed me with such extraordinary care that I thought some new change must be at hand; he trimmed my fetlocks and"
+          },
+          {
+            "word": "whiskers",
+            "meaning_en": "the hair that grows on a man's cheeks and chin",
+            "quote": "remembered him, for now he was a fine grown young fellow, with black whiskers and a man’s voice, but I was sure he knew me, and that he was Joe Green, and I was very glad."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "BB3-Q5",
+            "skill": "inference",
+            "stem": "At Beauty’s last home, who recognizes him and remembers their past together?",
+            "opts": {
+              "A": "Joe Green, the boy who once almost killed him",
+              "B": "John Manly, the old Birtwick coachman",
+              "C": "Squire Gordon",
+              "D": "Reuben Smith"
+            },
+            "ans": "A",
+            "evidence": "Ch 49: \"Beauty! do you know me?—little Joe Green, that almost killed you?” And he began patting and patting me as if he was quite overjoyed.\"",
+            "explain": "The groom cries: “Beauty! do you know me?—little Joe Green, that almost killed you?” — and Beauty is sure it is Joe Green, now a grown man."
+          }
+        ]
       }
     ],
     "_provenance": {
@@ -10093,7 +10917,9 @@
       "total_words": 59600,
       "grade_note_audit": "990/1020/620 三值→跨族零售＋多馆 990 收口；马匹受虐情节家长 12-15 已裁「都收」",
       "weakness_note_raw": "人物变化推断（马匹视角与同情主题）",
-      "ingested": "ingest_reading_book.py DEV 11-30"
+      "ingested": "ingest_reading_book.py DEV 11-30",
+      "lesson_file": "lesson-black-beauty.json",
+      "lesson_md5": "5f5cf09cb147cc2ab40cc3f071cbf8a0"
     }
   },
   {
@@ -10147,8 +10973,48 @@
           "“Likewise for sprains, rub it in; and for the cholic, a great spooneful in the hour.”",
           "To be sure, I laughed over this; but it was rather tremulous laughter; and I was glad to get my bundle on my staff’s end and set out over the ford and up the hill upon the farther side; till, just as I came on the green drove-road running wide through the heather, I took my last look of Kirk Essendean, the trees about the manse, and the big rowans in the kirkyard where my father and my mother lay."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "minister",
+            "meaning_en": "a religious leader of a church",
+            "quote": "Campbell, the minister of Essendean, was waiting for me by the garden gate, good man!"
+          },
+          {
+            "word": "inheritance",
+            "meaning_en": "money, property, or a title that is passed down from parents to children",
+            "quote": "he gave me in charge a certain letter, which he said was your inheritance. ‘So soon,’ says he, ‘as I am gone, and the house is redd up and the gear disposed of’ (all which, Davie,"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "KID1-Q1",
+            "skill": "detail",
+            "stem": "Who is waiting at the garden gate as David leaves Essendean, with the letter for his uncle?",
+            "opts": {
+              "A": "Campbell, the minister of Essendean",
+              "B": "Ebenezer Balfour",
+              "C": "Captain Hoseason",
+              "D": "Mr. Rankeillor"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"Campbell, the minister of Essendean, was waiting for me by the garden gate, good man!\"",
+            "explain": "“Campbell, the minister of Essendean, was waiting for me by the garden gate” — he hands David the testamentary letter addressed to Ebenezer Balfour of Shaws."
+          },
+          {
+            "id": "KID3-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “he gave me in charge a certain letter, which he said was your inheritance”, what does “inheritance” mean?",
+            "opts": {
+              "A": "Money or property passed down from parents",
+              "B": "A secret code",
+              "C": "A ship’s cargo",
+              "D": "A letter of introduction"
+            },
+            "ans": "A",
+            "evidence": "Ch 1: \"When your mother was gone, and your father (the worthy, Christian man) began to sicken for his end, he gave me in charge a certain letter, which he said was your inheritance. ‘So soon,’ says he, ‘as I am gone, and the house is redd up and the gear disposed of’ (all which, Davie, hath been done), ‘give my boy this letter into his hand, and start him off to the house of Shaws, not far from Cramond.\"",
+            "explain": "David’s father left the sealed letter to be delivered to his heir — it is his inheritance from his family."
+          }
+        ]
       },
       {
         "id": "C1",
@@ -10266,7 +11132,22 @@
           "“Well, sir,” said I, after I had thought the matter out in silence, “I’ll stay awhile. It’s more just I should be helped by my own blood than strangers; and if we don’t agree, I’ll do my best it shall be through no fault of mine.”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID1-Q2",
+            "skill": "detail",
+            "stem": "Who is the old man who opens the door at the House of Shaws?",
+            "opts": {
+              "A": "David’s uncle, Ebenezer Balfour",
+              "B": "A lawyer from Edinburgh",
+              "C": "The captain of a brig",
+              "D": "A servant of the house"
+            },
+            "ans": "A",
+            "evidence": "Ch 3: \"Give me Alexander’s letter.” “You know my father’s name?” “It would be strange if I didnae,” he returned, “for he was my born brother; and little as ye seem to like either me or my house, or my good parritch, I’m your born uncle, Davie, my man, and you my born nephew.\"",
+            "explain": "The old man tells David plainly: “I’m your born uncle, Davie, my man, and you my born nephew” — he is Ebenezer Balfour of Shaws."
+          }
+        ]
       },
       {
         "id": "C3",
@@ -10324,8 +11205,29 @@
           "“I’ll tell ye the morn,” he said; “as sure as death I will.”",
           "And so weak was he that I could do nothing but consent. I locked him into his room, however, and pocketed the key, and then returning to the kitchen, made up such a blaze as had not shone there for many a long year, and wrapping myself in my plaid, lay down upon the chests and fell asleep."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "bannisters",
+            "meaning_en": "the rails along the side of a staircase",
+            "quote": "Are the stairs good?” “They’re grand,” said he; and then, as I was going, “Keep to the wall,” he added; “there’s nae bannisters."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "KID1-Q3",
+            "skill": "inference",
+            "stem": "What warning does Ebenezer give David as he sends him up the stair-tower in the dark?",
+            "opts": {
+              "A": "“Keep to the wall — there are no banisters.”",
+              "B": "“Take a candle with you.”",
+              "C": "“Lock the chest when you find it.”",
+              "D": "“Come down slowly and do not look back.”"
+            },
+            "ans": "A",
+            "evidence": "Ch 4: \"Are the stairs good?” “They’re grand,” said he; and then, as I was going, “Keep to the wall,” he added; “there’s nae bannisters.\"",
+            "explain": "Ebenezer tells him to keep to the wall because “there’s nae bannisters” — the dark stair has nothing to hold on to, and David soon sees the danger he was put in."
+          }
+        ]
       },
       {
         "id": "C4",
@@ -10375,8 +11277,29 @@
           "I told him over again.",
           "“Well, well,” he said, “we’ll have to please ye, I suppose. But what are we standing here for? It’s perishing cold; and if I’m no mistaken, they’re busking the Covenant for sea.”"
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "brig",
+            "meaning_en": "a sailing ship with two masts",
+            "quote": "You see, Davie,” resumed my uncle, as soon as he saw that I had done, “I have a venture with this man Hoseason, the captain of a trading brig, the Covenant, of Dysart."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "KID1-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “the captain of a trading brig, the Covenant, of Dysart”, what is a brig?",
+            "opts": {
+              "A": "A sailing ship with two masts",
+              "B": "A small rowing boat",
+              "C": "A harbor office",
+              "D": "A kind of money"
+            },
+            "ans": "A",
+            "evidence": "Ch 5: \"You see, Davie,” resumed my uncle, as soon as he saw that I had done, “I have a venture with this man Hoseason, the captain of a trading brig, the Covenant, of Dysart.\"",
+            "explain": "Hoseason is captain of the Covenant, described as a trading brig — a two-masted sailing ship."
+          }
+        ]
       },
       {
         "id": "C5",
@@ -10420,7 +11343,22 @@
           "It was the last I saw. Already strong hands had been plucking me back from the ship’s side; and now a thunderbolt seemed to strike me; I saw a great flash of fire, and fell senseless."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID1-Q4",
+            "skill": "detail",
+            "stem": "When David discovers his uncle has left him aboard the Covenant, what happens to him?",
+            "opts": {
+              "A": "He is seized by the crew and struck senseless",
+              "B": "He rows himself back to shore",
+              "C": "The captain lets him go free",
+              "D": "His uncle gives him money and leaves"
+            },
+            "ans": "A",
+            "evidence": "Ch 6: \"Already strong hands had been plucking me back from the ship’s side; and now a thunderbolt seemed to strike me; I saw a great flash of fire, and fell senseless.\"",
+            "explain": "He cries “Help, help! Murder!” — then “strong hands had been plucking me back from the ship’s side; and now a thunderbolt seemed to strike me; I saw a great flash of fire, and fell senseless.”"
+          }
+        ]
       },
       {
         "id": "C6",
@@ -10469,7 +11407,13 @@
           "He whistled loud.",
           "“Never had one,” said he. “I liked fun, that’s all.” And he skipped out of the forecastle."
         ],
-        "vocab": [],
+        "vocab": [
+          {
+            "word": "roundhouse",
+            "meaning_en": "a cabin at the back of a ship where the crew sleep",
+            "quote": "had first heard of these atrocities) came in at times from the roundhouse, where he berthed and served, now nursing a bruised limb in silent agony, now raving against the cruelty"
+          }
+        ],
         "lesson": []
       },
       {
@@ -10600,7 +11544,13 @@
           "“To be sure!” cried I. “I must hear the bursting of the glass!”",
           "“Ye have some rudiments of sense,” said Alan, grimly."
         ],
-        "vocab": [],
+        "vocab": [
+          {
+            "word": "Jacobite",
+            "meaning_en": "a supporter of the exiled Stuart royal family in the 1700s",
+            "quote": "And so you’re a Jacobite?” said I, as I set meat before him."
+          }
+        ],
         "lesson": []
       },
       {
@@ -10769,8 +11719,29 @@
           "And with this Alan fell into a muse, and for a long time sat very sad and silent.",
           "I will add the rest of what I have to say about my friend, that he was skilled in all kinds of music, but principally pipe-music; was a well-considered poet in his own tongue; had read several books both in French and English; was a dead shot, a good angler, and an excellent fencer with the small sword as well as with his own particular weapon. For his faults, they were on his face, and I now knew them all. But the worst of them, his childish propensity to take offence and to pick quarrels, he greatly laid aside in my case, out of regard for the battle of the roundhouse. But whether it was because I had done well myself, or because I had been a witness of his own much greater prowess, is more than I can tell. For though he had a great taste for courage in other men, yet he admired it most in Alan Breck."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "heather",
+            "meaning_en": "a low shrub with small purple flowers that covers moorland",
+            "quote": "In those days, so close on the back of the great rebellion, it was needful a man should know what he was doing when he went upon the heather."
+          }
+        ],
+        "lesson": [
+          {
+            "id": "KID2-Q1",
+            "skill": "detail",
+            "stem": "Who is the “Red Fox” that Alan speaks of?",
+            "opts": {
+              "A": "Colin of Glenure, a Campbell and the King’s factor",
+              "B": "David’s uncle Ebenezer",
+              "C": "Captain Hoseason of the Covenant",
+              "D": "Mr. Rankeillor the lawyer"
+            },
+            "ans": "A",
+            "evidence": "Ch 12: \"And now, in there steps a man, a Campbell, redheaded Colin of Glenure—” “Is that him you call the Red Fox?” said I.\"",
+            "explain": "Alan’s tale names “a Campbell, redheaded Colin of Glenure,” the King’s factor on the lands of Appin — David asks: “Is that him you call the Red Fox?”"
+          }
+        ]
       },
       {
         "id": "C12",
@@ -10826,7 +11797,22 @@
           "The sea was here quite quiet; there was no sound of any surf; the moon shone clear; and I thought in my heart I had never seen a place so desert and desolate. But it was dry land; and when at last it grew so shallow that I could leave the yard and wade ashore upon my feet, I cannot tell if I was more tired or more grateful. Both, at least, I was: tired as I never was before that night; and grateful to God as I trust I have been often, though never with more cause."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID2-Q2",
+            "skill": "detail",
+            "stem": "What happens to the Covenant near Mull?",
+            "opts": {
+              "A": "She strikes a reef and is wrecked",
+              "B": "She is captured by the King’s ships",
+              "C": "She reaches the Highland harbor safely",
+              "D": "She is set on fire by Alan"
+            },
+            "ans": "A",
+            "evidence": "Ch 13: \"She came round into the wind like a top, and the next moment struck the reef with such a dunch as threw us all flat upon the deck, and came near to shake Mr.\"",
+            "explain": "She “struck the reef with such a dunch as threw us all flat upon the deck” — the brig is lost off Mull."
+          }
+        ]
       },
       {
         "id": "C13",
@@ -10877,7 +11863,13 @@
           "A sea-bred boy would not have stayed a day on Earraid; which is only what they call a tidal islet, and except in the bottom of the neaps, can be entered and left twice in every twenty-four hours, either dry-shod, or at the most by wading. Even I, who had the tide going out and in before me in the bay, and even watched for the ebbs, the better to get my shellfish—even I (I say) if I had sat down to think, instead of raging at my fate, must have soon guessed the secret, and got free. It was no wonder the fishers had not understood me. The wonder was rather that they had ever guessed my pitiful illusion, and taken the trouble to come back. I had starved with cold and hunger on that island for close upon one hundred hours. But for the fishers, I might have left my bones there, in pure folly. And even as it was, I had paid for it pretty dear, not only in past sufferings, but in my present case; being clothed like a beggar-man, scarce able to walk, and in great pain of my sore throat.",
           "I have seen wicked men and fools, a great many of both; and I believe they both get paid in the end; but the fools first."
         ],
-        "vocab": [],
+        "vocab": [
+          {
+            "word": "silver button",
+            "meaning_en": "a silver coat button Alan gave David as a sign to his friends",
+            "quote": "I had nothing in my pockets but money and Alan’s silver button; and being inland bred, I was as much short of knowledge as of means."
+          }
+        ],
         "lesson": []
       },
       {
@@ -11116,7 +12108,22 @@
           "“Well, the fists were going,” said Alan; “and I saw one man go down like a pair of breeks. But I thought it would be better no to wait. Ye see there’s a strip of Campbells in that end of Mull, which is no good company for a gentleman like me. If it hadnae been for that I would have waited and looked for ye mysel’, let alone giving a hand to the little man.” (It was droll how Alan dwelt on Mr. Riach’s stature, for, to say the truth, the one was not much smaller than the other.) “So,” says he, continuing, “I set my best foot forward, and whenever I met in with anyone I cried out there was a wreck ashore. Man, they didnae stop to fash with me! Ye should have seen them linking for the beach! And when they got there they found they had had the pleasure of a run, which is aye good for a Campbell. I’m thinking it was a judgment on the clan that the brig went down in the lump and didnae break. But it was a very unlucky thing for you, that same; for if any wreck had come ashore they would have hunted high and low, and would soon have found ye.”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID2-Q3",
+            "skill": "inference",
+            "stem": "Why must David flee with Alan after the Red Fox is killed?",
+            "opts": {
+              "A": "Alan is suspected of the murder, and David is now wanted with him",
+              "B": "David has stolen the King’s money",
+              "C": "Alan has broken his promise to Rankeillor",
+              "D": "Soldiers have orders to arrest every Campbell"
+            },
+            "ans": "A",
+            "evidence": "Ch 18: \"Here was murder done upon the man Alan hated; here was Alan skulking in the trees and running from the troops; and whether his was the hand that fired or only the head that ordered, signified but little.\"",
+            "explain": "“Here was murder done upon the man Alan hated; here was Alan skulking in the trees and running from the troops” — David is now hunted as Alan’s companion."
+          }
+        ]
       },
       {
         "id": "C18",
@@ -11336,8 +12343,29 @@
           "That was all the rest I had, until the messenger returned; when, as it appeared that Cluny would be glad to receive us, we must get once more upon our feet and set forward. Alan was in excellent good spirits, much refreshed by his sleep, very hungry, and looking pleasantly forward to a dram and a dish of hot collops, of which, it seems, the messenger had brought him word. For my part, it made me sick to hear of eating. I had been dead-heavy before, and now I felt a kind of dreadful lightness, which would not suffer me to walk. I drifted like a gossamer; the ground seemed to me a cloud, the hills a featherweight, the air to have a current, like a running burn, which carried me to and fro. With all that, a sort of horror of despair sat on my mind, so that I could have wept at my own helplessness.",
           "I saw Alan knitting his brows at me, and supposed it was in anger; and that gave me a pang of lightheaded fear, like what a child may have. I remember, too, that I was smiling, and could not stop smiling, hard as I tried; for I thought it was out of place at such a time. But my good companion had nothing in his mind but kindness; and the next moment, two of the gillies had me by the arms, and I began to be carried forward with great swiftness (or so it appeared to me, although I dare say it was slowly enough in truth), through a labyrinth of dreary glens and hollows and into the heart of that dismal mountain of Ben Alder."
         ],
-        "vocab": [],
-        "lesson": []
+        "vocab": [
+          {
+            "word": "gillies",
+            "meaning_en": "Highland attendants or guides who serve a chief",
+            "quote": "nothing in his mind but kindness; and the next moment, two of the gillies had me by the arms, and I began to be carried forward with great swiftness (or so it appeared to me,"
+          }
+        ],
+        "lesson": [
+          {
+            "id": "KID2-Q5",
+            "skill": "vocab_in_context",
+            "stem": "In “two of the gillies had me by the arms”, what is a gillie?",
+            "opts": {
+              "A": "A Highland attendant or guide",
+              "B": "A kind of fishing boat",
+              "C": "A Scottish coin",
+              "D": "A clan chief"
+            },
+            "ans": "A",
+            "evidence": "Ch 22: \"But my good companion had nothing in his mind but kindness; and the next moment, two of the gillies had me by the arms, and I began to be carried forward with great swiftness (or so it appeared to me, although I dare say it was slowly enough in truth), through a labyrinth of dreary glens and hollows and into the heart of that dismal mountain of Ben Alder.\"",
+            "explain": "The gillies are the Highland men who attend and carry David — servants or guides of a chief."
+          }
+        ]
       },
       {
         "id": "C22",
@@ -11405,7 +12433,22 @@
           "“Mr. Balfour,” said he, “I think you are too nice and covenanting, but for all that you have the spirit of a very pretty gentleman. Upon my honest word, ye may take this money—it’s what I would tell my son—and here’s my hand along with it!”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID2-Q4",
+            "skill": "detail",
+            "stem": "What is “Cluny’s Cage”?",
+            "opts": {
+              "A": "A hidden shelter built in a steep wood on a hillside",
+              "B": "A prison cell in Edinburgh",
+              "C": "A boat used by the King’s soldiers",
+              "D": "A cave under the House of Shaws"
+            },
+            "ans": "A",
+            "evidence": "Ch 23: \"Quite at the top, and just before the rocky face of the cliff sprang above the foliage, we found that strange house which was known in the country as “Cluny’s Cage.” The trunks of several trees had been wattled across, the intervals strengthened with stakes, and the ground behind this barricade levelled up with earth to make the floor.\"",
+            "explain": "It is “that strange house which was known in the country as ‘Cluny’s Cage’,” wattled with tree trunks on a crag — one of the outlaw Cluny’s hiding places."
+          }
+        ]
       },
       {
         "id": "C23",
@@ -11486,7 +12529,22 @@
           "“ ’Deed, and I don’t know,” said Alan. “For just precisely what I thought I liked about ye, was that ye never quarrelled:—and now I like ye better!”"
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID3-Q3",
+            "skill": "inference_character",
+            "stem": "After their quarrel, what does Alan say to David that shows his affection?",
+            "opts": {
+              "A": "“What I thought I liked about ye, was that ye never quarrelled:—and now I like ye better!”",
+              "B": "“We can never be friends again after such words.”",
+              "C": "“You are no longer my companion on this road.”",
+              "D": "“I will leave you to the soldiers at dawn.”"
+            },
+            "ans": "A",
+            "evidence": "Ch 24: \"For just precisely what I thought I liked about ye, was that ye never quarrelled:—and now I like ye better!\"",
+            "explain": "Alan laughs and says what he liked was that David never quarrelled — “and now I like ye better!” — a sign their friendship is stronger after the quarrel."
+          }
+        ]
       },
       {
         "id": "C24",
@@ -11749,7 +12807,22 @@
           "Night was quite come when we came in view of the house of Shaws. Ten had been gone some time; it was dark and mild, with a pleasant, rustling wind in the southwest that covered the sound of our approach; and as we drew near we saw no glimmer of light in any portion of the building. It seemed my uncle was already in bed, which was indeed the best thing for our arrangements. We made our last whispered consultations some fifty yards away; and then the lawyer and Torrance and I crept quietly up and crouched down beside the corner of the house; and as soon as we were in our places, Alan strode to the door without concealment and began to knock."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID3-Q1",
+            "skill": "detail",
+            "stem": "What is Mr. Rankeillor’s profession?",
+            "opts": {
+              "A": "A lawyer",
+              "B": "A soldier",
+              "C": "A ship’s captain",
+              "D": "A minister"
+            },
+            "ans": "A",
+            "evidence": "Ch 28: \"David, was not always old,” replied the lawyer, “and what may perhaps surprise you more, not always ugly.\"",
+            "explain": "Rankeillor is the lawyer who hears David’s story and helps him win his rights; the text calls him simply “the lawyer.”"
+          }
+        ]
       },
       {
         "id": "C28",
@@ -11824,7 +12897,22 @@
           "So the beggar in the ballad had come home; and when I lay down that night on the kitchen chests, I was a man of means and had a name in the country. Alan and Torrance and Rankeillor slept and snored on their hard beds; but for me who had lain out under heaven and upon dirt and stones, so many days and nights, and often with an empty belly, and in fear of death, this good change in my case unmanned me more than any of the former evil ones; and I lay till dawn, looking at the fire on the roof and planning the future."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID3-Q2",
+            "skill": "detail",
+            "stem": "Under the agreement David and his uncle sign, what must Ebenezer pay David each year?",
+            "opts": {
+              "A": "Two clear thirds of the yearly income of Shaws",
+              "B": "One half of the price of the Covenant",
+              "C": "A fixed sum of twenty pounds",
+              "D": "All the money in the house of Shaws at once"
+            },
+            "ans": "A",
+            "evidence": "Ch 29: \"By the terms of this, my uncle bound himself to satisfy Rankeillor as to his intromissions, and to pay me two clear thirds of the yearly income of Shaws.\"",
+            "explain": "By the terms of the agreement the uncle binds himself “to pay me two clear thirds of the yearly income of Shaws.”"
+          }
+        ]
       },
       {
         "id": "C29",
@@ -11850,7 +12938,22 @@
           "The hand of Providence brought me in my drifting to the very doors of the British Linen Company’s bank."
         ],
         "vocab": [],
-        "lesson": []
+        "lesson": [
+          {
+            "id": "KID3-Q4",
+            "skill": "detail",
+            "stem": "After the agreement is signed, where do David and Alan set off together?",
+            "opts": {
+              "A": "For the city of Edinburgh",
+              "B": "For the Isle of Mull",
+              "C": "For the House of Shaws alone",
+              "D": "For the Queen’s Ferry"
+            },
+            "ans": "A",
+            "evidence": "Ch 30: \"David!” Thereupon he took his farewell, and set out with Torrance for the Ferry, while Alan and I turned our faces for the city of Edinburgh.\"",
+            "explain": "The lawyer takes his leave for the Ferry, “while Alan and I turned our faces for the city of Edinburgh.”"
+          }
+        ]
       }
     ],
     "_provenance": {
@@ -11860,7 +12963,9 @@
       "total_words": 79794,
       "grade_note_audit": "OD 单源 880→多馆目录/PG 全文版 880 同值，跨族 950/630 版本差；家长 12-15 已裁「都收」",
       "weakness_note_raw": "细节定位（苏格兰绑架逃亡情节）",
-      "ingested": "ingest_reading_book.py DEV 11-30"
+      "ingested": "ingest_reading_book.py DEV 11-30",
+      "lesson_file": "lesson-kidnapped.json",
+      "lesson_md5": "0ed30e31fbe35f9e5347006df5d598c7"
     }
   }
 ];
